@@ -16,9 +16,21 @@ before(async()=>{
 });
 after(async()=>{await ctx?.close();await browser?.close();await server?.close();});
 
+// Forward-movement tests need open road ahead. Earlier strafing can leave the player beside a parked car, so
+// walk back toward the spawn end of Metro's street (z < OPEN_LANE_Z) before measuring. Bounded; never loops forever.
+const OPEN_LANE_Z=-19;
+async function retreat(){
+ for(let i=0;i<8;i++){
+  await waitAlive(page);
+  const g=await readGame(page);
+  if(g.pos[2]<OPEN_LANE_Z)return;
+  await page.keyboard.down('KeyS');try{await waitTicks(page,20);}finally{await page.keyboard.up('KeyS');}
+ }
+}
 // Hold a key for N sim ticks while alive; returns {before,after}. Retries if the player was killed mid-measure.
 async function holdFor(keys,ticks=TICKS,during=async()=>{}){
  for(let attempt=0;attempt<4;attempt++){
+  if(keys.includes('KeyW'))await retreat();
   await waitAlive(page);
   const before=await readGame(page);
   for(const k of keys)await page.keyboard.down(k);
@@ -61,25 +73,26 @@ test('forward, backward and sideways movement each change position in the right 
 });
 
 // Best per-tick speed across short windows: geometry or a respawn can only lower a window, never raise it.
-async function peakSpeed(keys,windows=4,ticksPerWindow=12){
+async function peakSpeed(keys,windows=3,ticksPerWindow=12){
+ await retreat();
  await waitAlive(page);
- let best=0,sawMotion=new Set();
+ let best=0;const sawMotion=new Set(),trace=[];
  for(const k of keys)await page.keyboard.down(k);
  try{
   for(let i=0;i<windows;i++){
    const a=await readGame(page);await waitTicks(page,ticksPerWindow);const b=await readGame(page);
-   sawMotion.add(b.motion);
+   sawMotion.add(b.motion);trace.push(`alive=${a.alive}/${b.alive} hp=${b.hp} motion=${b.motion} d=${dist(a,b).toFixed(2)} ticks=${b.tick-a.tick} pos=${b.pos.map(v=>v.toFixed(1))}`);
    if(a.alive&&b.alive&&b.tick>a.tick)best=Math.max(best,dist(a,b)/(b.tick-a.tick));
   }
  }finally{for(const k of keys)await page.keyboard.up(k);}
- return {best,sawMotion};
+ return {best,sawMotion,trace};
 }
 
 test('sprinting is faster than walking',async()=>{
  const walk=await peakSpeed(['KeyW']);
  const run=await peakSpeed(['KeyW','ShiftLeft']);
  assert.ok(run.sawMotion.has('Sprint'),'motion state reports Sprint: '+[...run.sawMotion]);
- assert.ok(run.best>walk.best*1.2,`sprint ${run.best.toFixed(4)} should clearly beat walk ${walk.best.toFixed(4)} per tick`);
+ assert.ok(run.best>walk.best*1.2,`sprint ${run.best.toFixed(4)} should clearly beat walk ${walk.best.toFixed(4)} per tick\nwalk: ${walk.trace.join(' | ')}\nrun: ${run.trace.join(' | ')}`);
 });
 
 test('mouse look while moving turns the view and keeps moving',async()=>{

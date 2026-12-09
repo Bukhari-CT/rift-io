@@ -4,17 +4,14 @@
 
 /* Readable before input capture and against both extremes of arena lighting. */
 #board,#board *{pointer-events:none}
-#reticle,.reticle-preview svg,#game.aim #reticle,#game.run #reticle,#game.fx #reticle{width:var(--reticle-size,31px);height:var(--reticle-size,31px);background:none;border:0;filter:none;opacity:var(--reticle-opacity,1);overflow:visible;transition:none}
+#reticle,#game.aim #reticle,#game.run #reticle,#game.fx #reticle{width:112px;height:112px;background:none;border:0;overflow:visible;transition:none;pointer-events:none}
 #reticle,#game.aim #reticle,#game.run #reticle,#game.fx #reticle{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1}
-#reticle .outline,.reticle-preview .outline{fill:none;stroke:#071014;stroke-width:6;stroke-linecap:square;stroke-linejoin:round}
-#reticle .ink,.reticle-preview .ink{fill:none;stroke:var(--reticle-color,#f5ffaa);stroke-width:2.6;stroke-linecap:square;stroke-linejoin:round}
-#reticle .dot,.reticle-preview .dot{fill:var(--reticle-color,#f5ffaa);stroke:#071014;stroke-width:1.7;opacity:var(--reticle-dot,1)}
 #game.down #reticle{visibility:hidden}
 #hit{color:#eefcbd;z-index:2;margin-top:-1px;text-shadow:0 2px 3px #03101b,0 0 4px #03101b}
 #game.elim #hit{color:#ff9670}
 #hint{pointer-events:none;max-width:74vw}
-.reticle-settings{display:grid;grid-template-columns:minmax(0,1fr) 96px;align-items:center;gap:5px 11px;margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
-.reticle-settings .eyebrow{grid-column:1/-1}.reticle-preview{display:grid;place-items:center;min-height:75px;border:1px solid var(--line);background:linear-gradient(90deg,#f0e3c3 0 50%,#181f25 50%)}
+.reticle-settings{display:grid;grid-template-columns:minmax(0,1fr) 128px;align-items:center;gap:5px 11px;margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.reticle-settings .eyebrow{grid-column:1/-1}.reticle-preview{display:grid;place-items:center;min-height:128px;border:1px solid var(--line);background:linear-gradient(90deg,#f0e3c3 0 50%,#181f25 50%)}
 #reticleColor{width:36px;height:24px;min-height:24px;margin:0;padding:0;border:1px solid var(--line);background:none;cursor:pointer}
 
 /* Operations shell. The game viewport and controls remain unchanged. */
@@ -34,3 +31,5 @@
 #game[data-map=metro]{background:#16232b url('/phase053/metro/cover.jpg') center/cover no-repeat}
 #game[data-map=metro] .menu{background:linear-gradient(90deg,#0c1922f5 0%,#14232bca 41%,#14232b38 71%,#101720a8 100%)}
 @media(max-width:760px){#game[data-map=metro] .menu{background:linear-gradient(160deg,#09131df2 10%,#101b25c9 70%,#09131de8)}}
+
+.reticle-preview svg{width:112px;height:112px;overflow:visible}.reticle-settings .check{display:flex;align-items:center;gap:6px}#xhReset{min-height:30px;padding:4px 8px}

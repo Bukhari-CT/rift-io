@@ -13,14 +13,17 @@ The owner reported v0.5.3 as "not working". What was actually reproduced:
 ## Done and verified (browser, software WebGL)
 Boot, menu, match start on all 3 maps, forward/back/strafe, sprint, mouse look while moving, fire while moving, reload, weapon switch, pause/resume, blur releases input, crosshair centered/visible, no console errors, full FFA+TDM Metro matches reaching results (see TEST_REPORT).
 
+## Crosshair (Phase D, partial)
+Redesigned and verified (unit + browser + screenshots). Rest of Phase D (viewmodel animation profiles, camera-shake setting, new equipment models) not started.
+
 ## Foundation done
 Git baseline + fix branch, `CLAUDE.md`, `AGENTS.md`, 10 path-scoped rules, `.gitignore`, asset checksum manifest, e2e suite, CI workflow (unrun), docs.
 
 ## Not done
-GitHub push (awaiting owner approval; no remote). `apps/client` restructure. Rendering/lighting audit and repair. Crosshair redesign. Viewmodel animation work. New equipment models. New urban environment and visual gate. GPU performance measurement. Mobile/Firefox/WebKit testing. Game-only runtime package.
+GitHub push (awaiting owner approval; no remote). `apps/client` restructure. Rendering/lighting audit and repair. Viewmodel animation work. New equipment models. New urban environment and visual gate. GPU performance measurement. Mobile/Firefox/WebKit testing. Game-only runtime package.
 
 ## Next
 1. Owner reviews repo contents/destination/visibility for the private GitHub push.
 2. Lighting/tone-mapping/color-space audit (code-only, no new assets).
-3. Crosshair redesign with live preview; viewmodel recoil/sway profiles.
+3. Viewmodel recoil/sway profiles and camera-shake setting (crosshair is done).
 4. Asset candidate list (Metro street slice, 2 equipment models) with real sources and licenses for owner sign-off.

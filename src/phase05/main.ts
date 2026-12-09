@@ -5,6 +5,7 @@ import { Hangar } from '../phase052/hangar';
 import { EQUIPMENT_CATALOG,type EquipmentId } from '../phase052/profile';
 import { ArenaAudio } from './audio';
 import { ArenaInput } from './input';
+import { DEFAULT_CROSSHAIR,loadCrosshair,saveCrosshair,sanitizeCrosshair,paintCrosshair,spreadTarget,smoothSpread,type CrosshairStyle } from './crosshair';
 const get=<T extends HTMLElement=HTMLElement>(s:string)=>document.getElementById(s) as T;
 const input=(s:string)=>get<HTMLInputElement>(s);
 const select=(s:string)=>get<HTMLSelectElement>(s);
@@ -45,19 +46,22 @@ function change(next:string){
 }
 const readSettings=()=>{let s:Record<string,unknown>={};try{s=JSON.parse(localStorage.getItem('rift05-settings')??'{}');}catch{}return s;};
 const opts=readSettings();
-for(const id of ['volume','sense','fov','reticleSize','reticleColor','reticleOpacity'])if(typeof opts[id]==='string')input(id).value=String(opts[id]);
+for(const id of ['volume','sense','fov'])if(typeof opts[id]==='string')input(id).value=String(opts[id]);
+const writeCrosshairForm=(x:CrosshairStyle)=>{input('xhThickness').value=String(x.thickness);input('xhLength').value=String(x.length);input('xhGap').value=String(x.gap);input('xhDotSize').value=String(x.dotSize);input('reticleOpacity').value=String(Math.round(x.opacity*100));input('reticleColor').value=x.color;select('xhMode').value=x.mode;input('xhOutline').checked=x.outline;input('markerDot').checked=x.dot;};
+const readCrosshairForm=():CrosshairStyle=>sanitizeCrosshair({thickness:input('xhThickness').value,length:input('xhLength').value,gap:input('xhGap').value,dotSize:input('xhDotSize').value,opacity:+input('reticleOpacity').value/100,color:input('reticleColor').value,mode:select('xhMode').value,outline:input('xhOutline').checked,dot:input('markerDot').checked});
+let crosshair=loadCrosshair(localStorage,opts);writeCrosshairForm(crosshair);let spread=0;
+const hudReticle=document.getElementById('reticle') as unknown as SVGSVGElement,previewReticle=document.getElementById('reticlePreview') as unknown as SVGSVGElement;
 if(opts.quality==='full'||opts.quality==='high')select('quality').value='high';else if(opts.quality==='medium')select('quality').value='medium';
 input('teamSymbols').checked=opts.teamSymbols!==false;
 input('reduced').checked=typeof opts.reduced==='boolean'?opts.reduced:matchMedia('(prefers-reduced-motion: reduce)').matches;
-input('markerDot').checked=opts.markerDot!==false;
 input('meter').checked=Boolean(opts.meter);
 const saveSettings=()=>{
  eventAudio.levelValue=+input('volume').value/100;hide('fps',!input('meter').checked);
- const c=input('reticleColor').value;
- const style=game.style;style.setProperty('--reticle-size',input('reticleSize').value+'px');style.setProperty('--reticle-color',c);style.setProperty('--reticle-opacity',String(+input('reticleOpacity').value/100));style.setProperty('--reticle-dot',input('markerDot').checked?'1':'0');
- try{localStorage.setItem('rift05-settings',JSON.stringify(Object.fromEntries([...['volume','sense','fov','reticleSize','reticleColor','reticleOpacity'].map(k=>[k,input(k).value]),...['meter','reduced','markerDot','teamSymbols'].map(k=>[k,input(k).checked]),['quality',select('quality').value]])));}catch{}
+ crosshair=readCrosshairForm();paintCrosshair(previewReticle,crosshair,0);paintCrosshair(hudReticle,crosshair,spread);saveCrosshair(localStorage,crosshair);
+ try{localStorage.setItem('rift05-settings',JSON.stringify(Object.fromEntries([...['volume','sense','fov'].map(k=>[k,input(k).value]),...['meter','reduced','teamSymbols'].map(k=>[k,input(k).checked]),['quality',select('quality').value]])));}catch{}
 };
 get('settings').addEventListener('input',saveSettings);saveSettings();
+get('xhReset').onclick=()=>{writeCrosshairForm(DEFAULT_CROSSHAIR);saveSettings();};
 input('teamSymbols').addEventListener('change',()=>{activeSymbols=input('teamSymbols').checked;artist?.setTeamSymbols(activeSymbols);});
 const hangar=new Hangar(prefix,()=>input('teamSymbols').checked);
 const controls=new ArenaInput(canvas,{
@@ -208,6 +212,7 @@ function renderLoop(){
  samples.push(raw);if(samples.length>100)samples.shift();
  for(const [id,cond]of [['hit',damageFlash>0],['confirm',confirmFlash>0],['elim',flashKind==='elim'],['aim',v.player.aiming],['run',v.player.motion==='Sprint'],['fx',fxLeft>0],['down',!v.player.alive]] as const)game.classList.toggle(id,cond);
  damageFlash-=dt;confirmFlash-=dt;fxLeft-=dt;
+ {const prev=spread;spread=smoothSpread(spread,crosshair.mode==='animated'?spreadTarget(v.player.motion,v.player.aiming,fxLeft>0,input('reduced').checked):0,dt);if(Math.abs(spread-prev)>.02)paintCrosshair(hudReticle,crosshair,spread);}
  artist.adjust(v,controls.yaw,controls.pitch,+input('fov').value,dt,input('reduced').checked);
  if(v.player.alive&&v.player.grounded&&(v.player.motion==='Walk'||v.player.motion==='Sprint')&&v.elapsed>=stepClock){eventAudio.cue('step',0,v.player.height>1.32?.50:.24);stepClock=v.elapsed+(v.player.motion==='Sprint'?.29:.44);}
  const start=performance.now();artist.frame();renderMs=performance.now()-start;

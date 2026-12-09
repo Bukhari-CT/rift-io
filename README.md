@@ -21,8 +21,8 @@ Do **not** open `dist/play.html` by double-click (`file://`): browsers block the
 | Command | What it does |
 |---|---|
 | `npm run typecheck` | `tsc --noEmit` |
-| `npm test` | 35 deterministic simulation tests (node:test), incl. full Metro/Dust matches for FFA/TDM × 3 bot levels |
-| `npm run test:e2e` | Real-browser regression in Chrome (needs `npm run build`): boot, file:// guard, movement, sprint, look, fire, reload, switch, pause, blur, crosshair. Software WebGL by default; `RIFT_GPU=1` for real GPU, `RIFT_HEADED=1` to watch, `CHROMIUM=…` to pick a browser |
+| `npm test` | 41 tests (node:test): deterministic simulation incl. full Metro/Dust matches for FFA/TDM × 3 bot levels, plus crosshair logic |
+| `npm run test:e2e` | Real-browser regression in Chrome (needs `npm run build`): boot, file:// guard, movement, sprint, look, fire, reload, switch, pause, blur, crosshair settings/preview/HUD (21 tests). Software WebGL by default; `RIFT_GPU=1` for real GPU, `RIFT_HEADED=1` to watch, `CHROMIUM=…` to pick a browser |
 | `npm run verify` | typecheck + build + unit + e2e |
 | `npm run assets:check` | verify `assets/manifests/runtime-assets.json` checksums are current |
 

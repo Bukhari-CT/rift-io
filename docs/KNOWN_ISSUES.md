@@ -13,7 +13,7 @@ Status as of 2026-12-09, branch `fix/v0.5.3-game-recovery`. "Verified" means obs
 ## Quality problems (owner-reported, confirmed by screenshot)
 - Metro District art is low-poly/blocky (Kenney kits: boxy cars, flat-shaded buildings), flat hazy lighting, little surface detail. Does not meet the commercial bar. Needs the visual-acceptance-gate street slice (directive §26).
 - RIFT AR-01 and Phantom P9 are the only playable equipment; Viper X9 and Spectre X do not exist. Distinct high-quality models still to be sourced.
-- Crosshair is a basic four-tick reticle; no thickness/gap/length/outline/style options, preview shows only size/color/opacity/dot.
+- Crosshair redesigned (2026-12-09, see CHANGELOG) with thickness/length/gap/outline/dot/color/opacity/static-or-animated and a live preview. Not yet verified on every map background or with pointer lock; hit-confirm marker (×) is unchanged from v0.5.3 and not redesigned. No camera-shake setting exists yet (reduced motion only).
 - Viewmodel feel (recoil, sway, idle/walk/run, reload, jump/land) not yet audited against the owner's "static" complaint.
 
 ## Unverified / not covered
