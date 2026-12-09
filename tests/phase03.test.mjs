@@ -6,7 +6,7 @@ const unpack=file=>{
  assert.equal(raw.toString('utf8',0,4),'glTF');assert.equal(raw.readUInt32LE(8),raw.length);
  const data=JSON.parse(raw.subarray(20,20+size));return {data,bin:raw.subarray(28+size)};
 };
-const old=unpack('public/phase02/recon.glb'),next=unpack('public/phase03/recon.glb');
+const old=unpack('public/lab/phase02/recon.glb'),next=unpack('public/characters/recon.glb');
 const take=(pack,access)=>{
  const a=pack.data.accessors[access],v=pack.data.bufferViews[a.bufferView],o=(v.byteOffset||0)+(a.byteOffset||0);
  return pack.bin.subarray(o,o+v.byteLength-(a.byteOffset||0));

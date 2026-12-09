@@ -25,7 +25,7 @@ function anglePressed(){choices('[data-angle]').forEach(b=>b.setAttribute('aria-
 function statCard(){
  const s=proof.models[mode];const pairs=s?[['Model size',(s.bytes/1024/1024).toFixed(2)+' MB'],['Triangles',s.tris.toLocaleString()],['Mesh primitives',String(s.meshes)],['Materials / textures',s.materials+' / '+s.textures],['Skins / joints',s.skins+' / '+s.joints],['Animation clips',String(s.animations.length)]]:[['Model','Inventory unavailable']];
  $('stats').replaceChildren(...pairs.flatMap(([a,b])=>{const k=document.createElement('dt'),v=document.createElement('dd');k.textContent=a;v.textContent=b;return [k,v]}));
- const dl=$<HTMLAnchorElement>('download');if(s){dl.href=base+'models/'+s.file;dl.download=s.file;dl.hidden=false;}else dl.hidden=true;
+ const dl=$<HTMLAnchorElement>('download');if(s){dl.href=base+'lab/models/'+s.file;dl.download=s.file;dl.hidden=false;}else dl.hidden=true;
 }
 function stageMeta(){
  const next=MODES[mode];value('sceneTitle',next.title);value('sceneSub',next.sub);value('stageAsset',next.code);document.title=next.title+' · RIFT.io';
@@ -113,5 +113,5 @@ if(lab){
  lab.position=(t,seconds)=>{const el=$<HTMLInputElement>('scrub');if(!el.matches(':active'))el.value=String(Math.round(t*1000));value('time',seconds.toFixed(2)+' s');};
  lab.tracking=x=>value('fps',x.fps.toFixed(1)+' FPS median · '+x.p95.toFixed(1)+' ms p95 · '+x.samples+' frames · '+x.draws+' active meshes');
 }
-try{const r=await fetch(base+'asset-inventory.json');if(r.ok)proof=await r.json();}catch{}
+try{const r=await fetch(base+'lab/asset-inventory.json');if(r.ok)proof=await r.json();}catch{}
 await selectMode('recon');

@@ -17,7 +17,7 @@ const hooks=registerHooks({
 });
 const {MatchSimulation,FIXED_STEP}=await import('../src/phase05/sim.ts');
 hooks.deregister();
-const map=JSON.parse(readFileSync(new URL('../public/phase053/metro/arena.json',import.meta.url),'utf8'));
+const map=JSON.parse(readFileSync(new URL('../public/maps/metro/arena.json',import.meta.url),'utf8'));
 test('Metro places legal spawns, has surface coverage and navigation on each side of the street',()=>{
  assert.equal(map.schema,'rift-metro/street-slice-v1');
  assert.equal(map.solid[0][4],0);

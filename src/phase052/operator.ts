@@ -155,7 +155,7 @@ export class OperatorPreview{
   const mm=new StandardMaterial('Stage',scene);mm.disableLighting=true;mm.emissiveColor=Color3.FromHexString('#26374A');mm.diffuseColor=Color3.Black();mm.specularColor=Color3.Black();deck.material=mm;
   const stripe=MeshBuilder.CreateTorus('Stage ring',{diameter:2.22,thickness:.010,tessellation:72},scene);const sm=new StandardMaterial('Stage light',scene);
   sm.emissiveColor=Color3.FromHexString('#365F74');sm.diffuseColor=Color3.Black();stripe.material=sm;
-  const url=new URL(this.base+'phase03/recon.glb',location.href);
+  const url=new URL(this.base+'characters/recon.glb',location.href);
   if(url.origin!==location.origin)throw Error('Operator preview only loads packaged local assets');
   const res=await fetch(url,{credentials:'same-origin',redirect:'error'});if(!res.ok)throw Error('Operator GLB unavailable');
   const bin=await res.arrayBuffer();if(bin.byteLength<20||bin.byteLength>30_000_000)throw Error('Operator GLB size invalid');

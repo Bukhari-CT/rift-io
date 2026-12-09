@@ -17,4 +17,4 @@ https://docs.ambientcg.com/license/
 
 Kenney models were transformed, placed and batched; texture atlases preserved.
 See asset-evidence.json for original archive SHA-256 and per-model attribution.
-All base application asset licenses remain unchanged in phase052/credits.txt.
+All base application asset licenses remain unchanged in ../../credits/field-credits.txt.

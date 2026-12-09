@@ -22,7 +22,7 @@ const server=createServer((req,res)=>{
 });
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const origin='http://127.0.0.1:'+server.address().port;
-const manifest=await fetch(origin+'/phase02/review.json').then(r=>r.ok?r.json():undefined);
+const manifest=await fetch(origin+'/lab/phase02/review.json').then(r=>r.ok?r.json():undefined);
 if(!pending){assert(manifest?.modified,'Requires built Phase 0.2 manifest and GLBs');await mkdir(dest,{recursive:true});}
 const args=['--no-sandbox','--disable-dev-shm-usage','--disable-background-timer-throttling','--disable-renderer-backgrounding'];
 const strong=['--enable-webgl','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader','--enable-gpu','--ignore-gpu-blocklist'];

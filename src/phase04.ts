@@ -203,7 +203,7 @@ export function mountPhase04(root:HTMLElement,base:string){
    if(!surveyMode||actorsLoaded||!layout.sample?.length)return;
    actorsLoaded=true;checkbox.disabled=true;
    try{
-     const {pack}=await asset('phase03/recon.glb');
+     const {pack}=await asset('characters/recon.glb');
      actorRoot=new TransformNode('Opt-in team visibility demonstrations',scene);
      for(const [i,r] of layout.sample.entries()){
        const actor=pack.instantiateModelsToScene(n=>n,true,{doNotInstantiate:true});
@@ -271,10 +271,10 @@ export function mountPhase04(root:HTMLElement,base:string){
    status('loading','Loading Dust Sector, traversal bounds, and the scanner rig…');open.disabled=true;viewport.hidden=false;
    try{
      if(!engine)makeScene();
-     const data=await req('phase04/arena.json');if(!data.ok)throw Error('Arena collision layout unavailable');
+     const data=await req('maps/dust/arena.json');if(!data.ok)throw Error('Arena collision layout unavailable');
      const body=await data.json();layout=validateLayout(body) as DustLayout;
      if(layout.survey){if(!Array.isArray(layout.survey)||layout.survey.length>8||layout.survey.some(s=>typeof s.label!=='string'||s.label.length>60||!Array.isArray(s.position)||s.position.length!==3||s.position.some(n=>typeof n!=='number'||!Number.isFinite(n))))throw Error('Invalid survey points');survey=layout.survey;}
-     const [arena,rig]=await Promise.all([asset('phase04/arena.glb'),asset('phase04/viewmodel.glb')]);
+     const [arena,rig]=await Promise.all([asset('maps/dust/arena.glb'),asset('lab/phase04/viewmodel.glb')]);
      arena.pack.addAllToScene();rig.pack.addAllToScene();
      renderAll=rig.pack.meshes.filter(n=>n.getTotalVertices()>0);
      for(const m of arena.pack.meshes.filter(n=>n.getTotalVertices()>0)){m.receiveShadows=true;shadows?.addShadowCaster(m);}

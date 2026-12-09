@@ -65,68 +65,68 @@
   "references": {
     "recon": [
       {
-        "file": "models/recon-neutral.png",
+        "file": "lab/models/recon-neutral.png",
         "name": "Neutral \u00be",
         "kind": "image",
         "angle": "three",
         "team": "neutral"
       },
       {
-        "file": "models/recon-blue.png",
+        "file": "lab/models/recon-blue.png",
         "name": "Blue \u00be",
         "kind": "image",
         "angle": "three",
         "team": "blue"
       },
       {
-        "file": "models/recon-red.png",
+        "file": "lab/models/recon-red.png",
         "name": "Red \u00be",
         "kind": "image",
         "angle": "three",
         "team": "red"
       },
       {
-        "file": "previews/recon-front.png",
+        "file": "lab/previews/recon-front.png",
         "name": "Front",
         "kind": "image",
         "angle": "front",
         "team": "neutral"
       },
       {
-        "file": "previews/recon-side.png",
+        "file": "lab/previews/recon-side.png",
         "name": "Side",
         "kind": "image",
         "angle": "side",
         "team": "neutral"
       },
       {
-        "file": "previews/recon-back.png",
+        "file": "lab/previews/recon-back.png",
         "name": "Rear",
         "kind": "image",
         "angle": "back",
         "team": "neutral"
       },
       {
-        "file": "previews/recon-motion.mp4",
+        "file": "lab/previews/recon-motion.mp4",
         "name": "Animated RECON reel",
         "kind": "video"
       }
     ],
     "viewmodel": [
       {
-        "file": "models/viewmodel-preview.png",
+        "file": "lab/models/viewmodel-preview.png",
         "name": "Hands and pulse equipment",
         "kind": "image"
       },
       {
-        "file": "previews/viewmodel-motion.mp4",
+        "file": "lab/previews/viewmodel-motion.mp4",
         "name": "Animated arms",
         "kind": "video"
       }
     ],
     "station": [
       {
-        "file": "previews/station-beauty.png",
+        "file": "lab/previews/station-beauty.png",
         "name": "Reactor sector",
         "kind": "image"
       }

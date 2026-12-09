@@ -1,7 +1,7 @@
 import {ArcRotateCamera,Color3,Color4,DirectionalLight,Engine,HemisphericLight,LoadAssetContainerAsync,MeshBuilder,PBRMaterial,Scene,StandardMaterial,TransformNode,Vector3,type AbstractMesh,type AnimationGroup,type AssetContainer,type InstantiatedEntries} from '@babylonjs/core';
 import {GLTFLoaderAnimationStartMode} from '@babylonjs/loaders/glTF/index.js';
 import {glbInventory} from './phase02';
-const modelFiles={recon:'phase03/recon.glb',baseline:'phase02/recon.glb'} as const;
+const modelFiles={recon:'characters/recon.glb',baseline:'lab/phase02/recon.glb'} as const;
 type Model=keyof typeof modelFiles;
 const materialIF=/^rift_team_/i, symbolIF=/^IFF_Symbol_/i;
 const teams=['neutral','blue','red'] as const;
@@ -264,7 +264,7 @@ export function mountPhase03(root:HTMLElement,base:string){
    show('Evidence',true);
    for(const id of ['Distance','Comparison'] as const){
     const img=UI<HTMLImageElement>('Static'+id);img.onload=()=>{img.parentElement!.hidden=false;};img.onerror=()=>{img.parentElement!.hidden=true;};
-    img.src=base+'phase03/'+id.toLowerCase()+'.jpg';
+    img.src=base+'lab/phase03/'+id.toLowerCase()+'.jpg';
    }
  }
  async function select(){

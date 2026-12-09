@@ -61,7 +61,7 @@ export class Lab {
  }
  getGlb(mode:Mode){
   if(!this.cache.has(mode)){
-   const p=SceneLoader.LoadAssetContainerAsync(import.meta.env.BASE_URL+'models/',MODES[mode].file,this.scene);
+   const p=SceneLoader.LoadAssetContainerAsync(import.meta.env.BASE_URL+'lab/models/',MODES[mode].file,this.scene);
    this.cache.set(mode,p);void p.catch(()=>this.cache.delete(mode));
   }
   return this.cache.get(mode)!;

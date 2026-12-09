@@ -21,7 +21,7 @@ class EquipmentPreview{
  reset(){this.camera.alpha=-Math.PI*.57;this.camera.beta=Math.PI*.43;this.camera.radius=2.6;}
  async select(slot:'primary'|'secondary'){
   const at=++this.stamp;
-  const pack=await glb(this.scene,this.prefix+'phase052/equipment/world-'+slot+'.glb');
+  const pack=await glb(this.scene,this.prefix+'equipment/world-'+slot+'.glb');
   if(at!==this.stamp){pack.dispose();return false;}
   this.pack?.dispose();this.root?.dispose();this.pack=pack;pack.addAllToScene();
   this.root=new TransformNode('Original fictional equipment',this.scene);

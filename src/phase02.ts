@@ -24,7 +24,7 @@ type Material=PBRMaterial|StandardMaterial;
 const count=(x:unknown)=>typeof x==='number'&&Number.isSafeInteger(x)&&x>=0;
 const clean=(x:unknown,n=160):x is string=>typeof x==='string'&&x.trim()===x&&x.length>0&&x.length<=n;
 const rec=(x:unknown):x is Record<string,unknown>=>typeof x==='object'&&x!==null&&!Array.isArray(x);
-const file=(x:unknown,extension:RegExp):x is string=>clean(x)&&/^phase0[12]\/(?:[a-z0-9_-]+\/)*[a-z0-9_-]+\.[a-z0-9]+$/i.test(x)&&extension.test(x);
+const file=(x:unknown,extension:RegExp):x is string=>clean(x)&&/^lab\/phase0[12]\/(?:[a-z0-9_-]+\/)*[a-z0-9_-]+\.[a-z0-9]+$/i.test(x)&&extension.test(x);
 const keys: (keyof Stats)[]=['bytes','triangles','materials','textures','joints','clips'];
 export function parsePhase02(x:unknown):Manifest{
  if(!rec(x)||x.version!==1)throw Error('Unsupported Phase 0.2 manifest.');
@@ -88,9 +88,9 @@ export async function mountPhase02(root:HTMLElement,base:string){
  const state=(name:string)=>{root.dataset.phase02State=name;};
  state('checking');
  const show=(id:string,yes:boolean)=>{$(id).hidden=!yes;};
- let manifest:Manifest={version:1,modified:{label:'Modified RECON',file:'phase02/recon.glb'}};
+ let manifest:Manifest={version:1,modified:{label:'Modified RECON',file:'lab/phase02/recon.glb'}};
  try{
-  const r=await req(base,'phase02/review.json');
+  const r=await req(base,'lab/phase02/review.json');
   if(r.ok&&r.headers.get('content-type')?.includes('json')){const raw=await r.text();if(raw.length>30_000)throw Error();manifest=parsePhase02(JSON.parse(raw));}
  }catch{state('unavailable');note('Phase 0.2 manifest unavailable or invalid. No review evidence loaded.');return;}
  const canvas=q<HTMLCanvasElement>('#p2View'),still=q<HTMLImageElement>('#p2Still');

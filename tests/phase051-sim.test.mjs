@@ -113,7 +113,7 @@ test('Hard bots do not acquire or fire at a player fully obscured by solid geome
 });
 
 test('repeat full Dust Sector matches exercise Easy, Intermediate, Hard in both FFA and TDM',()=>{
- const arena=JSON.parse(readFileSync(new URL('../public/phase04/arena.json',import.meta.url),'utf8'));
+ const arena=JSON.parse(readFileSync(new URL('../public/maps/dust/arena.json',import.meta.url),'utf8'));
  const summary=[];
  for(const mode of ['ffa','tdm'])for(const difficulty of ['easy','intermediate','hard']){
   const row={mode,difficulty,runs:0,elims:0,botShots:0,botHits:0,playerHits:0,playerDeaths:0,

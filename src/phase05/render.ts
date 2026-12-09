@@ -14,7 +14,7 @@ export type FieldLevel={
  symbols?:boolean;
  lighting?:(scene:Scene,sun:DirectionalLight,ambient:HemisphericLight)=>void;
 };
-export const DUST_LEVEL:Readonly<FieldLevel>={id:'dust',model:'phase04/arena.glb'};
+export const DUST_LEVEL:Readonly<FieldLevel>={id:'dust',model:'maps/dust/arena.glb'};
 function metroLight(scene:Scene,sun:DirectionalLight,ambient:HemisphericLight){
  scene.clearColor=Color4.FromHexString('#BBD4E8FF');
  scene.fogMode=Scene.FOGMODE_EXP;scene.fogDensity=.0051;scene.fogColor=hex('#B9CEDA');
@@ -104,13 +104,13 @@ export class FieldRenderer{
  }
 
  async load(){
-  const assetPath=this.quality==='high'?'phase03/recon.glb':'phase05/recon-lod40.glb';
+  const assetPath=this.quality==='high'?'characters/recon.glb':'characters/recon-lod40.glb';
   const [arena,body,primary,secondary,motion]=await Promise.all([
    glb(this.scene,this.prefix+this.level.model),
-   glb(this.scene,this.prefix+assetPath).catch(e=>{if(this.quality==='high')throw e;return glb(this.scene,this.prefix+'phase03/recon.glb');}),
+   glb(this.scene,this.prefix+assetPath).catch(e=>{if(this.quality==='high')throw e;return glb(this.scene,this.prefix+'characters/recon.glb');}),
    loadEquipmentVisual(this.scene,this.prefix,'primary','world'),
    loadEquipmentVisual(this.scene,this.prefix,'secondary','world'),
-   fetch(this.prefix+'phase051/equipment/actor-motion.json').then(r=>{if(!r.ok)throw Error('Missing RECON action overlays');return r.json() as Promise<MotionJSON>;}),
+   fetch(this.prefix+'characters/actor-motion.json').then(r=>{if(!r.ok)throw Error('Missing RECON action overlays');return r.json() as Promise<MotionJSON>;}),
    this.rig.load(this.prefix)
   ]);
   this.bodyPack=body;this.equipmentPacks={primary:primary.pack,secondary:secondary.pack};this.actorMotion=motion;arena.addAllToScene();

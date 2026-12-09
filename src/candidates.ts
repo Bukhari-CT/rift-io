@@ -13,8 +13,8 @@ const viewKeys = Object.keys(views) as View[];
 const record = (x:unknown):x is Record<string,unknown> => !!x && typeof x==='object' && !Array.isArray(x);
 const words = (x:unknown,n=240):x is string => typeof x==='string'&&x===x.trim()&&x.length>0&&x.length<=n;
 const asset = (x:unknown, id:string, extension:RegExp):x is string =>
- typeof x==='string' && x.length<=180 && x.startsWith('phase01/'+id+'/') &&
- /^phase01\/[a-z0-9-]+\/[a-zA-Z0-9_-]+\.[a-z0-9]+$/.test(x) && extension.test(x);
+ typeof x==='string' && x.length<=180 && x.startsWith('lab/phase01/'+id+'/') &&
+ /^lab\/phase01\/[a-z0-9-]+\/[a-zA-Z0-9_-]+\.[a-z0-9]+$/.test(x) && extension.test(x);
 const https=(x:unknown):x is string => {
  if(!words(x,500))return false;
  try{const u=new URL(x);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}
@@ -92,7 +92,7 @@ export async function mountCandidates(root:HTMLElement,base:string){
  const status=root.querySelector<HTMLElement>('[data-candidate-status]')!;
  const list=root.querySelector<HTMLElement>('[data-candidate-list]')!;
  const toolbar=root.querySelector<HTMLElement>('[data-candidate-angles]')!;
- const manifestUrl=new URL(base+'phase01/candidates.json',location.href);
+ const manifestUrl=new URL(base+'lab/phase01/candidates.json',location.href);
  if(manifestUrl.origin!==location.origin){status.textContent='Candidate comparison requires files on this site.';return;}
  let manifest:Manifest;
  try{

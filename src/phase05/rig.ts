@@ -5,8 +5,8 @@ export type Indicator='neutral'|'blue'|'red';
 export type EquipmentSource={pack:AssetContainer;path:string;fallback:boolean};
 const palette={blue:'#2979FF',red:'#FF354D'};
 export async function loadEquipmentVisual(scene:Scene,prefix:string,slot:Slot,layer:'first-person'|'world'):Promise<EquipmentSource>{
- const path=layer==='world'?'phase052/equipment/world-'+slot+'.glb':'phase052/equipment/'+slot+'.glb';
- const previous=(layer==='world'?'phase051':'phase05')+'/equipment/'+slot+'.glb';
+ const path=layer==='world'?'equipment/world-'+slot+'.glb':'equipment/'+slot+'.glb';
+ const previous='equipment/fallback/'+(layer==='world'?'world':'first-person')+'/'+slot+'.glb';
  try{return {pack:await glb(scene,prefix+path),path,fallback:false};}
  catch(error){
   console.warn('RIFT new '+layer+' '+slot+' visual unavailable; loading the previous released mesh.',error);

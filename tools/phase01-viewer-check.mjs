@@ -13,7 +13,7 @@ globalThis.location=new URL('http://localhost/rift/');
 const text={textContent:''}, empty={append(){assert.fail('unexpected candidate card');}}, controls={hidden:true};
 const mockRoot={querySelector:x=>({'[data-candidate-status]':text,'[data-candidate-list]':empty,'[data-candidate-angles]':controls})[x]};
 for(const [response,expected] of [[new Response(null,{status:404}),/Acquisition pending/],[Response.json({version:1,candidates:[]}),/Acquisition pending/],[Response.json({version:1,candidates:[{id:'invalid'}]}),/No candidate evidence loaded/],[new Response(null,{status:503}),/No candidate evidence loaded/]]){
- globalThis.fetch=async request=>{assert.equal(request.pathname,'/rift/phase01/candidates.json');return response;};
+ globalThis.fetch=async request=>{assert.equal(request.pathname,'/rift/lab/phase01/candidates.json');return response;};
  await mountCandidates(mockRoot,'/rift/');assert.match(text.textContent,expected);assert.equal(controls.hidden,true);
 }
 globalThis.fetch=actualFetch;delete globalThis.location;
@@ -70,7 +70,7 @@ try{
   assert(await page.locator('#download').isVisible());
  }
  // Browser-only route interception: validates rejection without packaging any demo record.
- await page.route('**/phase01/candidates.json',r=>r.fulfill({json:{version:1,candidates:[{id:'invalid',glb:'https://example.invalid/no.glb'}]}}));
+ await page.route('**/lab/phase01/candidates.json',r=>r.fulfill({json:{version:1,candidates:[{id:'invalid',glb:'https://example.invalid/no.glb'}]}}));
  await page.reload();
  await status.getByText(/No candidate evidence loaded/).waitFor();
  assert.equal(await page.locator('.candidate-card').count(),0);

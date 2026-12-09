@@ -22,9 +22,9 @@ const set=(id:string,s:string)=>{const e=get(id);if(e.textContent!==s)e.textCont
 const hide=(id:string,v:boolean)=>{const e=get(id);if(e.hidden!==v)e.hidden=v;};
 const clamp=(n:number,min:number,max:number)=>Math.max(min,Math.min(max,n));
 const maps={
- metro:{id:'metro',model:'phase053/metro/arena.glb',layout:'phase053/metro/arena.json',name:'Metro District',a:'METRO',b:'DISTRICT',number:'03',routes:'MAIN STREET · SHOP ROW · COURTYARD',desc:'An outdoor neighborhood block with shopfronts, apartment courtyards and parked vehicles.'},
- station:{id:'station',model:'phase052/station/arena.glb',layout:'phase052/station/arena.json',name:'RIFT Station',a:'RIFT',b:'STATION',number:'02',routes:'REACTOR · OBSERVATION · GANTRY',desc:'A research station with three connected routes.'},
- dust:{id:'dust',model:'phase04/arena.glb',layout:'phase04/arena.json',name:'Dust Sector',a:'DUST',b:'SECTOR',number:'01',routes:'ARCHIVE · YARD · RELAY HOUSE',desc:'The preserved desert arena from the previous playtest.'}
+ metro:{id:'metro',model:'maps/metro/arena.glb',layout:'maps/metro/arena.json',name:'Metro District',a:'METRO',b:'DISTRICT',number:'03',routes:'MAIN STREET · SHOP ROW · COURTYARD',desc:'An outdoor neighborhood block with shopfronts, apartment courtyards and parked vehicles.'},
+ station:{id:'station',model:'maps/station/arena.glb',layout:'maps/station/arena.json',name:'RIFT Station',a:'RIFT',b:'STATION',number:'02',routes:'REACTOR · OBSERVATION · GANTRY',desc:'A research station with three connected routes.'},
+ dust:{id:'dust',model:'maps/dust/arena.glb',layout:'maps/dust/arena.json',name:'Dust Sector',a:'DUST',b:'SECTOR',number:'01',routes:'ARCHIVE · YARD · RELAY HOUSE',desc:'The preserved desert arena from the previous playtest.'}
 } as const;
 const mapChoice=()=>{const selected=select('mapSelect').value;return selected==='metro'?maps.metro:selected==='dust'?maps.dust:maps.station;};
 const modeRender=():RenderQuality=>select('quality').value==='high'?'high':select('quality').value==='medium'?'medium':'low';

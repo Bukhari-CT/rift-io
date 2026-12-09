@@ -82,7 +82,7 @@ test('player damage, bot elimination/respawn, score result, and rematch work in 
  assert.equal(next.player.kills,0);assert.equal(next.player.deaths,0);assert.equal(next.player.health,100);assert.equal(next.events.length,0);
 });
 test('arena scenarios resolve through live AI for all three profiles and do not score friendly hits',()=>{
- const a=JSON.parse(readFileSync(new URL('../public/phase04/arena.json',import.meta.url),'utf8'));
+ const a=JSON.parse(readFileSync(new URL('../public/maps/dust/arena.json',import.meta.url),'utf8'));
  let lastDamage=0;
  for(const difficulty of ['easy','intermediate','hard']){
   const m=new MatchSimulation(a,{mode:'tdm',difficulty,blueBots:2,redBots:3,duration:37,scoreLimit:100},22);
