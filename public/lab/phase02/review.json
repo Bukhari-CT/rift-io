@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "original": {
+    "label": "Original \u00b7 Danly Tactical Suit",
+    "file": "lab/phase01/danly-suit/model.glb",
+    "stats": {
+      "bytes": 12931244,
+      "triangles": 31771,
+      "materials": 7,
+      "textures": 20,
+      "joints": 87,
+      "clips": 0
+    },
+    "fallback": {
+      "front": "lab/phase02/stills/original-studio-front.jpg",
+      "side": "lab/phase02/stills/original-studio-side.jpg",
+      "rear": "lab/phase02/stills/original-studio-rear.jpg",
+      "three": "lab/phase02/stills/original-studio-three.jpg"
+    },
+    "fallbackVariants": {
+      "neutral": {
+        "studio": {
+          "front": "lab/phase02/stills/original-studio-front.jpg",
+          "side": "lab/phase02/stills/original-studio-side.jpg",
+          "rear": "lab/phase02/stills/original-studio-rear.jpg",
+          "three": "lab/phase02/stills/original-studio-three.jpg"
+        },
+        "gameplay": {
+          "front": "lab/phase02/stills/original-gameplay-front.jpg",
+          "side": "lab/phase02/stills/original-gameplay-side.jpg",
+          "rear": "lab/phase02/stills/original-gameplay-rear.jpg",
+          "three": "lab/phase02/stills/original-gameplay-three.jpg"
+        }
+      }
+    }
+  },
+  "modified": {
+    "label": "RECON \u00b7 Phase 0.2 visual candidate",
+    "file": "lab/phase02/recon.glb",
+    "stats": {
+      "bytes": 5407124,
+      "triangles": 48497,
+      "materials": 18,
+      "textures": 23,
+      "joints": 87,
+      "clips": 12
+    },
+    "fallback": {
+      "front": "lab/phase02/stills/neutral-studio-front.jpg",
+      "side": "lab/phase02/stills/neutral-studio-side.jpg",
+      "rear": "lab/phase02/stills/neutral-studio-rear.jpg",
+      "three": "lab/phase02/stills/neutral-studio-three.jpg"
+    },
+    "fallbackVariants": {
+      "neutral": {
+        "studio": {
+          "front": "lab/phase02/stills/neutral-studio-front.jpg",
+          "side": "lab/phase02/stills/neutral-studio-side.jpg",
+          "rear": "lab/phase02/stills/neutral-studio-rear.jpg",
+          "three": "lab/phase02/stills/neutral-studio-three.jpg"
+        },
+        "gameplay": {
+          "front": "lab/phase02/stills/neutral-gameplay-front.jpg",
+          "side": "lab/phase02/stills/neutral-gameplay-side.jpg",
+          "rear": "lab/phase02/stills/neutral-gameplay-rear.jpg",
+          "three": "lab/phase02/stills/neutral-gameplay-three.jpg"
+        }
+      },
+      "blue": {
+        "studio": {
+          "front": "lab/phase02/stills/blue-studio-front.jpg",
+          "side": "lab/phase02/stills/blue-studio-side.jpg",
+          "rear": "lab/phase02/stills/blue-studio-rear.jpg",
+          "three": "lab/phase02/stills/blue-studio-three.jpg"
+        },
+        "gameplay": {
+          "front": "lab/phase02/stills/blue-gameplay-front.jpg",
+          "side": "lab/phase02/stills/blue-gameplay-side.jpg",
+          "rear": "lab/phase02/stills/blue-gameplay-rear.jpg",
+          "three": "lab/phase02/stills/blue-gameplay-three.jpg"
+        }
+      },
+      "red": {
+        "studio": {
+          "front": "lab/phase02/stills/red-studio-front.jpg",
+          "side": "lab/phase02/stills/red-studio-side.jpg",
+          "rear": "lab/phase02/stills/red-studio-rear.jpg",
+          "three": "lab/phase02/stills/red-studio-three.jpg"
+        },
+        "gameplay": {
+          "front": "lab/phase02/stills/red-gameplay-front.jpg",
+          "side": "lab/phase02/stills/red-gameplay-side.jpg",
+          "rear": "lab/phase02/stills/red-gameplay-rear.jpg",
+          "three": "lab/phase02/stills/red-gameplay-three.jpg"
+        }
+      }
+    }
+  },
+  "gear": [
+    {
+      "label": "Helmet and headset",
+      "nodes": [
+        "RECON_Helmet_Danly_shell_communications",
+        "RECON_Helmet_comms_team_-1",
+        "RECON_Helmet_brow_team_-1",
+        "RECON_Helmet_comms_team_1",
+        "RECON_Helmet_brow_team_1",
+        "RECON_Helmet_rear_id_bar_-1",
+        "RECON_Helmet_rear_id_bar_1"
+      ]
+    },
+    {
+      "label": "Visor assembly",
+      "nodes": [
+        "RECON_Visor_housing_brow",
+        "RECON_Visor_housing_cheek",
+        "RECON_Visor_upper_gasket",
+        "RECON_Visor_lower_gasket",
+        "RECON_Visor_blue_coat",
+        "RECON_Visor_polarized_surface",
+        "RECON_Visor_dark_gradient",
+        "RECON_Visor_opaque_backing",
+        "RECON_Visor_temporal_rail_-1",
+        "RECON_Visor_team_slash_-1",
+        "RECON_Visor_temporal_rail_1",
+        "RECON_Visor_team_slash_1"
+      ]
+    },
+    {
+      "label": "Telemetry pack",
+      "nodes": [
+        "rift_gear_pack_shell",
+        "rift_gear_pack_face",
+        "rift_gear_pack_strip",
+        "rift_gear_pack_seam"
+      ]
+    }
+  ]
+}

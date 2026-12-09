@@ -6,13 +6,24 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "tsc --noEmit && vite build",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test \"tests/unit/*.test.mjs\" \"tests/integration/*.test.mjs\"",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "node --test --test-concurrency=1 tests/e2e/*.e2e.mjs",
+    "verify": "npm run typecheck && npm run build && npm test && npm run test:e2e",
+    "assets:manifest": "node tools/build-asset-manifest.mjs",
+    "assets:check": "node tools/build-asset-manifest.mjs --check",
+    "build:full": "tsc --noEmit && vite build --mode full",
+    "test:unit": "node --test \"tests/unit/*.test.mjs\"",
+    "test:integration": "node --test \"tests/integration/*.test.mjs\""
   },
   "dependencies": {
     "@babylonjs/core": "9.38.1",
     "@babylonjs/loaders": "9.38.1"
   },
   "devDependencies": {
+    "@types/node": "24.10.1",
+    "playwright-core": "1.65.2",
     "typescript": "7.0.2",
     "vite": "8.4.1"
   }

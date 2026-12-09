@@ -7,3 +7,37 @@ __pycache__/
 /assets/phase052/station/source/
 /assets/phase052/station/*.blend1
 /phase052-browser-evidence/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build, test and tooling output
+build/
+coverage/
+test-results/
+playwright-report/
+*-browser-evidence/
+.vite/
+*.tsbuildinfo
+
+# Editor / OS / agent-local
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/settings.local.json
+.claude/*.local.*
+
+# Large editable masters and raw downloads (kept in external storage; see docs/ASSET_ACQUISITION.md)
+*.blend
+*.blend1
+*.7z
+*.rar
+*.exr
+*.hdr
+/assets/**/source/
+/assets/downloads/

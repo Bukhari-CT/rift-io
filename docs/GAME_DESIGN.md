@@ -1,0 +1,3 @@
+# Game design (current, as implemented)
+
+First-person arena shooter, offline vs labeled AI bots. Modes: Free for All (individual scores, neutral IFF), Team Deathmatch (personal outfits + team markers). Maps: Metro District (street slice), RIFT Station, Dust Sector. Operators: RECON, PHANTOM, SANDSTORM, GHOSTLINE, TITAN, ROGUE (cosmetic only; no gameplay difference). Equipment: RIFT AR-01 (primary), Phantom P9 (secondary); fictional systems. Bots: Easy / Intermediate / Hard. Guest profile and settings persist in localStorage. Controls are listed in the in-game Settings panel. No online play, ranks, store or progression.

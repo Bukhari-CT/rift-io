@@ -1,6 +1,6 @@
 from pathlib import Path
 import struct,json,re
-root=Path(__file__).resolve().parents[1]; pub=root/'public'
+root=Path(__file__).resolve().parents[1]; pub=root/'public'/'lab'; pub_root=root/'public'
 files={'recon':'recon.glb','viewmodel':'viewmodel-rift.glb','station':'rift-station-sector.glb'}
 def glb(p):
  raw=p.read_bytes();m,ver,l=struct.unpack_from('<4sII',raw);assert m==b'glTF' and ver==2 and l==len(raw),p
@@ -26,7 +26,7 @@ candidates=[('recon','recon-neutral.png','Neutral ¾','three','neutral'),('recon
 for cat,name,label,ang,team in candidates:
  found=next((p for p in [pub/'previews'/name,pub/'models'/name] if p.is_file()),None)
  if found:
-  row=dict(file=str(found.relative_to(pub)),name=label,kind='video' if name.endswith('.mp4') else 'image')
+  row=dict(file=str(found.relative_to(pub_root)),name=label,kind='video' if name.endswith('.mp4') else 'image')
   if ang:row['angle']=ang
   if team:row['team']=team
   refs[cat].append(row)

@@ -1,0 +1,20 @@
+METRO DISTRICT · STREET SLICE / 0.5.3
+
+Kenney: City Kit Suburban 2.0, Commercial 2.1, Roads 2.2, Car Kit 3.1,
+and Modular Buildings 2.1. Supplied archives each include License.txt,
+CC0 1.0. https://kenney.nl/support
+https://kenney.nl/assets/city-kit-suburban
+https://kenney.nl/assets/city-kit-commercial
+https://kenney.nl/assets/city-kit-roads
+https://kenney.nl/assets/car-kit
+https://kenney.nl/assets/modular-buildings
+
+ambientCG: Asphalt 012 and Paving Stones 092, CC0 1.0, 1K-JPG.
+Color, roughness and OpenGL normal maps were used; no displacement.
+https://ambientcg.com/view?id=Asphalt012
+https://ambientcg.com/view?id=PavingStones092
+https://docs.ambientcg.com/license/
+
+Kenney models were transformed, placed and batched; texture atlases preserved.
+See asset-evidence.json for original archive SHA-256 and per-model attribution.
+All base application asset licenses remain unchanged in ../../credits/field-credits.txt.

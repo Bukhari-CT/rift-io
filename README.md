@@ -1,50 +1,51 @@
-# RIFT.io — Phase 0 asset review
-This is the review lab, not a playable FPS. Open the private review URL if supplied. To open the included local build with Python 3, run:
-```
-python3 tools/start-review.py
-```
-On Windows use `py tools/start-review.py`. The script opens the bundled `dist/` on a loopback port. Desktop Chromium/Firefox with WebGL is recommended. If WebGL cannot initialize, the lab shows **actual Blender renders and motion clips** and hides controls it cannot honor.
+# RIFT.io
 
-## What's included
-- **RECON:** production GLB, one 20-joint skin, modular pack / utilities / goggles, and 19 authored clips. Orbit or use Front / Side / Rear / ¾, change only team accents, toggle kit, play / pause / scrub. The separate documented CC0 retarget bank is a motion candidate library, not loaded by the shipping viewer.
-- **First-person rig:** separate animated arm and glove model, seven clips, original fictional nonfunctional pulse equipment and a standalone prop GLB.
-- **RIFT Station:** one reactor sector and four independent modules. Dust Sector and The Cage are sourcing/design notes only.
-- **Evidence:** final production GLBs, pre-rendered PNGs and clips, tool provenance, asset statistics, a browser-rendered evidence folder, and source pipelines. No gameplay development or Adobe upload occurred.
+Competitive browser FPS in development (TypeScript · Babylon.js 9.38.1 · Vite 8). Target: commercial web release.
 
-## Build and validate
-Use Node 24 and Python 3.10+:
+**Status (v0.5.3 + recovery fixes): offline playtest build.** You play against labeled AI bots on three maps (Metro District, RIFT Station, Dust Sector) in Free for All or Team Deathmatch. There is **no online multiplayer**. Art quality is not yet at the commercial bar; see `docs/KNOWN_ISSUES.md` and `docs/ROADMAP.md`.
+
+## Quick start (Node 24, Google Chrome/Chromium)
 ```
 npm ci
-python3 tools/inventory.py
-npm test
+npm run dev          # http://127.0.0.1:5173/play.html
+```
+Production build and local play:
+```
 npm run build
+npm run preview      # serves dist/ ; open /play.html
+# or, for the standalone offline package: python3 tools/play-offline.py
 ```
-Model construction uses Blender 4.3.2. Reproduction commands, sources, individual rights and any tool limitations are in docs/ASSET_LICENSES.md, the three asset provenance files, and docs/CAPABILITY_REPORT.md. Run the standalone renderer fixture after a build with Playwright Core available and `CHROMIUM` pointing at a compatible Chromium executable:
+Do **not** open `dist/play.html` by double-click (`file://`): browsers block the game scripts. The page now says so instead of failing silently.
+
+## Commands
+| Command | What it does |
+|---|---|
+| `npm run typecheck` | `tsc --noEmit` |
+| `npm run build:full` | Same as build plus the legacy review lab (`index.html`, `public/lab/`) |
+| `npm test` | 41 tests (node:test): deterministic simulation incl. full Metro/Dust matches for FFA/TDM × 3 bot levels, plus crosshair logic |
+| `npm run test:e2e` | Real-browser regression in Chrome (needs `npm run build`): boot, file:// guard, movement, sprint, look, fire, reload, switch, pause, blur, crosshair settings/preview/HUD (23 tests incl. lab). Software WebGL by default; `RIFT_GPU=1` for real GPU, `RIFT_HEADED=1` to watch, `CHROMIUM=…` to pick a browser |
+| `npm run verify` | typecheck + build + unit + e2e |
+| `npm run assets:check` | verify `assets/manifests/runtime-assets.json` checksums are current |
+
+Results and what is not covered: `docs/TEST_REPORT.md`.
+
+## Assets
+Runtime assets are in `public/` (tracked, ~110 MB). Archival masters (Blender files, creator ZIPs, old offline builds) are not in git; see `docs/ASSET_ACQUISITION.md`. Licenses and credits: `docs/ASSET_LICENSES.md`, `public/*/credits.txt`. One equipment derivative is CC BY-SA 4.0.
+
+## Contributing
+Branch from `develop`/`main` as `feature/*` or `fix/*`, conventional commits, run `npm run verify`, update docs. Rules for humans and agents: `CLAUDE.md`, `AGENTS.md`, `.claude/rules/`.
+
+## Repository layout
 ```
-CHROMIUM=/path/to/chromium node tools/webgl-audit.mjs
+src/          game · sim · input · render · audio · hud · profile · characters · menu · lab
+public/       maps/ characters/ equipment/ credits/ (shipped) · lab/ (review lab only, not shipped)
+tests/        unit/ · integration/ · e2e/
+tools/        launchers, asset pipeline scripts, browser audits
+assets/       manifests (checksums); sources live outside git
+docs/         architecture (with old→new path table), status, issues, reports, asset docs
+.claude/rules path-scoped development rules
 ```
+Legacy asset-review lab: `index.html` (previous README: `docs/LEGACY_README_v0.5.2.md`).
 
-## Phase 0.2 visual review
-The lab now includes an evidence-backed production candidate panel with the original Danly Suit and adapted RECON, exact team material colors, review lighting and verified gear switches. The Phase 0 and 0.1 sections above are retained. See `docs/PHASE_02_RECON.md`, `public/phase02/credits.txt` and `assets/phase02/`. Candidate approval is separate from file, browser and animation validation.
-
-## Phase 0.5 — Dust Sector offline matches
-
-Open `play.html` from a local HTTP server or select **Play v0.5** in the lab. The v0.4
-survey remains available under its existing anchor. In the distributed offline build,
-run `python3 tools/play-offline.py` (Windows: `py tools/play-offline.py`); no account,
-internet connection, npm install, or multiplayer server is needed for the extracted build.
-WebGL and a keyboard/mouse are recommended. See `docs/PHASE_05.md` and the runtime Credits.
-
-## v0.5.1 — corrective owner playtest
-
-v0.5 is preserved separately and was rejected in the owner’s hands-on test.
-v0.5.1 is a repair candidate, not an approved release. See
-[repair notes](docs/PHASE_051.md), [public reference review](docs/PHASE_051_REFERENCES.md),
-and the separate verification folder. No online mode, new map, operators, or progression were added.
-
-## Phase 0.5.2 — Station, skins and the field profile
-
-From the review lab choose **Play v0.5.2**. The offline launch procedure is unchanged:
-extract the build and run python3 tools/play-offline.py (Windows: py tools/play-offline.py).
-See DEVELOPMENT_STATUS.md and the accompanying QA report. Historic milestones remain archived;
-production multiplayer is not implemented.
+## Known limitations
+No GPU performance data, no pointer-lock automation, art below target, two equipment items only, CI unverified, mobile untested. Full list: `docs/KNOWN_ISSUES.md`.

@@ -21,7 +21,7 @@ const assetMap=new Map();
 for(const id of wanted){
  assert(/^[a-z0-9-]+$/.test(id),'Candidate id must be a local slug');
  const override=args.find(x=>x.startsWith('--model='+id+'='))?.slice(9+id.length);
- const file=resolve(override??'public/phase01/'+id+'/model.glb');
+ const file=resolve(override??'public/lab/phase01/'+id+'/model.glb');
  const yawOverride=args.find(x=>x.startsWith('--yaw='+id+'='))?.slice(7+id.length);
  let review;
  try{review=JSON.parse(await readFile(resolve('../rift-phase01-sourcing/qa/'+id+'/inspection.json'),'utf8'));}catch{}

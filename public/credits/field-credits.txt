@@ -1,0 +1,18 @@
+RIFT.IO / v0.5.2 — offline playtest credits
+
+Station modular art: Quaternius, Modular Sci-Fi MegaKit Standard, CC0 1.0.
+https://quaternius.itch.io/modular-sci-fi-megakit
+https://opengameart.org/content/modular-sci-fi-megakit
+Selected geometry and texture derivatives were sized, placed and batched for the Station.
+New structures, layout, sound and typography are RIFT playtest work.
+
+RIFT AR-01 and Phantom P9: fictional nonfunctional game art.
+For exact artist attribution, terms and modifications: ../equipment/credits.txt
+AR-01 visual derivative retains CC BY-SA 4.0; it is a separately attributable model, not app code.
+
+RECON character, adapted hands, outfit materials, team markers and six personal variants:
+based on the DanlyVostok tactical suit under CC BY 4.0; preserved original texture maps,
+with changes to material palettes, mesh visibility, lighting and runtime presentation.
+Animation derivatives: Quaternius UAL, CC0. See field-credits-v0.5.txt and ../maps/dust/credits.txt.
+Dust Sector original licensed assets remain credited separately and unchanged.
+No paid assets, proprietary audio, or third-party runtime services are required.
