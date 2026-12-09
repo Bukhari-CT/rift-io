@@ -1,6 +1,6 @@
 /** RIFT.io Phase 0.5. Fixed-tick, engine-independent local match authority. */
-import {Walker,validateLayout,type Box,type Layout,type MotionState} from '../phase04/movement';
-import {DEFAULT_PROFILE,EQUIPMENT_CATALOG,OPERATOR_IDS,normalizeProfile,type EquipmentId,type GuestProfile,type Loadout,type OperatorId} from '../phase052/profile.ts';
+import {Walker,validateLayout,type Box,type Layout,type MotionState} from './movement';
+import {DEFAULT_PROFILE,EQUIPMENT_CATALOG,OPERATOR_IDS,normalizeProfile,type EquipmentId,type GuestProfile,type Loadout,type OperatorId} from '../profile/profile.ts';
 
 export type Vec3=[number,number,number];
 export type Team='blue'|'red';

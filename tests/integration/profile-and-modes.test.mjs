@@ -6,18 +6,18 @@ import {fileURLToPath} from 'node:url';
 
 const hooks=registerHooks({
  resolve(specifier,context,next){
-  if(specifier==='../phase04/movement'&&context.parentURL?.includes('/phase05/sim.ts'))return next(specifier+'.ts',context);
+  if(specifier==='./movement'&&context.parentURL?.includes('/sim/sim.ts'))return next(specifier+'.ts',context);
   return next(specifier,context);
  },
  load(url,context,next){
-  if(url.includes('/phase05/sim.ts')||url.includes('/phase04/movement.ts'))
+  if(url.includes('/sim/sim.ts')||url.includes('/sim/movement.ts'))
    return {shortCircuit:true,format:'module',source:stripTypeScriptTypes(readFileSync(fileURLToPath(url),'utf8'),{mode:'transform'})};
   return next(url,context);
  }
 });
-const {MatchSimulation,EQUIPMENT,FIXED_STEP}=await import('../src/phase05/sim.ts');
+const {MatchSimulation,EQUIPMENT,FIXED_STEP}=await import('../../src/sim/sim.ts');
 hooks.deregister();
-const {DEFAULT_PROFILE,PROFILE_STORAGE_KEY,OPERATOR_IDS,EQUIPMENT_CATALOG,normalizeProfile,validateUsername,loadProfile,saveProfile,equipmentOptions}=await import('../src/phase052/profile.ts');
+const {DEFAULT_PROFILE,PROFILE_STORAGE_KEY,OPERATOR_IDS,EQUIPMENT_CATALOG,normalizeProfile,validateUsername,loadProfile,saveProfile,equipmentOptions}=await import('../../src/profile/profile.ts');
 const store=()=>{const data=new Map();return {getItem:key=>data.get(key)??null,setItem:(key,value)=>data.set(key,value)};};
 const arena={spawn:[0,0,-4,0],bounds:[-8,8,-10,10],solid:[],spawns:{blue:[[0,0,-4]],red:[[0,0,4]]}};
 const config={mode:'ffa',botCount:1,difficulty:'hard',duration:35,scoreLimit:50};

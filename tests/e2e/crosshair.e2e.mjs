@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {startServer,launch,openPage,startMatch,readGame,waitTicks,waitAlive} from './harness.mjs';
 
 let server,browser,ctx,page,errors;
-const CENTER=56; // CROSSHAIR_VIEW/2 in src/phase05/crosshair.ts
+const CENTER=56; // CROSSHAIR_VIEW/2 in src/hud/crosshair.ts
 before(async()=>{server=await startServer();browser=await launch();({context:ctx,page,errors}=await openPage(browser,server.origin+'/play.html'));});
 after(async()=>{await ctx?.close();await browser?.close();await server?.close();});
 

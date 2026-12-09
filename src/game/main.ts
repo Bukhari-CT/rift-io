@@ -1,11 +1,12 @@
 import './style.css';
-import { MatchSimulation, EQUIPMENT, type Arena, type MatchConfig, type MatchEvent, type MatchView, type PlayerInput } from './sim';
-import { FieldRenderer,type RenderQuality,type FieldLevel } from './render';
-import { Hangar } from '../phase052/hangar';
-import { EQUIPMENT_CATALOG,type EquipmentId } from '../phase052/profile';
-import { ArenaAudio } from './audio';
-import { ArenaInput } from './input';
-import { DEFAULT_CROSSHAIR,loadCrosshair,saveCrosshair,sanitizeCrosshair,paintCrosshair,spreadTarget,smoothSpread,type CrosshairStyle } from './crosshair';
+import { MatchSimulation, EQUIPMENT, type Arena, type MatchConfig, type MatchEvent, type MatchView, type PlayerInput } from '../sim/sim';
+import { FieldRenderer,type RenderQuality,type FieldLevel } from '../render/render';
+import { Hangar } from '../menu/hangar';
+import { EQUIPMENT_CATALOG,type EquipmentId } from '../profile/profile';
+import { ArenaAudio } from '../audio/audio';
+import { ArenaInput } from '../input/input';
+import { mapById } from './maps';
+import { DEFAULT_CROSSHAIR,loadCrosshair,saveCrosshair,sanitizeCrosshair,paintCrosshair,spreadTarget,smoothSpread,type CrosshairStyle } from '../hud/crosshair';
 const get=<T extends HTMLElement=HTMLElement>(s:string)=>document.getElementById(s) as T;
 const input=(s:string)=>get<HTMLInputElement>(s);
 const select=(s:string)=>get<HTMLSelectElement>(s);
@@ -21,12 +22,7 @@ let flashKind='hit',tail:{items:MatchEvent[];seen:number}={items:[],seen:0},fxLe
 const set=(id:string,s:string)=>{const e=get(id);if(e.textContent!==s)e.textContent=s;};
 const hide=(id:string,v:boolean)=>{const e=get(id);if(e.hidden!==v)e.hidden=v;};
 const clamp=(n:number,min:number,max:number)=>Math.max(min,Math.min(max,n));
-const maps={
- metro:{id:'metro',model:'maps/metro/arena.glb',layout:'maps/metro/arena.json',name:'Metro District',a:'METRO',b:'DISTRICT',number:'03',routes:'MAIN STREET · SHOP ROW · COURTYARD',desc:'An outdoor neighborhood block with shopfronts, apartment courtyards and parked vehicles.'},
- station:{id:'station',model:'maps/station/arena.glb',layout:'maps/station/arena.json',name:'RIFT Station',a:'RIFT',b:'STATION',number:'02',routes:'REACTOR · OBSERVATION · GANTRY',desc:'A research station with three connected routes.'},
- dust:{id:'dust',model:'maps/dust/arena.glb',layout:'maps/dust/arena.json',name:'Dust Sector',a:'DUST',b:'SECTOR',number:'01',routes:'ARCHIVE · YARD · RELAY HOUSE',desc:'The preserved desert arena from the previous playtest.'}
-} as const;
-const mapChoice=()=>{const selected=select('mapSelect').value;return selected==='metro'?maps.metro:selected==='dust'?maps.dust:maps.station;};
+const mapChoice=()=>mapById(select('mapSelect').value);
 const modeRender=():RenderQuality=>select('quality').value==='high'?'high':select('quality').value==='medium'?'medium':'low';
 const title=(slot:'primary'|'secondary',id:EquipmentId)=>artist?.equipmentVisuals.firstPerson[slot]?.fallback?(slot==='secondary'?'LUMA-2':'ARC-7'):EQUIPMENT_CATALOG[id].name;
 const paintBrief=()=>{

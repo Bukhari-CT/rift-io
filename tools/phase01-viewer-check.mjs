@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
 import {resolve, sep, extname} from 'node:path';
-import {mountCandidates, validateManifest} from '../src/candidates.ts';
+import {mountCandidates, validateManifest} from '../src/lab/candidates.ts';
 assert.deepEqual(validateManifest({version:1,candidates:[]}),{version:1,candidates:[]});
 assert.throws(()=>validateManifest({version:2,candidates:[]}));
 assert.throws(()=>validateManifest({version:1,candidates:[{id:'invalid',glb:'https://invalid.example/no.glb'}]}));

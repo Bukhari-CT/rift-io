@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-const path=f=>new URL('../public/'+f,import.meta.url);
+const path=f=>new URL('../../public/'+f,import.meta.url);
 const glb=(f)=>{
  const buf=readFileSync(path(f));assert.equal(buf.toString('utf8',0,4),'glTF');
  assert.equal(buf.readUInt32LE(8),buf.length);return JSON.parse(buf.toString('utf8',20,20+buf.readUInt32LE(12)));

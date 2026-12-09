@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-const X=await import('../src/phase05/crosshair.ts');
+const X=await import('../../src/hud/crosshair.ts');
 const {DEFAULT_CROSSHAIR:D,CROSSHAIR_LIMITS:L,CENTER,CROSSHAIR_VIEW}=X;
 const store=(init={})=>{const m=new Map(Object.entries(init));return {getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v),m};};
 

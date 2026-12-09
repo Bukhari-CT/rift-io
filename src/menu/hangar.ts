@@ -1,7 +1,7 @@
 import { ArcRotateCamera,Color3,Color4,DirectionalLight,Engine,HemisphericLight,Scene,TransformNode,Vector3,type AssetContainer } from '@babylonjs/core';
-import { glb } from '../phase05/rig';
-import { OperatorPreview,OPERATOR_SKINS,type OperatorTeam,type OperatorId } from './operator';
-import { EQUIPMENT_CATALOG, equipmentOptions,loadProfile,saveProfile,validateUsername,type EquipmentId,type GuestProfile,type PrimaryId,type SecondaryId } from './profile';
+import { glb } from '../render/rig';
+import { OperatorPreview,OPERATOR_SKINS,type OperatorTeam,type OperatorId } from '../characters/operator';
+import { EQUIPMENT_CATALOG, equipmentOptions,loadProfile,saveProfile,validateUsername,type EquipmentId,type GuestProfile,type PrimaryId,type SecondaryId } from '../profile/profile';
 const by=<T extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as T;
 const val=(id:string,s:string)=>{by(id).textContent=s;};
 class EquipmentPreview{

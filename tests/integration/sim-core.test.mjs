@@ -6,17 +6,17 @@ import {registerHooks,stripTypeScriptTypes} from 'node:module';
 
 const hooks=registerHooks({
  resolve(specifier,context,next){
-  if(specifier==='../phase04/movement'&&context.parentURL?.includes('/phase05/sim.ts'))return next(specifier+'.ts',context);
+  if(specifier==='./movement'&&context.parentURL?.includes('/sim/sim.ts'))return next(specifier+'.ts',context);
   return next(specifier,context);
  },
  load(url,context,next){
-  if(url.includes('/phase05/sim.ts')||url.includes('/phase04/movement.ts')){
+  if(url.includes('/sim/sim.ts')||url.includes('/sim/movement.ts')){
    return {shortCircuit:true,format:'module',source:stripTypeScriptTypes(readFileSync(fileURLToPath(url),'utf8'),{mode:'transform'})};
   }
   return next(url,context);
  }
 });
-const {MatchSimulation,EQUIPMENT,PLAYER_ID,BOT_PROFILES,normalizeMatchConfig}=await import('../src/phase05/sim.ts');
+const {MatchSimulation,EQUIPMENT,PLAYER_ID,BOT_PROFILES,normalizeMatchConfig}=await import('../../src/sim/sim.ts');
 hooks.deregister();
 const T=1/60;
 const open=(solid=[])=>({
@@ -82,7 +82,7 @@ test('player damage, bot elimination/respawn, score result, and rematch work in 
  assert.equal(next.player.kills,0);assert.equal(next.player.deaths,0);assert.equal(next.player.health,100);assert.equal(next.events.length,0);
 });
 test('arena scenarios resolve through live AI for all three profiles and do not score friendly hits',()=>{
- const a=JSON.parse(readFileSync(new URL('../public/maps/dust/arena.json',import.meta.url),'utf8'));
+ const a=JSON.parse(readFileSync(new URL('../../public/maps/dust/arena.json',import.meta.url),'utf8'));
  let lastDamage=0;
  for(const difficulty of ['easy','intermediate','hard']){
   const m=new MatchSimulation(a,{mode:'tdm',difficulty,blueBots:2,redBots:3,duration:37,scoreLimit:100},22);

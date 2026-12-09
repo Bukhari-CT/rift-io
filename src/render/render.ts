@@ -1,8 +1,8 @@
 import {Animation,AnimationGroup,AssetContainer,Color3,Color4,DirectionalLight,Engine,FreeCamera,HemisphericLight,MeshBuilder,PointLight,Quaternion,Scene,ShadowGenerator,TransformNode,Vector3,type AbstractMesh,type LinesMesh} from '@babylonjs/core';
 import {ViewRig,glb,loadEquipmentVisual,type Slot,type EquipmentSource,type Indicator} from './rig';
-import {applyOperatorAppearance,normalizeOperator,createAppearancePool,type AppearancePool} from '../phase052/operator';
+import {applyOperatorAppearance,normalizeOperator,createAppearancePool,type AppearancePool} from '../characters/operator';
 import {applyArenaArt} from './arenaArt';
-import type {MatchSimulation} from './sim';
+import type {MatchSimulation} from '../sim/sim';
 type View=ReturnType<MatchSimulation['view']>;
 type Pilot=View['actors'][number];
 export type RenderQuality='low'|'medium'|'high';

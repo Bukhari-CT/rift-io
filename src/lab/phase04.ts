@@ -1,6 +1,6 @@
 import {Color3,Color4,DirectionalLight,Engine,FreeCamera,HemisphericLight,LoadAssetContainerAsync,MeshBuilder,PBRMaterial,Scene,ShadowGenerator,StandardMaterial,TransformNode,Vector3,type AbstractMesh,type AnimationGroup} from '@babylonjs/core';
 import {GLTFLoaderAnimationStartMode} from '@babylonjs/loaders/glTF/index.js';
-import {Walker,validateLayout,type Layout} from './phase04/movement';
+import {Walker,validateLayout,type Layout} from '../sim/movement';
 import {glbInventory} from './phase02';
 const v=(x=0,y=0,z=0)=>new Vector3(x,y,z);
 const hex=(c:string)=>Color3.FromHexString(c);

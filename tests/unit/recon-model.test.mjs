@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const unpack=file=>{
- const raw=readFileSync(new URL('../'+file,import.meta.url)), size=raw.readUInt32LE(12);
+ const raw=readFileSync(new URL('../../'+file,import.meta.url)), size=raw.readUInt32LE(12);
  assert.equal(raw.toString('utf8',0,4),'glTF');assert.equal(raw.readUInt32LE(8),raw.length);
  const data=JSON.parse(raw.subarray(20,20+size));return {data,bin:raw.subarray(28+size)};
 };

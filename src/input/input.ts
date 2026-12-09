@@ -1,4 +1,4 @@
-import type {Equipment,PlayerInput} from './sim';
+import type {Equipment,PlayerInput} from '../sim/sim';
 const clamp=(x:number,min:number,max:number)=>Math.max(min,Math.min(max,x));
 const codes=new Set(['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','ShiftLeft','ShiftRight','ControlLeft','ControlRight','KeyC','Space','KeyF','KeyV','KeyR','KeyI','KeyQ','Digit1','Digit2','Tab','Escape','KeyP']);
 const impulsive=new Set(['Space','KeyF','KeyR','KeyI','KeyQ','Digit1','Digit2','MouseFire']);

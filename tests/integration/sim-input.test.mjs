@@ -6,17 +6,17 @@ import {registerHooks,stripTypeScriptTypes} from 'node:module';
 
 const hooks=registerHooks({
  resolve(specifier,context,next){
-  if(specifier==='../phase04/movement'&&context.parentURL?.includes('/phase05/sim.ts'))return next(specifier+'.ts',context);
+  if(specifier==='./movement'&&context.parentURL?.includes('/sim/sim.ts'))return next(specifier+'.ts',context);
   return next(specifier,context);
  },
  load(url,context,next){
-  if(url.includes('/phase05/sim.ts')||url.includes('/phase04/movement.ts')){
+  if(url.includes('/sim/sim.ts')||url.includes('/sim/movement.ts')){
    return {shortCircuit:true,format:'module',source:stripTypeScriptTypes(readFileSync(fileURLToPath(url),'utf8'),{mode:'transform'})};
   }
   return next(url,context);
  }
 });
-const {MatchSimulation,EQUIPMENT,PLAYER_ID,BOT_PROFILES,normalizeMatchConfig}=await import('../src/phase05/sim.ts');
+const {MatchSimulation,EQUIPMENT,PLAYER_ID,BOT_PROFILES,normalizeMatchConfig}=await import('../../src/sim/sim.ts');
 hooks.deregister();
 const T=1/60;
 const open=(solid=[])=>({
@@ -113,7 +113,7 @@ test('Hard bots do not acquire or fire at a player fully obscured by solid geome
 });
 
 test('repeat full Dust Sector matches exercise Easy, Intermediate, Hard in both FFA and TDM',()=>{
- const arena=JSON.parse(readFileSync(new URL('../public/maps/dust/arena.json',import.meta.url),'utf8'));
+ const arena=JSON.parse(readFileSync(new URL('../../public/maps/dust/arena.json',import.meta.url),'utf8'));
  const summary=[];
  for(const mode of ['ffa','tdm'])for(const difficulty of ['easy','intermediate','hard']){
   const row={mode,difficulty,runs:0,elims:0,botShots:0,botHits:0,playerHits:0,playerDeaths:0,

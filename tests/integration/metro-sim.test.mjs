@@ -6,18 +6,18 @@ import {fileURLToPath} from 'node:url';
 
 const hooks=registerHooks({
  resolve(specifier,context,next){
-  if(specifier==='../phase04/movement'&&context.parentURL?.includes('/phase05/sim.ts'))return next(specifier+'.ts',context);
+  if(specifier==='./movement'&&context.parentURL?.includes('/sim/sim.ts'))return next(specifier+'.ts',context);
   return next(specifier,context);
  },
  load(url,context,next){
-  if(url.includes('/phase05/sim.ts')||url.includes('/phase04/movement.ts'))
+  if(url.includes('/sim/sim.ts')||url.includes('/sim/movement.ts'))
    return {shortCircuit:true,format:'module',source:stripTypeScriptTypes(readFileSync(fileURLToPath(url),'utf8'),{mode:'transform'})};
   return next(url,context);
  }
 });
-const {MatchSimulation,FIXED_STEP}=await import('../src/phase05/sim.ts');
+const {MatchSimulation,FIXED_STEP}=await import('../../src/sim/sim.ts');
 hooks.deregister();
-const map=JSON.parse(readFileSync(new URL('../public/maps/metro/arena.json',import.meta.url),'utf8'));
+const map=JSON.parse(readFileSync(new URL('../../public/maps/metro/arena.json',import.meta.url),'utf8'));
 test('Metro places legal spawns, has surface coverage and navigation on each side of the street',()=>{
  assert.equal(map.schema,'rift-metro/street-slice-v1');
  assert.equal(map.solid[0][4],0);
