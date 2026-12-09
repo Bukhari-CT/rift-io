@@ -4,7 +4,7 @@
 
 /* Readable before input capture and against both extremes of arena lighting. */
 #board,#board *{pointer-events:none}
-#reticle,#game.aim #reticle,#game.run #reticle,#game.fx #reticle{width:112px;height:112px;background:none;border:0;overflow:visible;transition:none;pointer-events:none}
+#reticle,#game.aim #reticle,#game.run #reticle,#game.fx #reticle{width:112px;height:112px;background:none;border:0;filter:none;overflow:visible;transition:none;pointer-events:none}
 #reticle,#game.aim #reticle,#game.run #reticle,#game.fx #reticle{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1}
 #game.down #reticle{visibility:hidden}
 #hit{color:#eefcbd;z-index:2;margin-top:-1px;text-shadow:0 2px 3px #03101b,0 0 4px #03101b}

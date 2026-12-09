@@ -105,12 +105,18 @@ test('mouse look while moving turns the view and keeps moving',async()=>{
  assert.ok(Math.abs(after.look[0]-before.look[0])>0.05,'yaw changed: '+before.look+' -> '+after.look);
 });
 
-test('firing while moving consumes ammo and does not stop movement',async()=>{
+test('firing while moving consumes ammo and does not stop movement; crosshair never glows or changes size on shots',async()=>{
  const canvas=await page.locator('#field').boundingBox();
  const x=canvas.x+canvas.width/2,y=canvas.y+canvas.height/2;
  await page.mouse.move(x,y);
+ // Record the reticle's computed filter whenever the per-shot 'fx' class is present (regression: a drop-shadow glow leaked back in).
+ await page.evaluate(()=>{const game=document.getElementById('game'),r=document.getElementById('reticle');window.__fx={seen:0,bad:[]};
+  new MutationObserver(()=>{if(game.classList.contains('fx')){window.__fx.seen++;const f=getComputedStyle(r).filter;if(f!=='none')window.__fx.bad.push(f);}}).observe(game,{attributes:true,attributeFilter:['class']});});
  const {before,after}=await holdFor(['KeyW'],TICKS,async()=>{await page.mouse.down();});
  await page.mouse.up();
+ const fx=await page.evaluate(()=>window.__fx);
+ assert.ok(fx.seen>0,'the per-shot fx state was observed at least once');
+ assert.deepEqual(fx.bad,[],'reticle must have filter:none during shots');
  assert.ok(dist(before,after)>0.3,'kept moving while firing');
  assert.ok(after.ammo<before.ammo||after.reserve!==before.reserve,`ammo ${before.ammo} -> ${after.ammo}`);
 });
@@ -152,7 +158,7 @@ test('pause freezes the simulation and resume restarts it',async()=>{
  await waitTicks(page,10);
 });
 
-test('losing window focus releases held movement instead of running away',async()=>{
+test('losing window focus releases held movement instead of running away',async t=>{
  await waitAlive(page);
  await page.keyboard.down('KeyW');
  await waitTicks(page,10);
@@ -162,7 +168,7 @@ test('losing window focus releases held movement instead of running away',async(
  await waitTicks(page,20);
  const b=await readGame(page);
  await page.keyboard.up('KeyW');
- if(!(a.alive&&b.alive))return; // killed during measurement: no valid sample
+ if(!(a.alive&&b.alive))return t.skip('player died during the sample; no valid measurement'); // reported as skipped, never as a pass
  assert.ok(dist(a,b)<0.05,'player must stop after blur, moved '+dist(a,b).toFixed(3));
 });
 

@@ -8,6 +8,8 @@ Status as of 2026-12-09, branch `fix/v0.5.3-game-recovery`. "Verified" means obs
 | 1 | Opening `dist/play.html` by double-click (`file://`) left a visible but dead menu with no explanation (ES modules blocked by CORS). The v0.5.3 notes say not to do this, but nothing told the user. | **Fixed**: boot guard shows an explanation and the launcher command. Covered by e2e. |
 | 2 | Silent failure if the game script fails to load or throws before boot. | **Fixed** (same guard). Covered by e2e. |
 | 3 | `/favicon.ico` 404 on every page load. | **Fixed** (inline favicon). |
+| 5 | **Truncated release zips** in `v0.5.3 - Metro District playtest/` (inner Offline and Editable-Source zips cannot be opened; bundle zip fails inflate). Root-level zips are intact. | Cause of the owner's failure unconfirmed. Mitigated: launcher checks completeness. Still needed: ship a `SHA256SUMS` next to every release zip. Do not distribute the playtest-folder zips. |
+| 6 | Metro collider for the parked car at x 1.18–3.86, z −14.4…−9.9 is 2.34 m tall; the rendered car is about 1.3 m (verified from GLB vertices). Players cannot see-over/hop it; it can also block a lane edge at x≈1.0. | Open, minor; revisit when Metro art is rebuilt. |
 | 4 | `README-ARCHIVE.txt` says v0.5.2 / commit `080f8f5…`; stale. | Open (superseded by git history; delete when approved). |
 
 ## Quality problems (owner-reported, confirmed by screenshot)
