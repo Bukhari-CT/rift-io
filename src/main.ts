@@ -4,6 +4,7 @@ import {mountPhase02} from './phase02';
 import {mountPhase03} from './phase03';
 import {mountPhase04} from './phase04';
 import {Lab,MODES,type Mode,type Team,type Angle} from './lab';
+document.documentElement.dataset.riftBooted='1'; // modules loaded; later failures are reported by their own handlers
 const $=<T extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as T;
 type Stats={bytes:number;tris:number;materials:number;meshes:number;skins:number;joints:number;animations:string[];textures:number;file:string};
 type Reference={file:string;name:string;angle?:Angle;team?:Team;kind:'image'|'video'};

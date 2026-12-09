@@ -215,3 +215,5 @@ function renderLoop(){
  if(phaseClock>=reportAt){const sorted=[...samples].sort((a,b)=>a-b);game.dataset.frameMedian=(sorted[Math.floor(sorted.length*.5)]??0).toFixed(1);game.dataset.frameP95=(sorted[Math.min(sorted.length-1,Math.floor(sorted.length*.95))]??0).toFixed(1);game.dataset.frameSamples=String(sorted.length);reportAt=phaseClock+.8;}
  if(v.phase==='complete')showResults(v);
 }
+
+document.documentElement.dataset.riftBooted='1';
