@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "candidates": [
+    {
+      "id": "danly-suit",
+      "name": "Military Tactical Suit",
+      "triangles": 31771,
+      "attribution": "DanlyVostok (@1799danly)",
+      "sourceUrl": "https://sketchfab.com/3d-models/military-tactical-suit-lowpolygameready-ef698ce36b1545a78ce592dd3db4c7ed",
+      "license": "Creative Commons Attribution 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rig": "87 imported joints; 15 meshes; rest-pose browser asset.",
+      "maps": [
+        "20 embedded review images; source supplies color, normal, roughness, metallic and AO maps."
+      ],
+      "preparation": "Resolved creator-supplied texture paths and resized review maps to at most 1024 px. Original geometry and olive/tan color retained.",
+      "suitability": "Best body starting point. Detailed fabric and pouches at a lower geometry cost. Needs graphite surfaces, a proper helmet and a broad angular cyan visor.",
+      "stills": {
+        "front": "phase01/danly-suit/front.jpg",
+        "side": "phase01/danly-suit/side.jpg",
+        "rear": "phase01/danly-suit/rear.jpg",
+        "three": "phase01/danly-suit/three.jpg"
+      },
+      "glb": "phase01/danly-suit/model.glb",
+      "babylonStills": {
+        "three": "phase01/danly-suit/babylon-three.jpg",
+        "front": "phase01/danly-suit/babylon-front.jpg",
+        "side": "phase01/danly-suit/babylon-side.jpg",
+        "rear": "phase01/danly-suit/babylon-rear.jpg"
+      }
+    },
+    {
+      "id": "danly-gear",
+      "name": "Soldier Full Tactical Gear",
+      "triangles": 84158,
+      "attribution": "DanlyVostok (@1799danly)",
+      "sourceUrl": "https://sketchfab.com/3d-models/soldier-full-tactical-gear-lowpolygameready-850593a8c7114c188395ba1849a66eb9",
+      "license": "Creative Commons Attribution 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rig": "113 imported joints; 23 meshes; rest-pose browser asset.",
+      "maps": [
+        "23 embedded review images; source supplies color, normal, roughness, metallic and AO maps."
+      ],
+      "preparation": "Rebound two supplied textures with mismatched file extensions. Review maps reduced; source geometry and olive finish retained.",
+      "suitability": "Strongest helmet, layered vest and boots as supplied. Best visual benchmark. Heavier than the Suit; author goggles are not the RIFT visor.",
+      "stills": {
+        "front": "phase01/danly-gear/front.jpg",
+        "side": "phase01/danly-gear/side.jpg",
+        "rear": "phase01/danly-gear/rear.jpg",
+        "three": "phase01/danly-gear/three.jpg"
+      },
+      "glb": "phase01/danly-gear/model.glb",
+      "babylonStills": {
+        "three": "phase01/danly-gear/babylon-three.jpg",
+        "front": "phase01/danly-gear/babylon-front.jpg",
+        "side": "phase01/danly-gear/babylon-side.jpg",
+        "rear": "phase01/danly-gear/babylon-rear.jpg"
+      }
+    },
+    {
+      "id": "bamen",
+      "name": "Military Soldier Rigged",
+      "triangles": 11104,
+      "attribution": "BAMEN (@bamenwo05)",
+      "sourceUrl": "https://sketchfab.com/3d-models/free-military-soldier-rigged-e9c56308a67d4a3db62e914fafa4d198",
+      "license": "Creative Commons Attribution 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rig": "78 imported joints; 1 mesh; rest-pose browser asset.",
+      "maps": [],
+      "preparation": "Imported the single FBX and exported an embedded GLB. Eleven materials, no texture images. Standard GLB export limits weights to four influences.",
+      "suitability": "Lightweight rig fallback only. Little fabric detail, bare hands and a smooth shell-like helmet repeat the visual problem of the rejected baseline.",
+      "stills": {
+        "front": "phase01/bamen/front.jpg",
+        "side": "phase01/bamen/side.jpg",
+        "rear": "phase01/bamen/rear.jpg",
+        "three": "phase01/bamen/three.jpg"
+      },
+      "glb": "phase01/bamen/model.glb",
+      "babylonStills": {
+        "three": "phase01/bamen/babylon-three.jpg",
+        "front": "phase01/bamen/babylon-front.jpg",
+        "side": "phase01/bamen/babylon-side.jpg",
+        "rear": "phase01/bamen/babylon-rear.jpg"
+      }
+    }
+  ]
+}

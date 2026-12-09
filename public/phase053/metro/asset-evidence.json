@@ -1,0 +1,187 @@
+{
+  "placements": [
+    {
+      "archive": "kenney_modular-buildings.zip",
+      "glb": "building-sample-house-c.glb",
+      "count": 1,
+      "bytes": 31552
+    },
+    {
+      "archive": "kenney_modular-buildings.zip",
+      "glb": "building-sample-tower-a.glb",
+      "count": 1,
+      "bytes": 35256
+    },
+    {
+      "archive": "kenney_modular-buildings.zip",
+      "glb": "building-sample-tower-b.glb",
+      "count": 1,
+      "bytes": 28904
+    },
+    {
+      "archive": "kenney_modular-buildings.zip",
+      "glb": "building-sample-tower-c.glb",
+      "count": 1,
+      "bytes": 33964
+    },
+    {
+      "archive": "kenney_modular-buildings.zip",
+      "glb": "building-sample-tower-d.glb",
+      "count": 1,
+      "bytes": 44856
+    },
+    {
+      "archive": "kenney_car-kit.zip",
+      "glb": "delivery.glb",
+      "count": 2,
+      "bytes": 240264
+    },
+    {
+      "archive": "kenney_car-kit.zip",
+      "glb": "sedan.glb",
+      "count": 2,
+      "bytes": 172216
+    },
+    {
+      "archive": "kenney_car-kit.zip",
+      "glb": "sedan-sports.glb",
+      "count": 1,
+      "bytes": 177676
+    },
+    {
+      "archive": "kenney_car-kit.zip",
+      "glb": "suv.glb",
+      "count": 1,
+      "bytes": 207572
+    },
+    {
+      "archive": "kenney_car-kit.zip",
+      "glb": "van.glb",
+      "count": 1,
+      "bytes": 175664
+    },
+    {
+      "archive": "kenney_city-kit-suburban_20.zip",
+      "glb": "building-type-a.glb",
+      "count": 1,
+      "bytes": 98604
+    },
+    {
+      "archive": "kenney_city-kit-suburban_20.zip",
+      "glb": "building-type-j.glb",
+      "count": 1,
+      "bytes": 99512
+    },
+    {
+      "archive": "kenney_city-kit-suburban_20.zip",
+      "glb": "building-type-p.glb",
+      "count": 1,
+      "bytes": 109260
+    },
+    {
+      "archive": "kenney_city-kit-suburban_20.zip",
+      "glb": "fence-1x4.glb",
+      "count": 12,
+      "bytes": 25544
+    },
+    {
+      "archive": "kenney_city-kit-suburban_20.zip",
+      "glb": "tree-large.glb",
+      "count": 6,
+      "bytes": 5812
+    },
+    {
+      "archive": "kenney_city-kit-suburban_20.zip",
+      "glb": "tree-small.glb",
+      "count": 7,
+      "bytes": 5812
+    },
+    {
+      "archive": "kenney_city-kit-roads.zip",
+      "glb": "dumpster.glb",
+      "count": 2,
+      "bytes": 24400
+    },
+    {
+      "archive": "kenney_city-kit-roads.zip",
+      "glb": "light-curved.glb",
+      "count": 8,
+      "bytes": 9492
+    },
+    {
+      "archive": "kenney_city-kit-roads.zip",
+      "glb": "road-crossroad.glb",
+      "count": 1,
+      "bytes": 10084
+    },
+    {
+      "archive": "kenney_city-kit-roads.zip",
+      "glb": "road-sign-street.glb",
+      "count": 4,
+      "bytes": 15948
+    },
+    {
+      "archive": "kenney_city-kit-roads.zip",
+      "glb": "road-straight.glb",
+      "count": 12,
+      "bytes": 5248
+    },
+    {
+      "archive": "kenney_city-kit-commercial_2.1.zip",
+      "glb": "building-a.glb",
+      "count": 2,
+      "bytes": 108936
+    },
+    {
+      "archive": "kenney_city-kit-commercial_2.1.zip",
+      "glb": "building-d.glb",
+      "count": 1,
+      "bytes": 95160
+    },
+    {
+      "archive": "kenney_city-kit-commercial_2.1.zip",
+      "glb": "building-f.glb",
+      "count": 2,
+      "bytes": 148952
+    },
+    {
+      "archive": "kenney_city-kit-commercial_2.1.zip",
+      "glb": "building-k.glb",
+      "count": 1,
+      "bytes": 246976
+    }
+  ],
+  "packs": {
+    "houses": {
+      "file": "kenney_city-kit-suburban_20.zip",
+      "sha256": "5869c35cf30b1c87bdb2d197b6d325eebadd2ef08ea27f04797e8e08d77a9a39",
+      "license": "City Kit Suburban (2.0)\r\n\r\n\tCreated/distributed by Kenney (www.kenney.nl)\r\n\tCreation date: 23-04-2025 20:22\r\n\t\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tYou can use this content for personal, educational, and commercial purposes.\r\n\r\n\tSupport by crediting 'Kenney' or 'www.kenney.nl' (this is not a requirement)\r\n\r\n\t\t\t------------------------------\r\n\r\n\t\u2022 Website : www.kenney.nl\r\n\t\u2022 Donate  : www.kenney.nl/donate\r\n\r\n\t\u2022 Patreon : patreon.com/kenney\r\n\t\r\n\tFollow on social media for updates:\r\n\r\n\t\u2022 Twitter:\t twitter.com/KenneyNL\r\n\t\u2022 BlueSky:\t kenney.bsky.social\r\n\t\u2022 Instagram: instagram.com/kenney_nl"
+    },
+    "cars": {
+      "file": "kenney_car-kit.zip",
+      "sha256": "fac7dacac5c7874348cf19729af3ef205f3d366493edaf0a827d93f4fdf3d0c4",
+      "license": "Car Kit (3.1)\r\n\r\n\tCreated/distributed by Kenney (www.kenney.nl)\r\n\tCreation date: 02-04-2026 14:03\r\n\t\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tYou can use this content for personal, educational, and commercial purposes.\r\n\r\n\tSupport by crediting 'Kenney' or 'www.kenney.nl' (this is not a requirement)\r\n\r\n\t\t\t------------------------------\r\n\r\n\t\u2022 Website : www.kenney.nl\r\n\t\u2022 Donate  : www.kenney.nl/donate\r\n\r\n\t\u2022 Patreon : patreon.com/kenney\r\n\t\r\n\tFollow on social media for updates:\r\n\r\n\t\u2022 Twitter:\t twitter.com/KenneyNL\r\n\t\u2022 BlueSky:\t kenney.bsky.social\r\n\t\u2022 Instagram: instagram.com/kenney_nl"
+    },
+    "shops": {
+      "file": "kenney_city-kit-commercial_2.1.zip",
+      "sha256": "f8b09b081c2bb88bcc126e2dec1cb40fd0dad7e7e591b6c26aaefe96fb35276b",
+      "license": "City Kit Commercial (2.1)\r\n\r\n\tCreated/distributed by Kenney (www.kenney.nl)\r\n\tCreation date: 21-07-2025 18:16\r\n\t\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tYou can use this content for personal, educational, and commercial purposes.\r\n\r\n\tSupport by crediting 'Kenney' or 'www.kenney.nl' (this is not a requirement)\r\n\r\n\t\t\t------------------------------\r\n\r\n\t\u2022 Website : www.kenney.nl\r\n\t\u2022 Donate  : www.kenney.nl/donate\r\n\r\n\t\u2022 Patreon : patreon.com/kenney\r\n\t\r\n\tFollow on social media for updates:\r\n\r\n\t\u2022 Twitter:\t twitter.com/KenneyNL\r\n\t\u2022 BlueSky:\t kenney.bsky.social\r\n\t\u2022 Instagram: instagram.com/kenney_nl"
+    },
+    "roads": {
+      "file": "kenney_city-kit-roads.zip",
+      "sha256": "374a4552115cbd11b4ec5c930ee31a533562dc78a09af249a655d03f7ea3b959",
+      "license": "City Kit Roads (2.2)\r\n\r\n\tCreated/distributed by Kenney (www.kenney.nl)\r\n\tCreation date: 10-10-2026 12:35\r\n\t\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tYou can use this content for personal, educational, and commercial purposes.\r\n\r\n\tSupport by crediting 'Kenney' or 'www.kenney.nl' (this is not a requirement)\r\n\r\n\t\t\t------------------------------\r\n\r\n\t\u2022 Website : www.kenney.nl\r\n\t\u2022 Donate  : www.kenney.nl/donate\r\n\r\n\t\u2022 Patreon : patreon.com/kenney\r\n\t\r\n\tFollow on social media for updates:\r\n\r\n\t\u2022 Twitter:\t twitter.com/KenneyNL\r\n\t\u2022 BlueSky:\t kenney.bsky.social\r\n\t\u2022 Instagram: instagram.com/kenney_nl"
+    },
+    "apartments": {
+      "file": "kenney_modular-buildings.zip",
+      "sha256": "47e1614686b4c0fe55190e88b22ff2b8b10935edf61f37f478a9b6a99477edc6",
+      "license": "Modular Buildings (2.1)\r\n\r\n\tCreated/distributed by Kenney (www.kenney.nl)\r\n\tCreation date: 08-02-2024 14:01\r\n\t\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tYou can use this content for personal, educational, and commercial purposes.\r\n\r\n\tSupport by crediting 'Kenney' or 'www.kenney.nl' (this is not a requirement)\r\n\r\n\t\t\t------------------------------\r\n\r\n\t\u2022 Website : www.kenney.nl\r\n\t\u2022 Donate  : www.kenney.nl/donate\r\n\r\n\t\u2022 Patreon : patreon.com/kenney\r\n\t\r\n\tFollow on social media for updates:\r\n\r\n\t\u2022 Twitter:   twitter.com/KenneyNL\r\n\t\u2022 Instagram: instagram.com/kenney_nl\r\n\t\u2022 Mastodon:  mastodon.gamedev.place/@kenney"
+    }
+  },
+  "surfaces": [
+    "ambientCG Asphalt012 1K JPG",
+    "ambientCG PavingStones092 1K JPG"
+  ],
+  "collision_boxes": 18,
+  "nav_seeds": 95
+}

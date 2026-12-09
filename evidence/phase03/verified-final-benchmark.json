@@ -1,0 +1,478 @@
+{
+  "model": "/phase03/recon.glb",
+  "gpu": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "vendor": "Google Inc. (Google)",
+    "webglVersion": 2
+  },
+  "loadMs": 1042.3,
+  "sha256": "da2e39534c75e85b8cb2c50f1651a5bf853cdd123a4b5bd4db9f7bc7993b2c6b",
+  "modelBytes": 5784244,
+  "browserVersion": "158.0.8127.0",
+  "warnings": [],
+  "errors": [],
+  "framesPerTrial": 24,
+  "warmupFrames": 12,
+  "motion": {
+    "spawnReport": {
+      "count": 1,
+      "groupCounts": [
+        12
+      ],
+      "skeletons": 1,
+      "animationTargetsDistinct": true,
+      "pose": [
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ]
+      ]
+    },
+    "poses": {
+      "Idle": {
+        "channels": 53,
+        "seconds": 2.5,
+        "trackFps": 60,
+        "uniqueSampledPoses": 25,
+        "maxSampledJointMotion": 0.049,
+        "maxSampledLoopJointSeam": 0.003,
+        "minimumObservedToeJointY": 0.046,
+        "maxPelvisWidth": 0.01,
+        "maxPelvisDepth": 0
+      },
+      "Walk": {
+        "channels": 53,
+        "seconds": 1.333,
+        "trackFps": 60,
+        "uniqueSampledPoses": 24,
+        "maxSampledJointMotion": 0.809,
+        "maxSampledLoopJointSeam": 0,
+        "minimumObservedToeJointY": 0.041,
+        "maxPelvisWidth": 0.088,
+        "maxPelvisDepth": 0
+      },
+      "Run": {
+        "channels": 53,
+        "seconds": 0.933,
+        "trackFps": 60,
+        "uniqueSampledPoses": 25,
+        "maxSampledJointMotion": 1.536,
+        "maxSampledLoopJointSeam": 0.004,
+        "minimumObservedToeJointY": 0.03,
+        "maxPelvisWidth": 0.044,
+        "maxPelvisDepth": 0
+      },
+      "Sprint": {
+        "channels": 53,
+        "seconds": 0.667,
+        "trackFps": 60,
+        "uniqueSampledPoses": 25,
+        "maxSampledJointMotion": 1.272,
+        "maxSampledLoopJointSeam": 0.004,
+        "minimumObservedToeJointY": 0.034,
+        "maxPelvisWidth": 0.044,
+        "maxPelvisDepth": 0
+      },
+      "Strafe_Left": {
+        "channels": 53,
+        "seconds": 1.333,
+        "trackFps": 60,
+        "uniqueSampledPoses": 24,
+        "maxSampledJointMotion": 0.383,
+        "maxSampledLoopJointSeam": 0,
+        "minimumObservedToeJointY": 0.041,
+        "maxPelvisWidth": 0.05,
+        "maxPelvisDepth": 0
+      },
+      "Strafe_Right": {
+        "channels": 53,
+        "seconds": 1.333,
+        "trackFps": 60,
+        "uniqueSampledPoses": 24,
+        "maxSampledJointMotion": 0.394,
+        "maxSampledLoopJointSeam": 0,
+        "minimumObservedToeJointY": 0.041,
+        "maxPelvisWidth": 0.05,
+        "maxPelvisDepth": 0
+      },
+      "Jump": {
+        "channels": 53,
+        "seconds": 1.333,
+        "trackFps": 60,
+        "uniqueSampledPoses": 25,
+        "maxSampledJointMotion": 1.112,
+        "maxSampledLoopJointSeam": null,
+        "minimumObservedToeJointY": 0.026,
+        "maxPelvisWidth": 0.049,
+        "maxPelvisDepth": 0
+      },
+      "Jump_Air": {
+        "channels": 53,
+        "seconds": 2.5,
+        "trackFps": 60,
+        "uniqueSampledPoses": 24,
+        "maxSampledJointMotion": 0.072,
+        "maxSampledLoopJointSeam": 0,
+        "minimumObservedToeJointY": -0.052,
+        "maxPelvisWidth": 0.028,
+        "maxPelvisDepth": 0
+      },
+      "Land": {
+        "channels": 53,
+        "seconds": 1.267,
+        "trackFps": 60,
+        "uniqueSampledPoses": 25,
+        "maxSampledJointMotion": 1.009,
+        "maxSampledLoopJointSeam": null,
+        "minimumObservedToeJointY": 0.033,
+        "maxPelvisWidth": 0.041,
+        "maxPelvisDepth": 0
+      },
+      "Crouch": {
+        "channels": 53,
+        "seconds": 2.933,
+        "trackFps": 60,
+        "uniqueSampledPoses": 24,
+        "maxSampledJointMotion": 0.067,
+        "maxSampledLoopJointSeam": 0,
+        "minimumObservedToeJointY": 0.041,
+        "maxPelvisWidth": 0.007,
+        "maxPelvisDepth": 0
+      },
+      "Crouch_Walk": {
+        "channels": 53,
+        "seconds": 2,
+        "trackFps": 60,
+        "uniqueSampledPoses": 24,
+        "maxSampledJointMotion": 0.908,
+        "maxSampledLoopJointSeam": 0,
+        "minimumObservedToeJointY": 0.041,
+        "maxPelvisWidth": 0.059,
+        "maxPelvisDepth": 0
+      },
+      "Aim_Pose": {
+        "channels": 53,
+        "seconds": 1,
+        "trackFps": 60,
+        "uniqueSampledPoses": 1,
+        "maxSampledJointMotion": 0,
+        "maxSampledLoopJointSeam": null,
+        "minimumObservedToeJointY": 0.047,
+        "maxPelvisWidth": 0,
+        "maxPelvisDepth": 0
+      }
+    },
+    "halfway": {
+      "Idle": 0.5000000000000001,
+      "Walk": 0.4999999999999999
+    },
+    "finish": {
+      "Sprint": 1
+    },
+    "jumpChain": {
+      "Jump_Air": 1
+    }
+  },
+  "perf": [
+    {
+      "count": 1,
+      "groupCounts": [
+        12
+      ],
+      "skeletons": 1,
+      "animationTargetsDistinct": true,
+      "pose": [
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ]
+      ],
+      "setupMs": 111.6,
+      "frames": 24,
+      "cssPixels": [
+        960,
+        540
+      ],
+      "timingMode": "requestAnimationFrame with blocking WebGL gl.finish()",
+      "frameMs": {
+        "median": 250,
+        "p95": 316.7,
+        "max": 333.3
+      },
+      "medianFps": 4,
+      "sceneSubmitCpuMs": {
+        "median": 1.2,
+        "p95": 1.5,
+        "max": 1.5
+      },
+      "renderAndFinishMs": {
+        "median": 1.2,
+        "p95": 1.5,
+        "max": 1.5
+      },
+      "drawCalls": [
+        29
+      ],
+      "activeIndices": 153315,
+      "activeBones": 87,
+      "sceneTextureRegistrySize": 3,
+      "assetUniqueTextures": 35,
+      "assetUniqueMaterials": 22,
+      "skinnedMeshes": 30
+    },
+    {
+      "count": 4,
+      "groupCounts": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "skeletons": 4,
+      "animationTargetsDistinct": true,
+      "pose": [
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ],
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ],
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ],
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ]
+      ],
+      "setupMs": 513.7,
+      "frames": 24,
+      "cssPixels": [
+        960,
+        540
+      ],
+      "timingMode": "requestAnimationFrame with blocking WebGL gl.finish()",
+      "frameMs": {
+        "median": 850,
+        "p95": 1199.9,
+        "max": 1599.9
+      },
+      "medianFps": 1.176,
+      "sceneSubmitCpuMs": {
+        "median": 7.4,
+        "p95": 10.9,
+        "max": 14.3
+      },
+      "renderAndFinishMs": {
+        "median": 7.4,
+        "p95": 10.9,
+        "max": 14.3
+      },
+      "drawCalls": [
+        116
+      ],
+      "activeIndices": 613260,
+      "activeBones": 348,
+      "sceneTextureRegistrySize": 6,
+      "assetUniqueTextures": 35,
+      "assetUniqueMaterials": 22,
+      "skinnedMeshes": 120
+    },
+    {
+      "count": 8,
+      "groupCounts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "skeletons": 8,
+      "animationTargetsDistinct": true,
+      "pose": [
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ],
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ],
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ],
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ],
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ],
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ],
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ],
+        [
+          [
+            -0.505,
+            1.168,
+            0.075
+          ],
+          [
+            0.506,
+            1.151,
+            0.085
+          ]
+        ]
+      ],
+      "setupMs": 611.6,
+      "frames": 24,
+      "cssPixels": [
+        960,
+        540
+      ],
+      "timingMode": "requestAnimationFrame with blocking WebGL gl.finish()",
+      "frameMs": {
+        "median": 2100,
+        "p95": 2816.6,
+        "max": 3949.8
+      },
+      "medianFps": 0.476,
+      "sceneSubmitCpuMs": {
+        "median": 5.9,
+        "p95": 20.9,
+        "max": 28.7
+      },
+      "renderAndFinishMs": {
+        "median": 6,
+        "p95": 20.9,
+        "max": 28.8
+      },
+      "drawCalls": [
+        232
+      ],
+      "activeIndices": 1226520,
+      "activeBones": 696,
+      "sceneTextureRegistrySize": 10,
+      "assetUniqueTextures": 35,
+      "assetUniqueMaterials": 22,
+      "skinnedMeshes": 240
+    }
+  ]
+}

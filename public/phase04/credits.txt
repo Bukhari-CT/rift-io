@@ -1,0 +1,35 @@
+RIFT.io Phase 0.4 assets and attribution
+
+# Dust Sector input credits
+
+## Authored 3D sources
+
+The geometry and archive licenses come from the creators; downloadable original ZIPs and a per-mesh SHA-256 manifest accompany the source delivery. The programs and archives do not include third-party branding unrelated to these assets.
+
+- [Kenney City Kit (Industrial)](https://kenney.nl/assets/city-kit-industrial), CC0: yard containers, neighboring industrial buildings, tanks, water tower, chimney silhouettes and roof solar arrays. Model proportions were scaled; original atlas colors receive a desaturated dust grade.
+- [Kenney Factory Kit](https://kenney.nl/assets/factory-kit), CC0: machinery, crane, guardrails, warnings, crates and pipe components. Used as modular real-time props; selected atlas colors were regraded.
+- [Kenney Car Kit](https://kenney.nl/assets/car-kit), CC0: SUV, utility vehicle and derelict-state details (spare tire, detached panels/door, bumper). Cars in the review are static and are not separate driving gameplay.
+- [Kenney Nature Kit](https://kenney.nl/assets/nature-kit), CC0: rock meshes where used for outer canyon dressing.
+
+## Acquired scanned materials
+
+- [Sandstone Brick Wall 01](https://polyhaven.com/a/sandstone_brick_wall_01), **Rob Tuytel**, CC0, light sandstone weathering derivative.
+- [Stone Wall](https://polyhaven.com/a/stone_wall), **Charlotte Baglioni** and **Dario Barresi**, CC0, rubble and distant rock.
+- [Dry Ground 01](https://polyhaven.com/a/dry_ground_01), **Rob Tuytel**, CC0, compact dusty yard and cracked path.
+
+Diffuse, normal-GL and packed AO/roughness/metal maps were acquired from the creator’s Poly Haven download host and reduced to 1024 px for the browser. Runtime PBR uses the sourced diffuse, normal and G/B roughness/metal channels; the bundled ARM textures retain their AO channel, but the custom Blender material does not separately connect AO for runtime lighting. The input bundle holds the working-size maps and attribution, not all upstream 4K variants.
+
+Dust Sector layout, original modular sandstone wall/roof trims, walkable steps, survey terminals, ground markings, labels and compliance-safe non-combat actions are original arrangements and adaptations for RIFT.io. Perimeter geology outside the playable bounds is background dressing, not a navigable exterior world. Neither the artists nor the licensors endorse this project.
+# RIFT.io Phase 0.4 first-person assets
+
+## Shipping geometry
+
+- **Military tactical suit (LowPolyGameReady)** by **DanlyVostok (@1799danly)**. [Original listing](https://sketchfab.com/3d-models/military-tactical-suit-lowpolygameready-ef698ce36b1545a78ce592dd3db4c7ed) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped/adapted from the credited Phase 0.3 derivative: original glove, textile upper/forearm and protection meshes, UVs, texture inputs, original deform weights and finger chains retained (off-camera cut weights reassigned where needed). New master parent and viewmodel camera space, authored finger/wrist/arm poses and team wrist panels. Original anatomy is not a geometric placeholder. Prior authored PBR grades are retained.
+- **Sci-Fi Hand Scanner** by **bobjh**. [Original creator upload](https://opengameart.org/content/sci-fi-hand-scanner) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Original source archive](https://opengameart.org/sites/default/files/hand_scanner.7z), included unchanged under `source/bobjh-scanner.7z`. Both authored meshes (body and hinged display) and color/normal/emissive textures are present in the runtime derivative. Changes: reoriented/rescaled, regraded neutral casing pixels, retained the original sci-fi display graphics and normal/emissive detail, added hinge and optional survey-cell animation. Spinner and cell are fictional, not functional hardware.
+- **Sci-Fi interface textures** by **rubberduck**, [source](https://opengameart.org/content/sci-fi-interface-textures), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); and **Audio knobs, button, sliders etc.** by **Osmic**, [source](https://opengameart.org/content/audio-knobs-button-sliders-etc), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). These are components of bobjh’s existing authored scan textures, as credited on the creator’s model page. The creator identifies its other texture components as from a CC0 source without further named credit.
+- New wrist marks, fixture/service-cell adaptation, and all 10 camera-space first-person clips are original RIFT work authored in Blender on Danly’s rig. No proprietary first-person animation pack or Mixamo takes were downloaded or represented as included. Phase 0.3’s Quaternius third-person motions are a separate source, not used as first-person poses. None of these artists endorse this project.
+
+## Rendered but excluded from runtime
+
+- **WRAD ARMS** by **wriks**. [Publisher release](https://github.com/wwwriks/wrad-arms/tree/f3987244176c33d2c20d4f9e139980af12684d87) / [creator’s itch.io page](https://wriks.itch.io/wrad-arms), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Actual pinned `arms.glb` 1,196 triangles, 50 joint nodes, 512² authored skin texture; copy and upstream LICENSE included in `source/` for comparison only. Its visibly stylized retro profile lost to the source-matched Danly graphite sleeves and gloves.
+- **PSX First Person Arms** by Drillimpact ([creator release](https://drillimpact.itch.io/psx-first-person-arms-free), CC0) was researched, not acquired or used. Explicit PS1/PS2 visual style was not a fit. Other marketplace assets that required login/download authorization were not pulled.

@@ -1,0 +1,15 @@
+RIFT.io Phase 0.1 operator candidates — individual asset credits
+
+Military tactical suit (LowPolyGameReady) by DanlyVostok (@1799danly)
+https://sketchfab.com/3d-models/military-tactical-suit-lowpolygameready-ef698ce36b1545a78ce592dd3db4c7ed
+
+Soldier Full Tactical Gear (LowPolyGameReady) by DanlyVostok (@1799danly)
+https://sketchfab.com/3d-models/soldier-full-tactical-gear-lowpolygameready-850593a8c7114c188395ba1849a66eb9
+
+FREE [Military Soldier] RIGGED by BAMEN (@bamenwo05)
+https://sketchfab.com/3d-models/free-military-soldier-rigged-e9c56308a67d4a3db62e914fafa4d198
+
+The original creator listing for each model identifies Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+
+RIFT.io changes: review-only FBX-to-GLB conversion; for the DanlyVostok models, reconnected supplied maps and reduced their dimensions for browser review. Review GLBs omit animation for rest-pose comparison. BAMEN joint weights were normalized to the exporter's four-influence limit. Staged camera, lighting and images are RIFT.io review evidence, not new creator assets. No creative endorsement is implied. No approval of any asset for final use is implied.

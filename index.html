@@ -1,0 +1,142 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101522"><meta name="description" content="Inspect the RIFT Phase 0.3 operator for team readability, motion, and browser performance."><title>RIFT.io | Asset Review Lab</title></head><body>
+<header class="top"><a href="./" class="brand" aria-label="RIFT.io asset lab home"><div class="mark">R</div><strong>RIFT<span>.io</span></strong></a><span class="bar"></span><div class="brief"><small>TECHNICAL ART</small><b>Asset Review Lab</b></div><div class="topright"><a href="./play.html" class="pill"><i></i> PLAY v0.5.2</a><a href="#phase04Review" class="pill"><i></i> PHASE 0.4</a><span class="internal">INTERNAL REVIEW</span></div></header>
+<main class="layout">
+ <aside class="left"><div class="eyebrow"><span>01</span> WORKSPACE</div><div class="project"><small>PRODUCTION LIBRARY</small><strong>RIFT PROGRAM</strong><p>Browser-ready modules for visual approval. No gameplay systems.</p></div>
+ <nav aria-label="Review mode" id="tabs">
+  <button type="button" data-mode="recon" aria-pressed="true"><span class="navno">01</span><span><b>RECON operator</b><small>Character and animation</small></span><em>→</em></button>
+  <button type="button" data-mode="viewmodel" aria-pressed="false"><span class="navno">02</span><span><b>First-person rig</b><small>Arms and equipment</small></span><em>→</em></button>
+  <button type="button" data-mode="station" aria-pressed="false"><span class="navno">03</span><span><b>RIFT Station</b><small>Reactor sector</small></span><em>→</em></button>
+ </nav>
+ <a class="candidate-jump" href="#phase04Review">04 · Explore Dust Sector ↓</a><br><a class="candidate-jump" href="#phase03Review">03 · Fast team identification ↓</a><br><a class="candidate-jump" href="#phase02Review">04 · Production candidate ↓</a><br><a class="candidate-jump" href="#candidateReview">Phase 0.1 comparison ↓</a><div class="leftfooter"><span>ASSET GATE</span><b>VISUAL VALIDATION</b><small>METERS / glTF 2.0 / GLB</small></div></aside>
+ <section class="center" aria-labelledby="sceneTitle">
+ <div class="scenehead"><div><div class="eyebrow"><span>02</span> ASSET INSPECTOR</div><h1 id="sceneTitle">RECON operator</h1><p id="sceneSub">Rigged tactical operator · modular team accents</p></div><div class="live" id="modeBadge">CHECKING RENDERER</div></div>
+ <div class="stage" id="stage">
+  <canvas id="view" tabindex="0" aria-label="Interactive 3D asset preview" hidden></canvas>
+  <div id="fallback" class="fallback" hidden><img id="still" alt="" hidden><video id="recording" controls playsinline preload="metadata" hidden></video><div id="fallbackNotice"></div></div>
+  <div class="reticle topret"><span id="stageAsset">RIFT / RCN-01</span><span id="stageMode">REVIEW VIEW</span></div>
+  <div class="reticle bottomret"><span id="viewHint">DRAG TO ORBIT · SCROLL TO ZOOM</span><span class="axes"><b>X</b><b>Y</b><b>Z</b></span></div>
+  <div class="loading" id="loading">Loading the scene…</div>
+ </div>
+ <div class="toolbar">
+  <div class="angles" id="angles"><button data-angle="front">Front</button><button data-angle="side">Side</button><button data-angle="back">Rear</button><button data-angle="three">¾ View</button></div>
+  <div class="angles" id="cameraControls"><button id="rotate" aria-pressed="false">Orbit off</button><button id="zoomOut" aria-label="Zoom out">−</button><button id="zoomIn" aria-label="Zoom in">+</button><button id="reset" aria-label="Reset camera">Reset</button></div>
+ </div>
+ </section>
+ <aside class="right" aria-label="Asset controls">
+ <div class="eyebrow"><span>03</span> REVIEW CONTROLS</div>
+ <section id="teamPanel"><label>TEAM FINISH</label><div class="team" id="team"><button data-team="neutral" aria-pressed="true"><i></i> Neutral</button><button data-team="blue" aria-pressed="false"><i></i> Blue</button><button data-team="red" aria-pressed="false"><i></i> Red</button></div><p>Accent materials only. The base kit stays graphite.</p></section>
+ <section id="kitPanel"><label>MODULAR EQUIPMENT</label><div class="kit"><label><input type="checkbox" data-kit="recon_pack" checked> Recon pack</label><label><input type="checkbox" data-kit="recon_util" checked> Utility kit</label><label><input type="checkbox" data-kit="recon_goggles" checked> Goggles</label></div></section>
+ <section id="motionPanel"><label for="motion">ANIMATION</label><select id="motion" aria-label="Animation clip"></select><div class="player"><button id="toggle">Pause</button><select id="speed" aria-label="Playback speed"><option value=".5">½ speed</option><option value="1" selected>1× speed</option><option value="1.5">1.5× speed</option></select></div><label class="range"><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Animation playhead"><span id="time">0.00 s</span></label></section>
+ <section id="fallbackPanel" hidden><label>RENDER REFERENCES</label><div id="gallery" class="proof"></div></section>
+ <section id="renderPanel"><label for="quality">GRAPHICS</label><select id="quality"><option value="low">Low</option><option value="standard" selected>Standard</option><option value="high">High</option></select><p id="fps" class="trace">Collecting frame times…</p></section>
+ <section class="statistics"><label>ASSET STATISTICS</label><dl id="stats"></dl><a id="download" class="down" download>Download model <b>↓</b></a></section>
+ </aside>
+</main>
+<section id="phase04Review" class="candidate-review p4-review" aria-labelledby="p4Title">
+ <div class="eyebrow"><span>04</span> PLAYABLE FOUNDATION · PHASE 0.4</div>
+ <h2 id="p4Title">Dust Sector</h2>
+ <p>Explore the Archive, cross the relay yard, and scan three survey points. This is a local, non-combat traversal test. <a href="./phase04/dust-review.jpg" target="_blank" rel="noopener">Arena screenshots</a> · <a href="./phase04/motion.mp4" target="_blank" rel="noopener">Scanner motion</a> · <a href="./phase04/credits.txt" target="_blank" rel="noopener">Asset credits</a></p>
+ <p id="p4Status" role="status" class="p4-status">Load the arena to begin the traversal test.</p>
+ <button id="p4Open" type="button" class="p4-button">Load playable section</button>
+ <div id="p4Viewport" class="p4-shell" hidden>
+  <div class="p4-world">
+   <canvas id="p4Canvas" aria-label="Live Dust Sector first-person view. Click to capture focus or drag to turn." tabindex="0"></canvas>
+   <div class="p4-screen" aria-hidden="true">
+    <div class="p4-top"><div><small>DUST SECTOR</small><strong id="p4Progress">Free exploration</strong></div><span id="p4Perf">– fps</span></div>
+    <b class="p4-dot"></b><span id="p4Action" class="p4-prompt"></span>
+    <div class="p4-bottom"><small id="p4Tool">Survey scanner</small><b><span id="p4Move">Idle</span> · <span id="p4Clip">Idle</span></b></div>
+   </div>
+   <button id="p4Start" class="p4-button p4-start" type="button" hidden>Enter Dust Sector</button>
+   <div class="p4-touch">
+    <div class="p4-pad"><button data-p4-key="KeyW" aria-label="Forward">↑</button><button data-p4-key="KeyA" aria-label="Move left">←</button><button data-p4-key="KeyS" aria-label="Backward">↓</button><button data-p4-key="KeyD" aria-label="Move right">→</button></div>
+    <div class="p4-touch-actions"><button data-p4-action="jump">Jump</button><button data-p4-key="ShiftLeft">Sprint</button><button data-p4-key="KeyC">Crouch</button><button data-p4-action="scan">Scan</button><button data-p4-action="aim">Aim</button><button data-p4-action="inspect">Inspect</button></div>
+   </div>
+  </div>
+  <div class="p4-below">
+    <div><p id="p4Callout" role="status"></p><div id="p4Readings" class="p4-readings" aria-label="Non-player demonstration distance readings" hidden></div></div>
+    <div id="p4Settings" hidden>
+      <div class="p4-settings">
+       <label for="p4Fov">Horizontal FOV <output id="p4FovValue">78°</output><input id="p4Fov" type="range" min="60" max="102" value="78"></label>
+       <label for="p4Sensitivity">Look speed <output id="p4SensitivityValue">0.90×</output><input id="p4Sensitivity" type="range" min="35" max="180" step="5" value="90"></label>
+       <label for="p4Team">Sleeves and gloves <select id="p4Team"><option value="neutral">Neutral</option><option value="blue">Blue</option><option value="red">Red</option></select></label>
+       <label for="p4Lighting">Test lighting <select id="p4Lighting"><option value="sun">Desert sun</option><option value="overcast">Dust haze</option><option value="dusk">Dusk</option></select></label>
+       <label for="p4Detail">Graphics detail <select id="p4Detail"><option value="soft">Soft shadows</option><option value="fast">Fast · shadows off</option></select></label>
+       <label class="p4-check"><input type="checkbox" id="p4Reduce"> Reduce first-person sway</label>
+       <label class="p4-check"><input type="checkbox" id="p4Actors"> Show animated team references (not players or bots)</label>
+       <label for="p4ActorRange">Reference pair from spawn <select id="p4ActorRange" disabled><option value="0">All distances</option><option value="5">5 m pair</option><option value="10">10 m pair</option><option value="20">20 m pair</option><option value="30">30 m pair</option></select></label>
+       <button type="button" class="p4-button" id="p4Reset">Reset route</button>
+      </div>
+      <p class="p4-controls-hint"><b>Move:</b> WASD / arrows · <b>Look:</b> mouse or drag · <b>Jump:</b> Space · <b>Sprint:</b> Shift · <b>Crouch:</b> C/Ctrl (at sprint speed to slide) · <b>Scan:</b> E · <b>Aim:</b> right mouse or F · <b>Recharge:</b> R · <b>Change scanner mode:</b> Q · <b>Inspect:</b> I · <b>Release mouse:</b> Esc</p>
+    </div>
+  </div>
+ </div>
+</section>
+<section id="phase03Review" class="candidate-review p2-review p3-review" aria-labelledby="p3Title">
+ <div class="eyebrow"><span>03</span> PHASE 0.3 · IDENTIFICATION GATE</div>
+ <h2 id="p3Title">RECON team readability</h2>
+ <p>Can you tell friendly from enemy in a glance? Compare the new accents with Phase 0.2 at the same camera ranges. <a href="./phase03/recon.glb" download>Download the candidate GLB</a> · <a href="./phase03/motion.mp4">Motion recording</a> · <a href="./phase03/credits.txt">Asset credits</a></p>
+ <p id="p3Status" class="p2-status" role="status">Open the identification lab to load the live model.</p>
+ <button id="p3Open" type="button">Open identification lab</button>
+ <div id="p3Workspace" hidden>
+  <div class="p2-layout p3-layout">
+   <div class="p2-viewport">
+    <div class="p2-frame p3-frame"><canvas id="p3Canvas" aria-label="Live RECON asset review. Drag to orbit. Use range buttons for calibrated distances." tabindex="0" hidden></canvas><span id="p3Performance" class="p3-hud">Waiting for live frame</span></div>
+    <p id="p3Population">No active rigs</p>
+    <div class="p2-toolbar">
+     <div class="angles" role="group" aria-label="RECON distance"><button data-p3-range value="5">5 m</button><button data-p3-range value="10">10 m</button><button data-p3-range value="20">20 m</button><button data-p3-range value="30">30 m</button></div>
+     <div class="angles" role="group" aria-label="RECON camera angle"><button value="front" data-p3-angle>Front</button><button value="side" data-p3-angle>Side</button><button value="rear" data-p3-angle>Rear</button><button value="three" data-p3-angle>¾ View</button></div>
+    </div>
+   </div>
+   <aside class="p2-controls" id="p3Controls" aria-label="Identification controls" hidden>
+    <section><h3>Asset comparison</h3><div class="angles" role="group" aria-label="Phase comparison"><button data-p3-model value="recon">Phase 0.3</button><button data-p3-model value="baseline">Phase 0.2</button></div></section>
+    <section><h3>Team identification</h3><div class="team" role="group" aria-label="RECON team"><button value="neutral" data-p3-team>Neutral</button><button value="blue" data-p3-team><i></i>Blue</button><button value="red" data-p3-team><i></i>Red</button></div><label class="p3-change"><input id="p3Symbols" type="checkbox" checked> Show non-color team markings</label></section>
+    <section><h3>Backdrop and light</h3><div class="angles" role="group" aria-label="Scene lighting"><button data-p3-look value="studio">Studio</button><button data-p3-look value="desert">Bright desert</button><button data-p3-look value="industrial">Industrial</button><button data-p3-look value="dark">Dark futuristic</button></div></section>
+    <section><label for="p3Motion">Animation</label><select id="p3Motion"></select><label class="p3-change" for="p3Blend">Transition <output id="p3BlendValue">220 ms</output></label><input type="range" id="p3Blend" min="80" max="550" value="220" step="10"></section>
+    <section><label for="p3Count">Browser stress check</label><select id="p3Count"><option value="1">1 character</option><option value="10">10 characters</option><option value="20">20 characters</option></select><p>Local render stress only. Not a multiplayer or network benchmark. Far or offscreen meshes may be culled.</p></section>
+    <section class="statistics"><h3>Measured GLB inventory</h3><dl id="p3Stats"></dl></section>
+   </aside>
+  </div>
+  <div id="p3Evidence" class="p3-evidence" hidden><figure hidden><img id="p3StaticDistance" alt="Saved RIFT Phase 0.3 distance benchmark"><figcaption>Static distance evidence</figcaption></figure><figure hidden><img id="p3StaticComparison" alt="Saved RIFT Phase 0.3 team and baseline comparison"><figcaption>Static comparison evidence</figcaption></figure></div>
+ </div>
+</section>
+<section id="phase02Review" class="candidate-review p2-review" aria-labelledby="p2Title">
+ <div class="eyebrow"><span>04</span> PHASE 0.2</div>
+ <h2 id="p2Title">RECON production candidate</h2>
+ <p>Inspect the acquired source and its adapted model. This is an asset review, not a playable build. <a href="./phase02/credits.txt" target="_blank" rel="noopener">Asset credits</a> · <a href="./phase02/recon.glb" download>Candidate GLB</a> · <a href="./phase02/reference.jpg" target="_blank" rel="noopener">Approved concept reference</a></p>
+ <p id="p2Status" class="p2-status" role="status">Checking Phase 0.2 review evidence…</p>
+ <button type="button" id="p2Open" disabled>Open production candidate</button> <a href="./phase02/motion/review.mp4" target="_blank" rel="noopener">Actual motion recording</a>
+ <div id="p2Workspace" hidden>
+  <div class="angles p2-variants" role="group" aria-label="Source or adapted model">
+   <button type="button" data-p2-variant value="original" aria-pressed="false">Original</button>
+   <button type="button" data-p2-variant value="modified" aria-pressed="true">Modified</button>
+  </div>
+  <div class="p2-layout">
+   <div class="p2-viewport">
+    <h3 id="p2Label"></h3>
+    <div class="p2-frame"><canvas id="p2View" aria-label="Phase 0.2 interactive model with orbit and zoom" tabindex="0" hidden></canvas><img id="p2Still" alt="" hidden></div>
+    <div class="p2-toolbar">
+     <div class="angles" role="group" aria-label="Production candidate angle"><button value="front" data-p2-angle>Front</button><button value="side" data-p2-angle>Side</button><button value="rear" data-p2-angle>Rear</button><button value="three" data-p2-angle>¾ View</button></div>
+     <div id="p2Camera" class="angles" role="group" aria-label="Production candidate camera" hidden><button id="p2Orbit" aria-pressed="false">Auto orbit</button><button id="p2ZoomOut" aria-label="Zoom out candidate">−</button><button id="p2ZoomIn" aria-label="Zoom in candidate">+</button><button id="p2Reset">Reset camera</button></div>
+    </div>
+   </div>
+   <aside class="p2-controls" aria-label="Production candidate controls">
+    <section id="p2TeamPanel" hidden><h3>Team accents</h3><div class="team" role="group" aria-label="Production team"><button value="neutral" data-p2-team>Neutral</button><button value="blue" data-p2-team><i></i> Blue</button><button value="red" data-p2-team><i></i> Red</button></div><p>Accent regions only. Base textures stay intact.</p></section>
+    <section id="p2LightingPanel" hidden><h3>Lighting</h3><div class="angles" role="group" aria-label="Candidate lighting"><button value="neutral" data-p2-lighting>Neutral</button><button value="gameplay" data-p2-lighting>Gameplay preview</button></div></section>
+    <section id="p2GearPanel" hidden><h3>Verified equipment</h3><div id="p2Gear" class="kit"></div></section>
+    <section id="p2MotionPanel" hidden><label for="p2Motion">Animation take</label><select id="p2Motion"></select></section>
+    <section class="statistics"><h3>Geometry and textures</h3><dl id="p2Stats"></dl><p id="p2StatsNote"></p></section>
+   </aside>
+  </div>
+ </div>
+</section>
+<section id="candidateReview" class="candidate-review" aria-labelledby="candidateTitle">
+ <div class="eyebrow"><span>05</span> PHASE 0.1</div>
+ <h2 id="candidateTitle">Operator candidate comparison</h2>
+ <p>Compare the acquired models under neutral review lighting at matching angles. The rejected Phase 0 assets above remain available as technical references only.</p>
+ <p data-candidate-status role="status">Checking packaged candidate evidence…</p>
+ <div data-candidate-angles class="angles" role="group" aria-label="Candidate camera angle" hidden></div>
+ <div data-candidate-list class="candidate-list"></div>
+</section>
+<footer class="foot"><span>RIFT.io  /  INTERNAL ASSET REVIEW</span><span id="footerStatus">No live gameplay</span><span>GLB 2.0  /  BABYLON.JS</span></footer>
+<script type="module" src="./src/main.ts"></script>
+</body></html>

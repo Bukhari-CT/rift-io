@@ -1,0 +1,234 @@
+{
+  "viewer": "Chromium WebGL disabled",
+  "viewport": [
+    390,
+    850
+  ],
+  "seen": [
+    {
+      "side": "modified",
+      "team": "neutral",
+      "light": "studio",
+      "angle": "front",
+      "path": "phase02/stills/neutral-studio-front.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "neutral",
+      "light": "studio",
+      "angle": "side",
+      "path": "phase02/stills/neutral-studio-side.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "neutral",
+      "light": "studio",
+      "angle": "rear",
+      "path": "phase02/stills/neutral-studio-rear.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "neutral",
+      "light": "studio",
+      "angle": "three",
+      "path": "phase02/stills/neutral-studio-three.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "neutral",
+      "light": "gameplay",
+      "angle": "front",
+      "path": "phase02/stills/neutral-gameplay-front.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "neutral",
+      "light": "gameplay",
+      "angle": "side",
+      "path": "phase02/stills/neutral-gameplay-side.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "neutral",
+      "light": "gameplay",
+      "angle": "rear",
+      "path": "phase02/stills/neutral-gameplay-rear.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "neutral",
+      "light": "gameplay",
+      "angle": "three",
+      "path": "phase02/stills/neutral-gameplay-three.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "blue",
+      "light": "studio",
+      "angle": "front",
+      "path": "phase02/stills/blue-studio-front.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "blue",
+      "light": "studio",
+      "angle": "side",
+      "path": "phase02/stills/blue-studio-side.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "blue",
+      "light": "studio",
+      "angle": "rear",
+      "path": "phase02/stills/blue-studio-rear.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "blue",
+      "light": "studio",
+      "angle": "three",
+      "path": "phase02/stills/blue-studio-three.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "blue",
+      "light": "gameplay",
+      "angle": "front",
+      "path": "phase02/stills/blue-gameplay-front.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "blue",
+      "light": "gameplay",
+      "angle": "side",
+      "path": "phase02/stills/blue-gameplay-side.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "blue",
+      "light": "gameplay",
+      "angle": "rear",
+      "path": "phase02/stills/blue-gameplay-rear.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "blue",
+      "light": "gameplay",
+      "angle": "three",
+      "path": "phase02/stills/blue-gameplay-three.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "red",
+      "light": "studio",
+      "angle": "front",
+      "path": "phase02/stills/red-studio-front.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "red",
+      "light": "studio",
+      "angle": "side",
+      "path": "phase02/stills/red-studio-side.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "red",
+      "light": "studio",
+      "angle": "rear",
+      "path": "phase02/stills/red-studio-rear.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "red",
+      "light": "studio",
+      "angle": "three",
+      "path": "phase02/stills/red-studio-three.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "red",
+      "light": "gameplay",
+      "angle": "front",
+      "path": "phase02/stills/red-gameplay-front.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "red",
+      "light": "gameplay",
+      "angle": "side",
+      "path": "phase02/stills/red-gameplay-side.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "red",
+      "light": "gameplay",
+      "angle": "rear",
+      "path": "phase02/stills/red-gameplay-rear.jpg"
+    },
+    {
+      "side": "modified",
+      "team": "red",
+      "light": "gameplay",
+      "angle": "three",
+      "path": "phase02/stills/red-gameplay-three.jpg"
+    },
+    {
+      "side": "original",
+      "team": "neutral",
+      "light": "studio",
+      "angle": "front",
+      "path": "phase02/stills/original-studio-front.jpg"
+    },
+    {
+      "side": "original",
+      "team": "neutral",
+      "light": "studio",
+      "angle": "side",
+      "path": "phase02/stills/original-studio-side.jpg"
+    },
+    {
+      "side": "original",
+      "team": "neutral",
+      "light": "studio",
+      "angle": "rear",
+      "path": "phase02/stills/original-studio-rear.jpg"
+    },
+    {
+      "side": "original",
+      "team": "neutral",
+      "light": "studio",
+      "angle": "three",
+      "path": "phase02/stills/original-studio-three.jpg"
+    },
+    {
+      "side": "original",
+      "team": "neutral",
+      "light": "gameplay",
+      "angle": "front",
+      "path": "phase02/stills/original-gameplay-front.jpg"
+    },
+    {
+      "side": "original",
+      "team": "neutral",
+      "light": "gameplay",
+      "angle": "side",
+      "path": "phase02/stills/original-gameplay-side.jpg"
+    },
+    {
+      "side": "original",
+      "team": "neutral",
+      "light": "gameplay",
+      "angle": "rear",
+      "path": "phase02/stills/original-gameplay-rear.jpg"
+    },
+    {
+      "side": "original",
+      "team": "neutral",
+      "light": "gameplay",
+      "angle": "three",
+      "path": "phase02/stills/original-gameplay-three.jpg"
+    }
+  ],
+  "controls": "Gear and motion hidden; no live canvas"
+}

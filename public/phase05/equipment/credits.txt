@@ -1,0 +1,14 @@
+RIFT.io v0.5 — fictional exterior visual game props.
+ARC-7 exterior: adapted from Scifi Pistol by Quaternius (CC0 1.0).
+https://poly.pizza/m/U0Q1BrKL1y
+LUMA-2 exterior: adapted from Scifi Pistol by Quaternius (CC0 1.0).
+https://poly.pizza/m/TuHM3CURcC
+https://creativecommons.org/publicdomain/zero/1.0/
+Modifications include posing, recoloring, decorative sealed optics and editor fit.
+
+Textured arms/gloves and original finger weight donor: Military tactical suit
+(LowPolyGameReady) by DanlyVostok (@1799danly), CC BY 4.0.
+https://sketchfab.com/3d-models/military-tactical-suit-lowpolygameready-ef698ce36b1545a78ce592dd3db4c7ed
+https://creativecommons.org/licenses/by/4.0/
+Adapted geometry crops, charcoal materials, wrist labels and original new poses.
+The authors do not endorse RIFT.

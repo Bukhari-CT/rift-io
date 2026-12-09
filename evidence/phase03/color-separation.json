@@ -1,0 +1,113 @@
+{
+  "metric": "pixels with both opposed team hue and between-frame RGB difference",
+  "result": [
+    {
+      "environment": "desert",
+      "distance_m": 5,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 1224
+    },
+    {
+      "environment": "desert",
+      "distance_m": 10,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 353
+    },
+    {
+      "environment": "desert",
+      "distance_m": 20,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 89
+    },
+    {
+      "environment": "desert",
+      "distance_m": 30,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 37
+    },
+    {
+      "environment": "industrial",
+      "distance_m": 5,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 1215
+    },
+    {
+      "environment": "industrial",
+      "distance_m": 10,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 352
+    },
+    {
+      "environment": "industrial",
+      "distance_m": 20,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 91
+    },
+    {
+      "environment": "industrial",
+      "distance_m": 30,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 34
+    },
+    {
+      "environment": "dark",
+      "distance_m": 5,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 1161
+    },
+    {
+      "environment": "dark",
+      "distance_m": 10,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 326
+    },
+    {
+      "environment": "dark",
+      "distance_m": 20,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 76
+    },
+    {
+      "environment": "dark",
+      "distance_m": 30,
+      "frame_px": [
+        809,
+        575
+      ],
+      "opposed_team_color_pixels": 29
+    }
+  ]
+}

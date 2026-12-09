@@ -1,0 +1,135 @@
+{
+  "models": {
+    "recon": {
+      "bytes": 1697488,
+      "tris": 32692,
+      "materials": 21,
+      "textures": 0,
+      "meshes": 32,
+      "skins": 1,
+      "joints": 20,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Sprint",
+        "Strafe_Left",
+        "Strafe_Right",
+        "Backpedal",
+        "Jump",
+        "Land",
+        "Crouch",
+        "Slide",
+        "Aim",
+        "Equipment_Use",
+        "Reload",
+        "Equipment_Switch",
+        "Hit",
+        "Defeat",
+        "Respawn",
+        "Victory"
+      ],
+      "file": "recon.glb"
+    },
+    "viewmodel": {
+      "bytes": 1538436,
+      "tris": 16748,
+      "materials": 17,
+      "textures": 0,
+      "meshes": 17,
+      "skins": 1,
+      "joints": 20,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Sprint",
+        "Swap",
+        "Inspect",
+        "Charge",
+        "Aim"
+      ],
+      "file": "viewmodel-rift.glb"
+    },
+    "station": {
+      "bytes": 3482280,
+      "tris": 72208,
+      "materials": 24,
+      "textures": 14,
+      "meshes": 49,
+      "skins": 0,
+      "joints": 0,
+      "animations": [],
+      "file": "rift-station-sector.glb"
+    }
+  },
+  "references": {
+    "recon": [
+      {
+        "file": "models/recon-neutral.png",
+        "name": "Neutral \u00be",
+        "kind": "image",
+        "angle": "three",
+        "team": "neutral"
+      },
+      {
+        "file": "models/recon-blue.png",
+        "name": "Blue \u00be",
+        "kind": "image",
+        "angle": "three",
+        "team": "blue"
+      },
+      {
+        "file": "models/recon-red.png",
+        "name": "Red \u00be",
+        "kind": "image",
+        "angle": "three",
+        "team": "red"
+      },
+      {
+        "file": "previews/recon-front.png",
+        "name": "Front",
+        "kind": "image",
+        "angle": "front",
+        "team": "neutral"
+      },
+      {
+        "file": "previews/recon-side.png",
+        "name": "Side",
+        "kind": "image",
+        "angle": "side",
+        "team": "neutral"
+      },
+      {
+        "file": "previews/recon-back.png",
+        "name": "Rear",
+        "kind": "image",
+        "angle": "back",
+        "team": "neutral"
+      },
+      {
+        "file": "previews/recon-motion.mp4",
+        "name": "Animated RECON reel",
+        "kind": "video"
+      }
+    ],
+    "viewmodel": [
+      {
+        "file": "models/viewmodel-preview.png",
+        "name": "Hands and pulse equipment",
+        "kind": "image"
+      },
+      {
+        "file": "previews/viewmodel-motion.mp4",
+        "name": "Animated arms",
+        "kind": "video"
+      }
+    ],
+    "station": [
+      {
+        "file": "previews/station-beauty.png",
+        "name": "Reactor sector",
+        "kind": "image"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "embedded_image_bytes": 2649239,
+  "rgba8_mib_no_mips": 94.328125,
+  "rgba8_mib_with_mips_estimate": 125.77083333333333,
+  "only_color_jpeg_candidates": [
+    {
+      "name": "RECON_v03_RECON_Surface_Softshell_albedo",
+      "source": 83492,
+      "candidate": 74741,
+      "delta": 8751,
+      "psnr_db": 44.86
+    },
+    {
+      "name": "RECON_v03_RECON_Surface_Ripstop_albedo",
+      "source": 81160,
+      "candidate": 71444,
+      "delta": 9716,
+      "psnr_db": 44.91
+    },
+    {
+      "name": "RECON_v03_RECON_Surface_Boots_Rubber_albedo",
+      "source": 67942,
+      "candidate": 59758,
+      "delta": 8184,
+      "psnr_db": 45.87
+    },
+    {
+      "name": "RECON_v03_RECON_Surface_Armor_Composite_albedo",
+      "source": 65787,
+      "candidate": 57653,
+      "delta": 8134,
+      "psnr_db": 45.93
+    },
+    {
+      "name": "RECON_v03_RECON_Surface_Glove_Leather_albedo",
+      "source": 76075,
+      "candidate": 66899,
+      "delta": 9176,
+      "psnr_db": 45.01
+    },
+    {
+      "name": "RECON_v03_RECON_Surface_Balaclava_albedo",
+      "source": 60186,
+      "candidate": 52207,
+      "delta": 7979,
+      "psnr_db": 47.35
+    },
+    {
+      "name": "RECON_v03_RECON_Surface_Elbow_Rubber_albedo",
+      "source": 72739,
+      "candidate": 65449,
+      "delta": 7290,
+      "psnr_db": 46.01
+    },
+    {
+      "name": "RECON_v03_RECON_Surface_Knee_Composite_albedo",
+      "source": 76715,
+      "candidate": 69404,
+      "delta": 7311,
+      "psnr_db": 45.72
+    },
+    {
+      "name": "mil_suit_r5_puches_graphite-v2_832",
+      "source": 93341,
+      "candidate": 68232,
+      "delta": 25109,
+      "psnr_db": 42.66
+    },
+    {
+      "name": "RIFT_helmet_graphite_albedo",
+      "source": 72186,
+      "candidate": 64750,
+      "delta": 7436,
+      "psnr_db": 50.94
+    }
+  ],
+  "positive_byte_savings": 99086,
+  "policy": "Not shipped; current textures retain full QA depth. No KTX2 or hardware memory claim."
+}

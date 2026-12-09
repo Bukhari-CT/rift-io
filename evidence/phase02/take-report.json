@@ -1,0 +1,22 @@
+{
+  "options": [
+    "Rest pose",
+    "Crouch Walk",
+    "Crouch",
+    "Idle",
+    "Run",
+    "Land",
+    "Jump Air",
+    "Jump",
+    "Aim Pose",
+    "Sprint",
+    "Walk",
+    "Strafe Left",
+    "Strafe Right"
+  ],
+  "rest": "ed4a2d74dba9b813e5a6b9111a4466fbe9078ebf3aa87be9577562790a74cf4f",
+  "walk": "ae82e953747563b2219f11c4a102fcff7ad28c47fe9e53e83a2d5349090bbb84",
+  "restored": "ed4a2d74dba9b813e5a6b9111a4466fbe9078ebf3aa87be9577562790a74cf4f",
+  "errors": [],
+  "warnings": []
+}

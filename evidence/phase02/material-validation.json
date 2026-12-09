@@ -1,0 +1,198 @@
+{
+  "recipe": "graphite-v2",
+  "max_size": 832,
+  "materials": {
+    "GreenCap": {
+      "base_source": "source/MIL_R5_Idle_Anim1/textures/Cap_albedo.png",
+      "source_sha256": "579b7ed21860c01abe2512b728430d0e35af7ef15fa3dc6f805c3a7d636b7999",
+      "base_image": "cap_graphite-v2_832.jpg",
+      "base_image_sha256": "43cfdea25d2ea57ba36ad2f19748fa4847b9f9da257eb72c45c2b29d33512774",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "review_size": [
+        832,
+        832
+      ],
+      "alpha_preserved": false,
+      "source_luminance_04_96": [
+        72.7,
+        83.69
+      ],
+      "graded_rgb_range": [
+        0,
+        86
+      ],
+      "grade": "Per-atlas measured brightness remap plus local detail band, restrained charcoal RGB bias; no team tint",
+      "ao_source": "source/MIL_R5_Idle_Anim1/textures/Cap__AO.png",
+      "ao_sha256": "1dc13f6481b7ed5bccbf00b7bd6af45119b5c2073cdb224b4483f19e07d0a24a",
+      "ao_image": "cap_ao_832.png",
+      "ao_policy": "Original AO grayscale wired to glTF Occlusion. No baked darkening of the albedo."
+    },
+    "HeadphonesT": {
+      "base_source": "source/MIL_R5_Idle_Anim1/textures/Headphones_albedo.jpg",
+      "source_sha256": "a2357df7e9922ff376571aeefac6d76bb3c20a5684b3bd7aa9f05b3f7a676f74",
+      "base_image": "headphones_graphite-v2_832.jpg",
+      "base_image_sha256": "f8d0b2dbb73aaed6a6b325d3c4178532a091ce18175a855ceb5f75ca0ac8c6a3",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "review_size": [
+        832,
+        832
+      ],
+      "alpha_preserved": false,
+      "source_luminance_04_96": [
+        12.0,
+        188.0
+      ],
+      "graded_rgb_range": [
+        0,
+        176
+      ],
+      "grade": "Per-atlas measured brightness remap plus local detail band, restrained charcoal RGB bias; no team tint",
+      "ao_source": "source/MIL_R5_Idle_Anim1/textures/Headphones_AO.jpg",
+      "ao_sha256": "22cdb66bd861ce21f8ca820886b75ed3a628dad51fda0cd7747858f0c2d77e68",
+      "ao_image": "headphones_ao_832.png",
+      "ao_policy": "Original AO grayscale wired to glTF Occlusion. No baked darkening of the albedo."
+    },
+    "Mil_Suit_Pads__R5": {
+      "base_source": "textures/Mil_Suit_Pads__R5_Albedo.png",
+      "source_sha256": "75ac598d6c01c382263777a3427c1d91bcbc739346cf40a21a5eeaaffb645d5a",
+      "base_image": "mil_suit_pads__r5_graphite-v2_832.jpg",
+      "base_image_sha256": "d189cadee584ed0cbfe7a2ed61766fe2c9cbe838a63a18b64a76a516d061a012",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "review_size": [
+        832,
+        832
+      ],
+      "alpha_preserved": false,
+      "source_luminance_04_96": [
+        30.78,
+        90.91
+      ],
+      "graded_rgb_range": [
+        0,
+        108
+      ],
+      "grade": "Per-atlas measured brightness remap plus local detail band, restrained charcoal RGB bias; no team tint"
+    },
+    "Mil_Suit_R5": {
+      "base_source": "textures/Mil_Suit_R5_albedo.png",
+      "source_sha256": "b64a609ef413407555ca44cb191f8b483db2be7b0fdd5d175832b877f0869971",
+      "base_image": "mil_suit_r5_graphite-v2_832.jpg",
+      "base_image_sha256": "34d8c62db29fa23956f981165ec91e3d55d389b70647158e888ef29dd0a0a4c3",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "review_size": [
+        832,
+        832
+      ],
+      "alpha_preserved": false,
+      "source_luminance_04_96": [
+        49.71,
+        109.87
+      ],
+      "graded_rgb_range": [
+        0,
+        113
+      ],
+      "grade": "Per-atlas measured brightness remap plus local detail band, restrained charcoal RGB bias; no team tint",
+      "ao_source": "source/MIL_R5_Idle_Anim1/textures/Mil_Suit_R5_AO.png",
+      "ao_sha256": "00f3d420bb3b4fbebcd6d2c475db554e62a2ae7b42fdaadb2d416f7ac96231c9",
+      "ao_image": "mil_suit_r5_ao_832.png",
+      "ao_policy": "Original AO grayscale wired to glTF Occlusion. No baked darkening of the albedo."
+    },
+    "Mil_Suit_R5_Head": {
+      "base_source": "textures/Mil_Suit_R5_Head_albedo.png",
+      "source_sha256": "88d25e385db9c1de706c21ba02cff587d5f3cd4c13669bf71f327e49cb41d18c",
+      "base_image": "mil_suit_r5_head_graphite-v2_832.jpg",
+      "base_image_sha256": "a1a2680b5c3b65d6c325e9a081d5c9996bd9295a107649084397295e92aa4631",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "review_size": [
+        832,
+        832
+      ],
+      "alpha_preserved": false,
+      "source_luminance_04_96": [
+        62.98,
+        86.06
+      ],
+      "graded_rgb_range": [
+        0,
+        215
+      ],
+      "grade": "Per-atlas measured brightness remap plus local detail band, restrained charcoal RGB bias; no team tint",
+      "ao_source": "source/MIL_R5_Idle_Anim1/textures/Mil_Suit_R5_Head_AO.png",
+      "ao_sha256": "8489f9fbec4cd0c4aea5dc4cb1aab2173fd259c05dd8550993612c5b39d1b3f5",
+      "ao_image": "mil_suit_r5_head_ao_832.png",
+      "ao_policy": "Original AO grayscale wired to glTF Occlusion. No baked darkening of the albedo."
+    },
+    "Mil_Suit_R5_Puches": {
+      "base_source": "source/MIL_R5_Idle_Anim1/textures/Mil_Suit_R5_Puches_albedo.jpg",
+      "source_sha256": "5ee5e295c6cd5e7c1076bf6c515d70baff52a667c421d85bfdfce5b54259659b",
+      "base_image": "mil_suit_r5_puches_graphite-v2_832.jpg",
+      "base_image_sha256": "45cadcf8f60c2e99cf6b8e20860475f6930635a10caf0d398966be6483b63ede",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "review_size": [
+        832,
+        832
+      ],
+      "alpha_preserved": false,
+      "source_luminance_04_96": [
+        46.78,
+        76.98
+      ],
+      "graded_rgb_range": [
+        0,
+        76
+      ],
+      "grade": "Per-atlas measured brightness remap plus local detail band, restrained charcoal RGB bias; no team tint",
+      "ao_source": "source/MIL_R5_Idle_Anim1/textures/Mil_Suit_R5_Puches_AO.jpg",
+      "ao_sha256": "3758244cf9ce95dff32317cb3c94dd98c29136c2566a5bb81050550d5f349cb0",
+      "ao_image": "mil_suit_r5_puches_ao_832.png",
+      "ao_policy": "Original AO grayscale wired to glTF Occlusion. No baked darkening of the albedo."
+    },
+    "Mil_Suit_R5__Plate": {
+      "base_source": "source/MIL_R5_Idle_Anim1/textures/Mil_Suit_R5__Plate_albedo.jpg",
+      "source_sha256": "9ad9be54adb340df4ca82ed6420812025638506d8783fff5953a905b24f6181d",
+      "base_image": "mil_suit_r5__plate_graphite-v2_832.jpg",
+      "base_image_sha256": "51eb1ab8d35c4480114d9e349831dfb9eba4a3d3c0553b43345061a5e2a2ffad",
+      "original_size": [
+        4096,
+        4096
+      ],
+      "review_size": [
+        832,
+        832
+      ],
+      "alpha_preserved": false,
+      "source_luminance_04_96": [
+        46.07,
+        69.69
+      ],
+      "graded_rgb_range": [
+        11,
+        83
+      ],
+      "grade": "Per-atlas measured brightness remap plus local detail band, restrained charcoal RGB bias; no team tint",
+      "ao_source": "source/MIL_R5_Idle_Anim1/textures/Mil_Suit_R5__Plate_AO.jpg",
+      "ao_sha256": "a2dcf6f6c6025f2ab779fc1ec794dc12f39b51c6317abf3c674c9c05cbb6bd5b",
+      "ao_image": "mil_suit_r5__plate_ao_832.png",
+      "ao_policy": "Original AO grayscale wired to glTF Occlusion. No baked darkening of the albedo."
+    }
+  }
+}

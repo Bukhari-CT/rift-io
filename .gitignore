@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.zip
+*.log
+__pycache__/
+# Untouched size-heavy Station source archive lives in the private Drive input folder.
+/assets/phase052/station/source/
+/assets/phase052/station/*.blend1
+/phase052-browser-evidence/

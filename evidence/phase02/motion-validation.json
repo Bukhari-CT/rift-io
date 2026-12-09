@@ -1,0 +1,378 @@
+{
+  "status": "assembled-review only; target unchanged; not approved production",
+  "originalSHA256": "48bf17c469eb38cd2262b9825ed81c2d2704224f8d1a68813013b42baa933945",
+  "source": "Quaternius UAL1 Standard in-place, CC0",
+  "jointCountPreserved": 87,
+  "sourceAnimationsPreserved": 0,
+  "mapping": {
+    "Hips": "pelvis",
+    "Spine": "spine_01",
+    "Spine1": "spine_02",
+    "Spine2": "spine_03",
+    "Neck": "neck_01",
+    "Head": "Head",
+    "LeftShoulder": "clavicle_l",
+    "LeftArm": "upperarm_l",
+    "LeftForeArm": "lowerarm_l",
+    "LeftHand": "hand_l",
+    "LeftUpLeg": "thigh_l",
+    "LeftLeg": "calf_l",
+    "LeftFoot": "foot_l",
+    "LeftToeBase": "ball_l",
+    "LeftHandThumb1": "thumb_01_l",
+    "LeftHandThumb2": "thumb_02_l",
+    "LeftHandThumb3": "thumb_03_l",
+    "LeftHandIndex1": "index_01_l",
+    "LeftHandIndex2": "index_02_l",
+    "LeftHandIndex3": "index_03_l",
+    "LeftHandMiddle1": "middle_01_l",
+    "LeftHandMiddle2": "middle_02_l",
+    "LeftHandMiddle3": "middle_03_l",
+    "LeftHandRing1": "ring_01_l",
+    "LeftHandRing2": "ring_02_l",
+    "LeftHandRing3": "ring_03_l",
+    "LeftHandPinky1": "pinky_01_l",
+    "LeftHandPinky2": "pinky_02_l",
+    "LeftHandPinky3": "pinky_03_l",
+    "RightShoulder": "clavicle_r",
+    "RightArm": "upperarm_r",
+    "RightForeArm": "lowerarm_r",
+    "RightHand": "hand_r",
+    "RightUpLeg": "thigh_r",
+    "RightLeg": "calf_r",
+    "RightFoot": "foot_r",
+    "RightToeBase": "ball_r",
+    "RightHandThumb1": "thumb_01_r",
+    "RightHandThumb2": "thumb_02_r",
+    "RightHandThumb3": "thumb_03_r",
+    "RightHandIndex1": "index_01_r",
+    "RightHandIndex2": "index_02_r",
+    "RightHandIndex3": "index_03_r",
+    "RightHandMiddle1": "middle_01_r",
+    "RightHandMiddle2": "middle_02_r",
+    "RightHandMiddle3": "middle_03_r",
+    "RightHandRing1": "ring_01_r",
+    "RightHandRing2": "ring_02_r",
+    "RightHandRing3": "ring_03_r",
+    "RightHandPinky1": "pinky_01_r",
+    "RightHandPinky2": "pinky_02_r",
+    "RightHandPinky3": "pinky_03_r"
+  },
+  "unmappedBonesRetainRig": [
+    "Back_Big_Pouch.1",
+    "Back_Big_Pouch.2",
+    "Back_Big_Pouch.3",
+    "Back_Small_Pouch.1",
+    "Back_Small_Pouch.2",
+    "Back_Small_Pouch.3",
+    "Back_Small_Pouch2.1",
+    "Back_Small_Pouch2.2",
+    "Back_Small_Pouch2.3",
+    "Front_Big_Pouch.1",
+    "Front_Big_Pouch.2",
+    "Front_Big_Pouch.3",
+    "HeadTop_End",
+    "LeftHandIndex4",
+    "LeftHandMiddle4",
+    "LeftHandPinky4",
+    "LeftHandRing4",
+    "LeftHandThumb4",
+    "LeftToe_End",
+    "Left_Elbow_Pads",
+    "Left_Knee_Pads",
+    "Left_Pouch.1",
+    "Left_Pouch.2",
+    "Left_Pouch.3",
+    "RightHandIndex4",
+    "RightHandMiddle4",
+    "RightHandPinky4",
+    "RightHandRing4",
+    "RightHandThumb4",
+    "RightToe_End",
+    "Right_Elbow_Pads",
+    "Right_Knee_Pads",
+    "Right_Pouch.1",
+    "Right_Pouch.2",
+    "Right_Pouch.3"
+  ],
+  "previewBytes": 5407124,
+  "takes": [
+    {
+      "name": "P02_CAL_Crouch_Walk",
+      "actualSourceTake": "Crouch_Fwd_Loop",
+      "method": "direct retarget",
+      "seconds": 2.0,
+      "framesAt24": 49,
+      "loop": true,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        0.0413,
+        0.0428
+      ],
+      "verticalCorrectionMaxM": 0.0482,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        -0.0069,
+        0.0722
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": -0.0074,
+      "meshFloorAfterMinM": -0.004,
+      "meshLiftPeakM": 0.0034
+    },
+    {
+      "name": "P02_CAL_Crouch",
+      "actualSourceTake": "Crouch_Idle_Loop",
+      "method": "direct retarget",
+      "seconds": 2.9333,
+      "framesAt24": 71,
+      "loop": true,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        0.0413,
+        0.0413
+      ],
+      "verticalCorrectionMaxM": 0.019,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        0.0223,
+        0.0241
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": 0.0043,
+      "meshFloorAfterMinM": 0.0043,
+      "meshLiftPeakM": 0.0
+    },
+    {
+      "name": "P02_CAL_Idle",
+      "actualSourceTake": "Idle_Loop",
+      "method": "direct retarget",
+      "seconds": 2.5,
+      "framesAt24": 61,
+      "loop": true,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        0.0413,
+        0.0413
+      ],
+      "verticalCorrectionMaxM": 0.0052,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        0.0361,
+        0.0373
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": -0.0099,
+      "meshFloorAfterMinM": -0.004,
+      "meshLiftPeakM": 0.0059
+    },
+    {
+      "name": "P02_CAL_Run",
+      "actualSourceTake": "Jog_Fwd_Loop",
+      "method": "direct retarget",
+      "seconds": 0.9333,
+      "framesAt24": 23,
+      "loop": true,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        0.0413,
+        0.2713
+      ],
+      "verticalCorrectionMaxM": 0.1189,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        0.0223,
+        0.3902
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": 0.0003,
+      "meshFloorAfterMinM": 0.0003,
+      "meshLiftPeakM": 0.0
+    },
+    {
+      "name": "P02_CAL_Land",
+      "actualSourceTake": "Jump_Land",
+      "method": "direct retarget",
+      "seconds": 1.2667,
+      "framesAt24": 31,
+      "loop": false,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        0.0413,
+        0.0415
+      ],
+      "verticalCorrectionMaxM": 0.0504,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        -0.009,
+        0.059
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": -0.0099,
+      "meshFloorAfterMinM": -0.004,
+      "meshLiftPeakM": 0.0059
+    },
+    {
+      "name": "P02_CAL_Jump_Air",
+      "actualSourceTake": "Jump_Loop",
+      "method": "direct retarget",
+      "seconds": 2.5,
+      "framesAt24": 61,
+      "loop": true,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        -0.0522,
+        0.0054
+      ],
+      "verticalCorrectionMaxM": 0.0,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        -0.0522,
+        0.0054
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": -0.1691,
+      "meshFloorAfterMinM": -0.1691,
+      "meshLiftPeakM": 0.0
+    },
+    {
+      "name": "P02_CAL_Jump",
+      "actualSourceTake": "Jump_Start",
+      "method": "direct retarget",
+      "seconds": 1.3333,
+      "framesAt24": 33,
+      "loop": false,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        -0.0491,
+        0.4799
+      ],
+      "verticalCorrectionMaxM": 0.0,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        -0.0491,
+        0.4799
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": -0.1878,
+      "meshFloorAfterMinM": -0.004,
+      "meshLiftPeakM": 0.1838
+    },
+    {
+      "name": "P02_CAL_Aim_Pose",
+      "actualSourceTake": "Pistol_Aim_Neutral",
+      "method": "static 3P pose extracted from source",
+      "seconds": 1.0,
+      "framesAt24": 2,
+      "loop": false,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        0.0413,
+        0.0413
+      ],
+      "verticalCorrectionMaxM": 0.0046,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        0.0367,
+        0.0367
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": -0.0099,
+      "meshFloorAfterMinM": -0.004,
+      "meshLiftPeakM": 0.0059
+    },
+    {
+      "name": "P02_CAL_Sprint",
+      "actualSourceTake": "Sprint_Loop",
+      "method": "direct retarget",
+      "seconds": 0.6667,
+      "framesAt24": 17,
+      "loop": true,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        0.0413,
+        0.2713
+      ],
+      "verticalCorrectionMaxM": 0.0847,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        0.0555,
+        0.356
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": 0.0005,
+      "meshFloorAfterMinM": 0.0005,
+      "meshLiftPeakM": 0.0
+    },
+    {
+      "name": "P02_CAL_Walk",
+      "actualSourceTake": "Walk_Loop",
+      "method": "direct retarget",
+      "seconds": 1.3333,
+      "framesAt24": 33,
+      "loop": true,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        0.0413,
+        0.0557
+      ],
+      "verticalCorrectionMaxM": 0.0156,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        0.0474,
+        0.0631
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": -0.0406,
+      "meshFloorAfterMinM": -0.004,
+      "meshLiftPeakM": 0.0366
+    },
+    {
+      "name": "P02_CAL_Strafe_Left",
+      "actualSourceTake": "Walk_Loop",
+      "method": "adapted UAL Walk torso + authored in-place lateral contacts/2-bone IK",
+      "seconds": 1.3333,
+      "framesAt24": 33,
+      "loop": true,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        0.0413,
+        0.0413
+      ],
+      "verticalCorrectionMaxM": 0.0127,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        0.0413,
+        0.054
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": 0.0009,
+      "meshFloorAfterMinM": 0.0009,
+      "meshLiftPeakM": 0.0
+    },
+    {
+      "name": "P02_CAL_Strafe_Right",
+      "actualSourceTake": "Walk_Loop",
+      "method": "adapted UAL Walk torso + authored in-place lateral contacts/2-bone IK",
+      "seconds": 1.3333,
+      "framesAt24": 33,
+      "loop": true,
+      "channels": 53,
+      "toeProxyMinMaxM": [
+        0.0413,
+        0.0413
+      ],
+      "verticalCorrectionMaxM": 0.0032,
+      "rootForwardDriftMaxM": 0.0,
+      "rawToeProxyMinMaxM": [
+        0.0413,
+        0.0445
+      ],
+      "sampledBootVertices": 712,
+      "meshFloorBeforeMinM": 0.0009,
+      "meshFloorAfterMinM": 0.0009,
+      "meshLiftPeakM": 0.0
+    }
+  ],
+  "contactUnit": "metres; toe-bone contact proxy, not floor/boot mesh clearance"
+}

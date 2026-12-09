@@ -1,0 +1,52 @@
+{
+  "engine": "Chromium via software SwiftShader; 1440x950 page at DPR 1, standard",
+  "proof": [
+    {
+      "mode": "recon",
+      "performance": "12.8 FPS median · 169.7 ms p95 · 180 frames · 34 active meshes",
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Sprint",
+        "Strafe Left",
+        "Strafe Right",
+        "Backpedal",
+        "Jump",
+        "Land",
+        "Crouch",
+        "Slide",
+        "Aim",
+        "Equipment Use",
+        "Reload",
+        "Equipment Switch",
+        "Hit",
+        "Defeat",
+        "Respawn",
+        "Victory"
+      ],
+      "teamPixelDifferences": true,
+      "kitPixelDifference": true,
+      "scrubPixelDifference": true
+    },
+    {
+      "mode": "viewmodel",
+      "performance": "12.9 FPS median · 172.0 ms p95 · 91 frames · 18 active meshes",
+      "clips": [
+        "Idle",
+        "Walk",
+        "Sprint",
+        "Swap",
+        "Inspect",
+        "Charge",
+        "Aim"
+      ],
+      "zoomPixelDifference": true
+    },
+    {
+      "mode": "station",
+      "performance": "8.3 FPS median · 514.6 ms p95 · 29 frames · 50 active meshes"
+    }
+  ],
+  "errors": []
+}
