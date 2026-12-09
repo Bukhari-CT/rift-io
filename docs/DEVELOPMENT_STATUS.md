@@ -20,8 +20,11 @@ Redesigned and verified (unit + browser + screenshots). Rest of Phase D (viewmod
 ## Foundation done
 Git baseline + fix branch, `CLAUDE.md`, `AGENTS.md`, 10 path-scoped rules, `.gitignore`, asset checksum manifest, e2e suite, CI workflow (unrun), docs.
 
+## Structure (2026-12-09)
+`public/`, `src/` and `tests/` reorganized by responsibility; game package split from the review lab (117 → 52 MB). Verified: typecheck, build, 41 unit/integration, 23 browser tests, all three maps and both character quality tiers in a real browser, equipment fallback path, every lab section, dev server. `apps/client`/`packages/shared` split intentionally deferred (needs a server first).
+
 ## Not done
-GitHub push (awaiting owner approval; no remote). `apps/client` restructure. Rendering/lighting audit and repair. Viewmodel animation work. New equipment models. New urban environment and visual gate. GPU performance measurement. Mobile/Firefox/WebKit testing. Game-only runtime package.
+GitHub push (awaiting owner approval; no remote). Rendering/lighting audit and repair. Viewmodel animation work. New equipment models. New urban environment and visual gate. GPU performance measurement. Mobile/Firefox/WebKit testing. Game-only runtime package.
 
 ## Next
 1. Owner reviews repo contents/destination/visibility for the private GitHub push.

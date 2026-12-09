@@ -26,4 +26,4 @@ Status as of 2026-12-09, branch `fix/v0.5.3-game-recovery`. "Verified" means obs
 - CI workflow written but never executed on GitHub.
 
 ## Packaging
-- `dist/` is 117 MB because the legacy review-lab-only assets (`public/phase01`, `phase02`, `models`, `previews`; ~57 MB, not referenced by `play.html` code) ship with the game; the game itself loads `phase03/recon.glb`, `phase04`, `phase05`, `phase051`, `phase052`, `phase053`. A game-only runtime package is not yet produced. The main JS chunk is 4.7 MB (1.03 MB gzip).
+- Game package is 52 MB (lab excluded since 2026-12-09). The largest remaining weight is the three arena GLBs, both RECON GLBs and the equipment (all loaded eagerly per match); no texture compression or lazy loading yet. Main JS chunk is 4.7 MB (1.03 MB gzip).

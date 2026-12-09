@@ -1,10 +1,8 @@
 ---
 paths:
-  - "src/phase05/render.ts"
-  - "src/phase052/**"
-  - "src/phase02.ts"
-  - "src/phase03.ts"
-  - "src/phase04.ts"
+  - "src/render/**"
+  - "src/characters/**"
+  - "src/lab/**"
   - "src/**/*.css"
 ---
 # Rendering

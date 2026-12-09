@@ -4,7 +4,8 @@ Competitive browser FPS (TypeScript, Babylon.js 9.38.1, Vite 8). Offline bot mat
 
 ## Commands (tested; Node 24)
 - `npm ci` · `npm run dev` · `npm run build` · `npm run preview`
-- `npm run typecheck` · `npm test` (fixed-step sim, node:test) · `npm run test:e2e` (real Chrome via playwright-core; needs `npm run build` first)
+- `npm run build:full` (game + legacy review lab; plain `build` ships the game only)
+- `npm run typecheck` · `npm test` (unit + integration, node:test) · `npm run test:e2e` (real Chrome via playwright-core; needs `npm run build` first)
 - `npm run verify` = typecheck + build + unit + e2e. Run it before claiming anything works.
 - Never open `dist/play.html` via `file://`; serve it (`python3 tools/play-offline.py`, or `npm run preview`).
 

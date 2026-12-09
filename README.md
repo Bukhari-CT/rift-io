@@ -21,8 +21,9 @@ Do **not** open `dist/play.html` by double-click (`file://`): browsers block the
 | Command | What it does |
 |---|---|
 | `npm run typecheck` | `tsc --noEmit` |
+| `npm run build:full` | Same as build plus the legacy review lab (`index.html`, `public/lab/`) |
 | `npm test` | 41 tests (node:test): deterministic simulation incl. full Metro/Dust matches for FFA/TDM × 3 bot levels, plus crosshair logic |
-| `npm run test:e2e` | Real-browser regression in Chrome (needs `npm run build`): boot, file:// guard, movement, sprint, look, fire, reload, switch, pause, blur, crosshair settings/preview/HUD (21 tests). Software WebGL by default; `RIFT_GPU=1` for real GPU, `RIFT_HEADED=1` to watch, `CHROMIUM=…` to pick a browser |
+| `npm run test:e2e` | Real-browser regression in Chrome (needs `npm run build`): boot, file:// guard, movement, sprint, look, fire, reload, switch, pause, blur, crosshair settings/preview/HUD (23 tests incl. lab). Software WebGL by default; `RIFT_GPU=1` for real GPU, `RIFT_HEADED=1` to watch, `CHROMIUM=…` to pick a browser |
 | `npm run verify` | typecheck + build + unit + e2e |
 | `npm run assets:check` | verify `assets/manifests/runtime-assets.json` checksums are current |
 
@@ -36,12 +37,12 @@ Branch from `develop`/`main` as `feature/*` or `fix/*`, conventional commits, ru
 
 ## Repository layout
 ```
-src/          game + legacy lab code (grouped by milestone; restructure planned)
-public/       runtime assets served as-is
-tests/        *.test.mjs (simulation), e2e/ (browser)
+src/          game · sim · input · render · audio · hud · profile · characters · menu · lab
+public/       maps/ characters/ equipment/ credits/ (shipped) · lab/ (review lab only, not shipped)
+tests/        unit/ · integration/ · e2e/
 tools/        launchers, asset pipeline scripts, browser audits
 assets/       manifests (checksums); sources live outside git
-docs/         architecture, status, issues, reports, asset docs
+docs/         architecture (with old→new path table), status, issues, reports, asset docs
 .claude/rules path-scoped development rules
 ```
 Legacy asset-review lab: `index.html` (previous README: `docs/LEGACY_README_v0.5.2.md`).

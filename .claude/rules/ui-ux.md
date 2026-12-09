@@ -2,8 +2,9 @@
 paths:
   - "*.html"
   - "src/**/*.css"
-  - "src/phase05/main.ts"
-  - "src/phase052/**"
+  - "src/game/**"
+  - "src/hud/**"
+  - "src/menu/**"
 ---
 # UI / UX
 

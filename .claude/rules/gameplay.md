@@ -1,8 +1,10 @@
 ---
 paths:
-  - "src/phase04/**"
-  - "src/phase05/**"
-  - "src/phase052/**"
+  - "src/game/**"
+  - "src/sim/**"
+  - "src/input/**"
+  - "src/profile/**"
+  - "src/characters/**"
   - "tests/**"
 ---
 # Gameplay

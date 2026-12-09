@@ -7,8 +7,8 @@ Date: 2026-12-09. Branch `fix/v0.5.3-game-recovery`. Machine: Linux, Node 24.19,
 |---|---|
 | `npm run typecheck` | pass |
 | `npm run build` | pass (4.2 s; main chunk 4.7 MB) |
-| `npm test` (41 tests: 35 simulation + 6 crosshair) | 41 pass / 0 fail. Simulation part: Includes 6 full Dust matches (FFA+TDM × easy/intermediate/hard) and 6 full Metro matches, profile/persistence, input-interrupt, cosmetic-vs-authority tests |
-| `npm run test:e2e` (21 browser tests: boot 3, gameplay 11, crosshair 7) | 21 pass / 0 fail (a test may report skipped); gameplay file also passed 3 consecutive isolated runs |
+| `npm test` (41 tests in `tests/unit` + `tests/integration`: 35 simulation/profile/asset + 6 crosshair) | 41 pass / 0 fail. Simulation part: Includes 6 full Dust matches (FFA+TDM × easy/intermediate/hard) and 6 full Metro matches, profile/persistence, input-interrupt, cosmetic-vs-authority tests |
+| `npm run test:e2e` (23 browser tests: boot 3, gameplay 11, crosshair 7, lab/package 2) | 23 pass / 0 fail (a test may report skipped); gameplay file also passed 3 consecutive isolated runs |
 | `npm run assets:check` | pass (134 files) |
 | `tools/phase053/check-browser.mjs` with `RIFT_BROWSER_COMPLETE=1`, Metro FFA and TDM | Both reached the results screen (FFA: "Flint [AI] · Score limit reached"; TDM: "BLUE 3 / RED 1 · Score limit reached"). 0 page errors, 0 failed same-origin requests, 0 external requests. Deploy→first frame 6.9–7.4 s on SwiftShader |
 
