@@ -10,7 +10,9 @@
     "preview": "vite preview --host 127.0.0.1",
     "typecheck": "tsc --noEmit",
     "test:e2e": "node --test --test-concurrency=1 tests/e2e/*.e2e.mjs",
-    "verify": "npm run typecheck && npm run build && npm test && npm run test:e2e"
+    "verify": "npm run typecheck && npm run build && npm test && npm run test:e2e",
+    "assets:manifest": "node tools/build-asset-manifest.mjs",
+    "assets:check": "node tools/build-asset-manifest.mjs --check"
   },
   "dependencies": {
     "@babylonjs/core": "9.38.1",

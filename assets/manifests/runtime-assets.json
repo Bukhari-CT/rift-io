@@ -1,0 +1,677 @@
+{
+ "schema": 1,
+ "note": "Runtime files under public/. Source, license and credits per asset group are in docs/ASSET_LICENSES.md and each phase folder credits.txt.",
+ "totalBytes": 110494925,
+ "files": [
+  {
+   "path": "asset-inventory.json",
+   "bytes": 2767,
+   "sha256": "d87a51123f15569deba063e771b2f2834c1ebf84ba5ce9e67ade3251d498fcd2"
+  },
+  {
+   "path": "boot-guard.js",
+   "bytes": 2658,
+   "sha256": "4130ce0faf5d06362072ff2cfb0a34e95ce65df2b77e90c6221134f0b4913c79"
+  },
+  {
+   "path": "models/recon-blue.png",
+   "bytes": 231469,
+   "sha256": "4a07b1f8644133f28f948058535ab02bdfc287670aa6f8a34f95f52405272b33"
+  },
+  {
+   "path": "models/recon-neutral.png",
+   "bytes": 230953,
+   "sha256": "ac6f6fd8d4ceb8dc56e5a7fa60af6ab0d5b1e9fa72aa2d8a139cc98537ea48bc"
+  },
+  {
+   "path": "models/recon-red.png",
+   "bytes": 231224,
+   "sha256": "56befbb6b3883e0d26c4e7089cc16483ffafaab4af92ab2ec478a5fe813e23ef"
+  },
+  {
+   "path": "models/recon.glb",
+   "bytes": 1697488,
+   "sha256": "8efe16a57b12f56f375ff8cac6b1b89bf0fbe3e7531eeb265c7b302cc2a86323"
+  },
+  {
+   "path": "models/rift-station-bulkhead.glb",
+   "bytes": 879792,
+   "sha256": "6a32cb570e553e54040c2516088812e8946890bb611b4ee58571b6707d9e6815"
+  },
+  {
+   "path": "models/rift-station-gantry.glb",
+   "bytes": 1134780,
+   "sha256": "32f73445b7a107344342396c7d04df618fb59c0ec3bf8a46c18a4a4657c9d934"
+  },
+  {
+   "path": "models/rift-station-lab.glb",
+   "bytes": 487420,
+   "sha256": "5b79cd22270d81ba1ba5c22ed0b7600c2a8254bb4509f9991aa754766004f8cf"
+  },
+  {
+   "path": "models/rift-station-reactor.glb",
+   "bytes": 1011056,
+   "sha256": "d223589b9beb5052389c49a533a1efc928022e9db6792e20bdac4a040c93d165"
+  },
+  {
+   "path": "models/rift-station-sector.glb",
+   "bytes": 3482280,
+   "sha256": "fb361c02051151ee4ee356f3e42604513e0bf9a11ad99f1beb95ae110ed59165"
+  },
+  {
+   "path": "models/viewmodel-preview.png",
+   "bytes": 626871,
+   "sha256": "e3607d5bd7ea3ee69c7519f6442969698cf3b548f24e301aeae165b72d000daa"
+  },
+  {
+   "path": "models/viewmodel-pulse.glb",
+   "bytes": 277500,
+   "sha256": "f605b2420aa669537b3284f18c4be0d139a28d3573fe448679f74ae25b97832d"
+  },
+  {
+   "path": "models/viewmodel-rift.glb",
+   "bytes": 1538436,
+   "sha256": "284de91c7c501a5ec9cdf6533fbb655db2ad40672b63944b13aa0a73ef103af4"
+  },
+  {
+   "path": "phase01/bamen/babylon-front.jpg",
+   "bytes": 19716,
+   "sha256": "f7bdee8294ef0764f50473df9494648b655cc0455142f2e59e87e14e97ec294e"
+  },
+  {
+   "path": "phase01/bamen/babylon-rear.jpg",
+   "bytes": 18542,
+   "sha256": "e370d44f7acfda72cc2bccb251d1bfdd10c13d28fdbb3ae6d1d5839e389830a5"
+  },
+  {
+   "path": "phase01/bamen/babylon-side.jpg",
+   "bytes": 13317,
+   "sha256": "a402f06f7b7eb7efdcc21257f093155c9d7922a74820e4ac6db2de25ee068735"
+  },
+  {
+   "path": "phase01/bamen/babylon-three.jpg",
+   "bytes": 20134,
+   "sha256": "0b66f5e5fefda4afed34deb6870025bd539389742e70f00623932cb5a70b189b"
+  },
+  {
+   "path": "phase01/bamen/front.jpg",
+   "bytes": 30001,
+   "sha256": "a086f96967e9275273d38015f7a06888b0750941b1ce324ca118efc56189dd13"
+  },
+  {
+   "path": "phase01/bamen/model.glb",
+   "bytes": 797760,
+   "sha256": "4f7f32a53ff030329fccc34652801a454b45f1416fe16b422483ee715aa9ed39"
+  },
+  {
+   "path": "phase01/bamen/rear.jpg",
+   "bytes": 28818,
+   "sha256": "bcdc9dc3b45f8e9ba9d5846985d09dc1c18554fe1785d9e0f49c937079d5f609"
+  },
+  {
+   "path": "phase01/bamen/side.jpg",
+   "bytes": 21000,
+   "sha256": "d9f053135ba8f2128c68fc99a3e43d4fa58f1ad4f00116e699562423886099a5"
+  },
+  {
+   "path": "phase01/bamen/three.jpg",
+   "bytes": 29800,
+   "sha256": "9ab6fd2642700ac85b84de9bf1a9bcd12643328673fbd557249efe01557e858e"
+  },
+  {
+   "path": "phase01/candidates.json",
+   "bytes": 4218,
+   "sha256": "470c4b7a42dafe577f8e98270bf2662ac941f7a7c01d02590e27b1992b97b998"
+  },
+  {
+   "path": "phase01/CREDITS.txt",
+   "bytes": 1184,
+   "sha256": "9178624302276ed11690d5a01072a63a60d28689ad9bf0864ff85e5a437583ad"
+  },
+  {
+   "path": "phase01/danly-gear/babylon-front.jpg",
+   "bytes": 27655,
+   "sha256": "ddd9692bfc72bbbb83f3313085ca9a24a91cf57a70018e7109a4e4889069da32"
+  },
+  {
+   "path": "phase01/danly-gear/babylon-rear.jpg",
+   "bytes": 25891,
+   "sha256": "801091d116eda038b833bc1129718e9227ba777acde5cc6532a3c6e918479b4b"
+  },
+  {
+   "path": "phase01/danly-gear/babylon-side.jpg",
+   "bytes": 19935,
+   "sha256": "3af25405236dc9cc72085fba894775ed6d42d361abc5cf6f7f7c98bcf6bd6a00"
+  },
+  {
+   "path": "phase01/danly-gear/babylon-three.jpg",
+   "bytes": 26043,
+   "sha256": "8dd4039ffb948ba8d45f025899ae3c9c710fc07dd499ccf4ffcd14ef6f87dc6a"
+  },
+  {
+   "path": "phase01/danly-gear/front.jpg",
+   "bytes": 40054,
+   "sha256": "d8de4dff47b21cdc761f5f95d5473f6d549463e65793cf82341dfbcc304167eb"
+  },
+  {
+   "path": "phase01/danly-gear/model.glb",
+   "bytes": 19777608,
+   "sha256": "a836e29883c2a85acc09b3b0d32d6ca0f1d26d8036a73e72c8419a5f060b93ef"
+  },
+  {
+   "path": "phase01/danly-gear/rear.jpg",
+   "bytes": 38077,
+   "sha256": "5e87e7517e830b48a716f06c564f0a1b432cd139dd09f579123bacf8a1aa4926"
+  },
+  {
+   "path": "phase01/danly-gear/side.jpg",
+   "bytes": 30334,
+   "sha256": "f203b73663a1f0e813457043f9446a7505c2f7bbc9dbfe87715e6d6e5985d5c8"
+  },
+  {
+   "path": "phase01/danly-gear/three.jpg",
+   "bytes": 38040,
+   "sha256": "187096f70b64b81e52b28b19b8d2237108b442c034f72d17bdab04e4e4951faf"
+  },
+  {
+   "path": "phase01/danly-suit/babylon-front.jpg",
+   "bytes": 28276,
+   "sha256": "cbf8e3033852d9bd159348d4d2b3c8a9f94d714fab02dbb89e330275dd45a294"
+  },
+  {
+   "path": "phase01/danly-suit/babylon-rear.jpg",
+   "bytes": 27472,
+   "sha256": "507c4a3b16d011e447a1d5244a976a955a04a0161546cbb315495ac117ac2e51"
+  },
+  {
+   "path": "phase01/danly-suit/babylon-side.jpg",
+   "bytes": 19214,
+   "sha256": "4c3a7c2e07b11e56c7251d19e00ecd75751d20886c84eea60bfedb6f95906f58"
+  },
+  {
+   "path": "phase01/danly-suit/babylon-three.jpg",
+   "bytes": 26377,
+   "sha256": "30eab7ed9393afc408aab82c4322fdf10f6cd57146bf94b8c8356303dc5a14e0"
+  },
+  {
+   "path": "phase01/danly-suit/front.jpg",
+   "bytes": 39137,
+   "sha256": "eb2a4f3f8756b0cbd342e8ea862b09cbf37d65aa4c1c00ce7f09d58f0594ee51"
+  },
+  {
+   "path": "phase01/danly-suit/model.glb",
+   "bytes": 12931244,
+   "sha256": "9357b39cba59ee739dedbaf1dc79562c7061d21a0bf7c3e21981277c70deef40"
+  },
+  {
+   "path": "phase01/danly-suit/rear.jpg",
+   "bytes": 37861,
+   "sha256": "d5ed66cc1d57f7bd986f640ce046fa64ad16d1789bcfde22995eafd0b717fbc9"
+  },
+  {
+   "path": "phase01/danly-suit/side.jpg",
+   "bytes": 28102,
+   "sha256": "65246277e5d89e85e0200acb63ecf3b4f2a27cad2fc367cf071871f1df5dd89a"
+  },
+  {
+   "path": "phase01/danly-suit/three.jpg",
+   "bytes": 37048,
+   "sha256": "18e106b8647c77f0ca76cafea25dc422d19b9d9b4abe44eec648206a687e4f51"
+  },
+  {
+   "path": "phase02/credits.txt",
+   "bytes": 1562,
+   "sha256": "dd46dba75b7fb1914a780ff6a8df690418878d0ba71b23850858c0c1d9eda79b"
+  },
+  {
+   "path": "phase02/details/detail-gameplay-boots.jpg",
+   "bytes": 122942,
+   "sha256": "b34ed771774b09a71e7bc3a29fe763e1860ef227713434f6c44916eb3aa18d1c"
+  },
+  {
+   "path": "phase02/details/detail-gameplay-fabric.jpg",
+   "bytes": 192541,
+   "sha256": "d05ee726186210e23f16cd961ba8e4e1c28e3760eac46f7dec8fc3e52aea3b7b"
+  },
+  {
+   "path": "phase02/details/detail-gameplay-glove.jpg",
+   "bytes": 105249,
+   "sha256": "74d74f751b34e5a8a4522f15328bdc271dc23847c1fb8ec0cfcd0db8c3c3d8cc"
+  },
+  {
+   "path": "phase02/details/detail-gameplay-helmet.jpg",
+   "bytes": 104037,
+   "sha256": "d6a16697417d1417742966b18ffd01d5eb7eb60170453a9d2ed4ba2f49650b5c"
+  },
+  {
+   "path": "phase02/details/detail-gameplay-pack.jpg",
+   "bytes": 153058,
+   "sha256": "d48add8daea222f5f6b9d986532fc5ff81b03d03bfb82566bb60cf6b5a1cc00e"
+  },
+  {
+   "path": "phase02/details/detail-gameplay-vest.jpg",
+   "bytes": 175503,
+   "sha256": "c607e786cbf5f1c84b20c9a8d150830b05b10f467bac6033df4a9dc72bcf8f41"
+  },
+  {
+   "path": "phase02/details/detail-studio-boots.jpg",
+   "bytes": 123842,
+   "sha256": "cbeccdd1bafb5e2edfcd6ad0c157178faa8b253f32989987b42b975a969f242f"
+  },
+  {
+   "path": "phase02/details/detail-studio-fabric.jpg",
+   "bytes": 155028,
+   "sha256": "a16644f4833c92db388928a7bcfe9104305c14b50261fc56d50c5c609a56c4e2"
+  },
+  {
+   "path": "phase02/details/detail-studio-glove.jpg",
+   "bytes": 109057,
+   "sha256": "b5458fbe2696402dea8693c8b8efe6f565413c697c56aa639c3f97fe2b2e71f3"
+  },
+  {
+   "path": "phase02/details/detail-studio-helmet.jpg",
+   "bytes": 103599,
+   "sha256": "4bcf58b770c21e5f886683c2b93106cf3b2ffc0313a9dbef387d4fd5a38704cd"
+  },
+  {
+   "path": "phase02/details/detail-studio-pack.jpg",
+   "bytes": 143319,
+   "sha256": "c6f5d6f1a75b588d8f8191b369bcd2f8cf0718e5048d6bf84ada7dc2e3c8f028"
+  },
+  {
+   "path": "phase02/details/detail-studio-vest.jpg",
+   "bytes": 145320,
+   "sha256": "9ba77aa38533ef137a5a3706b0de3ad3aca9654dd46cac309eb431758df8a685"
+  },
+  {
+   "path": "phase02/motion/review.mp4",
+   "bytes": 1295275,
+   "sha256": "3cc5eaa23ed19cadfc934e8c0511ac75cc72d012be6b0078986470f08501b771"
+  },
+  {
+   "path": "phase02/recon.glb",
+   "bytes": 5407124,
+   "sha256": "ba47b8f1c7cd1c8d37d868cc082c63942eb6c6b50d62e86ccb091b1c29aace39"
+  },
+  {
+   "path": "phase02/reference.jpg",
+   "bytes": 22894,
+   "sha256": "6fb3a17b54aa40d09e32be001c3e7d9e0540e0b6199475e525576d583f61cd69"
+  },
+  {
+   "path": "phase02/review.json",
+   "bytes": 4488,
+   "sha256": "33600057a85b3d5b269d5a6aeb1bb65f73b89dbf0f03b712b9d30d9cc0ecd2ab"
+  },
+  {
+   "path": "phase02/stills/blue-gameplay-front.jpg",
+   "bytes": 72935,
+   "sha256": "908a27d7107c113d05c6bfe6a9d0a6e5e414d89f24f862caf2794ebdd7914758"
+  },
+  {
+   "path": "phase02/stills/blue-gameplay-rear.jpg",
+   "bytes": 77063,
+   "sha256": "32ecc0bf96084b7f4373e431f677753f237803a03e77c3b397955d8345436d88"
+  },
+  {
+   "path": "phase02/stills/blue-gameplay-side.jpg",
+   "bytes": 65833,
+   "sha256": "c29fb2effa7c623d9a3a5b857a86669882b59a5a84d8bdeb0553ddd90c0b2484"
+  },
+  {
+   "path": "phase02/stills/blue-gameplay-three.jpg",
+   "bytes": 71999,
+   "sha256": "4512e13d353fc8fdb86ca52995ac52edc22bb662051ca40dc8aa3aedd330ac4b"
+  },
+  {
+   "path": "phase02/stills/blue-studio-front.jpg",
+   "bytes": 72216,
+   "sha256": "69b41415fd91a901988db68c433723410cee0cd285b56aaced504e2e94259523"
+  },
+  {
+   "path": "phase02/stills/blue-studio-rear.jpg",
+   "bytes": 77374,
+   "sha256": "10178ff8c1fb828f942e3438821dd7f96227408e29ef0b5356488ce85ad8e34b"
+  },
+  {
+   "path": "phase02/stills/blue-studio-side.jpg",
+   "bytes": 69227,
+   "sha256": "e47f8acd904072097cd130873bf3b962d8e71f91c2d7f565af1618b20f619796"
+  },
+  {
+   "path": "phase02/stills/blue-studio-three.jpg",
+   "bytes": 72534,
+   "sha256": "169e1aab03bfb67178827751e1b5718ba91be049599307d606c13b9cd3a4195b"
+  },
+  {
+   "path": "phase02/stills/neutral-gameplay-front.jpg",
+   "bytes": 71859,
+   "sha256": "b2f99bab8a81802a7d3596aa43e0d27ccf65f5868db00e959bbe13b6aa070b80"
+  },
+  {
+   "path": "phase02/stills/neutral-gameplay-rear.jpg",
+   "bytes": 76281,
+   "sha256": "bdd9376c448308fb43fbb4725b86d8e81727a36c3af88662aec7501c7a233b82"
+  },
+  {
+   "path": "phase02/stills/neutral-gameplay-side.jpg",
+   "bytes": 66634,
+   "sha256": "66cec8188a3e32653efa671fb329f8be55ca73242cec923c287394e7d8e2129b"
+  },
+  {
+   "path": "phase02/stills/neutral-gameplay-three.jpg",
+   "bytes": 72259,
+   "sha256": "b2e12eeb331d31e3d2f4cff802d1b03d77ce99f40e530c685949c0156d3c1997"
+  },
+  {
+   "path": "phase02/stills/neutral-studio-front.jpg",
+   "bytes": 72297,
+   "sha256": "b3714ba059976c091f98378bd5eb13d76f6f797f5c2b641fdefe08685fccbb5f"
+  },
+  {
+   "path": "phase02/stills/neutral-studio-rear.jpg",
+   "bytes": 75498,
+   "sha256": "c581ac154da80d26d842914b88c1a2f74725bfe21f8b00a163199dbda4e65aad"
+  },
+  {
+   "path": "phase02/stills/neutral-studio-side.jpg",
+   "bytes": 69391,
+   "sha256": "7da7c6545e9385075f5be66177e11f25754c6dda2fdfd6d2e0696e49294417f9"
+  },
+  {
+   "path": "phase02/stills/neutral-studio-three.jpg",
+   "bytes": 72328,
+   "sha256": "fef8d6ece79899e1966d019e0f0200e431504fae41b504806916d760cbb869bf"
+  },
+  {
+   "path": "phase02/stills/original-gameplay-front.jpg",
+   "bytes": 91437,
+   "sha256": "afe5e172ce6c3607b97ff474c9edc3fc43b76e727eac2624e3e467a4a0d6bddb"
+  },
+  {
+   "path": "phase02/stills/original-gameplay-rear.jpg",
+   "bytes": 98713,
+   "sha256": "5c4bdba844008480afabeb09b289a0448e3983c84876b88d6081b8c09942d884"
+  },
+  {
+   "path": "phase02/stills/original-gameplay-side.jpg",
+   "bytes": 83250,
+   "sha256": "eb644011db42288724359104454008f62c77602f1b887aeb5bf98c06fd92f905"
+  },
+  {
+   "path": "phase02/stills/original-gameplay-three.jpg",
+   "bytes": 92748,
+   "sha256": "ef935d0e6592ba4064418a3d7ca38ccbff880e5f1856c2a1682899ceec4f39dc"
+  },
+  {
+   "path": "phase02/stills/original-studio-front.jpg",
+   "bytes": 94725,
+   "sha256": "411669eea16dd0283b4059b712addb55f3a9d2f106afdb67f7fecc993b283398"
+  },
+  {
+   "path": "phase02/stills/original-studio-rear.jpg",
+   "bytes": 98570,
+   "sha256": "1b26f33b562e48b03c6f60550086341ab768a280c9ff0456ffed7170f8104022"
+  },
+  {
+   "path": "phase02/stills/original-studio-side.jpg",
+   "bytes": 88218,
+   "sha256": "3cad5800bbe76f114497591beac480e7bbb9eb99391101546165860bc6494379"
+  },
+  {
+   "path": "phase02/stills/original-studio-three.jpg",
+   "bytes": 94196,
+   "sha256": "7a3df0f1ee76b03948141e16a9d7ff8b41a157f9115129b8cf1e2c0bea07e5ba"
+  },
+  {
+   "path": "phase02/stills/red-gameplay-front.jpg",
+   "bytes": 73018,
+   "sha256": "3b524e8736ca96f247e87b755f19b40c554c26677604fb7fa8ea7b203a442eea"
+  },
+  {
+   "path": "phase02/stills/red-gameplay-rear.jpg",
+   "bytes": 77179,
+   "sha256": "3d23352bcfd753fe195ca1a885cc9979cfd0561c865019463b7ab04eb717cced"
+  },
+  {
+   "path": "phase02/stills/red-gameplay-side.jpg",
+   "bytes": 65884,
+   "sha256": "9a1d9f8d907a4898593550331c4a2ebe951ef9873bbac08e229017bf6678a2fb"
+  },
+  {
+   "path": "phase02/stills/red-gameplay-three.jpg",
+   "bytes": 72057,
+   "sha256": "acae80231b3f8067470510307fc71053be0a0d90366eb575f0e7f3778606a0fc"
+  },
+  {
+   "path": "phase02/stills/red-studio-front.jpg",
+   "bytes": 72288,
+   "sha256": "27395c4141776769326b810590f8d957c1c0b69a25ca1db9b6b514e33de23422"
+  },
+  {
+   "path": "phase02/stills/red-studio-rear.jpg",
+   "bytes": 77423,
+   "sha256": "5cb139eb2249deeaeb0a19884221bdc60f2b8423a1bd69414a8b38c758a0e3c3"
+  },
+  {
+   "path": "phase02/stills/red-studio-side.jpg",
+   "bytes": 69297,
+   "sha256": "33449f48274889ffaf88e7dfd8fc511c3368054677fec460a1283f143f9defc4"
+  },
+  {
+   "path": "phase02/stills/red-studio-three.jpg",
+   "bytes": 72623,
+   "sha256": "8f25ae88f480433f9816cacb3badaf649f93e79b9bd82ad40d033758b8e0d7b0"
+  },
+  {
+   "path": "phase03/comparison.jpg",
+   "bytes": 284785,
+   "sha256": "2f5e97d88b437048274ca7d761f5ccb5902ad55996333367e2848deec36cbfd7"
+  },
+  {
+   "path": "phase03/credits.txt",
+   "bytes": 2038,
+   "sha256": "1273422657690588a1d491679534bec6fa83098d46865aae7fb93b06971bbee9"
+  },
+  {
+   "path": "phase03/distance.jpg",
+   "bytes": 225221,
+   "sha256": "41e1b05b1531c6ee6dc0b7e6c48bd1b13739e248c86292fd8bde2660335d471c"
+  },
+  {
+   "path": "phase03/motion.mp4",
+   "bytes": 210582,
+   "sha256": "367ddf4a71325aec3990b8669fa268c56409a698099557334184987cddb1357d"
+  },
+  {
+   "path": "phase03/recon.glb",
+   "bytes": 5784244,
+   "sha256": "da2e39534c75e85b8cb2c50f1651a5bf853cdd123a4b5bd4db9f7bc7993b2c6b"
+  },
+  {
+   "path": "phase03/teams.jpg",
+   "bytes": 383232,
+   "sha256": "8b625e8758e86331dbb497ac33ce802b49083055ccce860a968b53afb0639bd6"
+  },
+  {
+   "path": "phase04/arena.glb",
+   "bytes": 6856464,
+   "sha256": "f0db4e64e33d86e7cec3b3499e4ae99e3b175ddc45c0592abdf35edebd34e75c"
+  },
+  {
+   "path": "phase04/arena.json",
+   "bytes": 7415,
+   "sha256": "c1e70fc3979425911f894ef2b481c01bf5528931f110ebbaf4cd313b8a855e60"
+  },
+  {
+   "path": "phase04/credits.txt",
+   "bytes": 5690,
+   "sha256": "3e85de26508df97b90662a02fdb5e447ae3b84a63ec50266216bff16aacf2a11"
+  },
+  {
+   "path": "phase04/dust-review.jpg",
+   "bytes": 413474,
+   "sha256": "8ce9102b134d3313e1abf18e4b4e4b840fa1edd6c09ad0a1e9657bd8943fae19"
+  },
+  {
+   "path": "phase04/motion.mp4",
+   "bytes": 255766,
+   "sha256": "96c4426eeee384cc80c5428e253e6a905363d2a5183ea4dbba19ab96ead631c1"
+  },
+  {
+   "path": "phase04/viewmodel.glb",
+   "bytes": 3476880,
+   "sha256": "12424f66c94e0fef9d3127a712ea2694b2e11f12a447d3e537e945bdb09a04ec"
+  },
+  {
+   "path": "phase05/credits.txt",
+   "bytes": 1516,
+   "sha256": "66f69ea3a316bb389d45b195964510533beb7bd03f8cebf5b34759be1dd6c0c3"
+  },
+  {
+   "path": "phase05/dust-hero.jpg",
+   "bytes": 124477,
+   "sha256": "0f5715635cbc7bc950f0818a2a6562408c4ec17426715099b7821f16c18fee19"
+  },
+  {
+   "path": "phase05/equipment/credits.txt",
+   "bytes": 790,
+   "sha256": "7dcc5d84a995ce33a526b0465cc344bb2e67e7e9b78e7362d148328ff13b40f8"
+  },
+  {
+   "path": "phase05/equipment/primary.glb",
+   "bytes": 1940108,
+   "sha256": "5a73fd01c41478bf7dbf763950b284cabc2451a4277b1b4929377adfc3c34937"
+  },
+  {
+   "path": "phase05/equipment/secondary.glb",
+   "bytes": 1866892,
+   "sha256": "817c67fb1d074cf7e79c760c8e7d509a53223defc2b986104912a92f8b2dbd9c"
+  },
+  {
+   "path": "phase05/recon-lod40.glb",
+   "bytes": 5143392,
+   "sha256": "b726e0958af8080b0ffc31c799104dc8c2cf8ddac068ad6c0b5db46a4bf5bf90"
+  },
+  {
+   "path": "phase051/equipment/actor-motion.json",
+   "bytes": 236148,
+   "sha256": "56faeb3ab79b23e0c86ec98dde0d63b6f8c932b9ab795e5985c9f897ef08c581"
+  },
+  {
+   "path": "phase051/equipment/credits.txt",
+   "bytes": 975,
+   "sha256": "ae8adcd07fc5e9097a3a485f702cef830573091efc5fd862feb0304c95669365"
+  },
+  {
+   "path": "phase051/equipment/primary.glb",
+   "bytes": 133804,
+   "sha256": "bccc54051b3f9812dd7ddefa0c45598461b946dc68126af2c6f86cea3a92dad1"
+  },
+  {
+   "path": "phase051/equipment/secondary.glb",
+   "bytes": 101032,
+   "sha256": "091e415ebaed1b800212c0748773c9f9d9128cf87aa9f3e9bb4dcab0c2521df8"
+  },
+  {
+   "path": "phase052/credits.txt",
+   "bytes": 1150,
+   "sha256": "5db5f0a323ccf05ddd6f34233f284d90bf110a6c32f81cad92fe64869f4c3313"
+  },
+  {
+   "path": "phase052/equipment/credits.txt",
+   "bytes": 1214,
+   "sha256": "9496ac95f7332db77a627d10f70b76373e0cd8f4be8685ee5a2674d8c9cbb8a9"
+  },
+  {
+   "path": "phase052/equipment/primary.glb",
+   "bytes": 4065504,
+   "sha256": "b7b785c1a0b7ae664bb7af481afd09f41233d1291aa7f29f66d51b8f029e63b9"
+  },
+  {
+   "path": "phase052/equipment/secondary.glb",
+   "bytes": 2845088,
+   "sha256": "97d93f00e48375ecda1ac0850986ed4d00ac750b27bcf28df2ecfba21bc89a26"
+  },
+  {
+   "path": "phase052/equipment/world-primary.glb",
+   "bytes": 797340,
+   "sha256": "e385476c3559d1862b24da95385649f0fad0154ddbd09c9288ce02d1caa47d31"
+  },
+  {
+   "path": "phase052/equipment/world-secondary.glb",
+   "bytes": 294920,
+   "sha256": "7a9ef822bba98e7106b6507bafe736ede9e8ba29e768103b2c6945258e33b0a5"
+  },
+  {
+   "path": "phase052/station/arena.glb",
+   "bytes": 8469068,
+   "sha256": "d0f755e7515b7476ec3e9c1f2a27aa5dde9f9359e693d850f78ba84ea807fa5e"
+  },
+  {
+   "path": "phase052/station/arena.json",
+   "bytes": 11544,
+   "sha256": "08324ef911f09c3be25bbb49f17e3f665ed25ed14f992da3301c8452b536fd8d"
+  },
+  {
+   "path": "phase052/station/cover.jpg",
+   "bytes": 66775,
+   "sha256": "dc26c24ff7c1845ea87b457dd02edcec1cdc22627e6cb97831864f3618a9b8bc"
+  },
+  {
+   "path": "phase053/metro/arena.glb",
+   "bytes": 6874228,
+   "sha256": "0516d537b21ac2035660a779a3f26f1e833eb065c55df5976f8b3acdb1c80598"
+  },
+  {
+   "path": "phase053/metro/arena.json",
+   "bytes": 6354,
+   "sha256": "00175ae439392a925575841ecefdf0a3dd601386578bea2637f18b91481284bb"
+  },
+  {
+   "path": "phase053/metro/asset-evidence.json",
+   "bytes": 8355,
+   "sha256": "0783c0a830f525e503f956208a5d655cc7f33aec0e8e1c38be3ec41c736b5b16"
+  },
+  {
+   "path": "phase053/metro/cover.jpg",
+   "bytes": 165957,
+   "sha256": "4846a417a4f735477a51e1d3f580c447fa20305a5c94c259ac8258a13bd20df2"
+  },
+  {
+   "path": "phase053/metro/credits.txt",
+   "bytes": 914,
+   "sha256": "6813d6972c83b61e5ae1efd4270db3cd1266173d1932233bc67f669753561b86"
+  },
+  {
+   "path": "previews/recon-back.png",
+   "bytes": 265969,
+   "sha256": "f0bc8bf9676867284659eabfef2204274cde2d92c8d01c1b07d07fc7ba78cfcb"
+  },
+  {
+   "path": "previews/recon-front.png",
+   "bytes": 282593,
+   "sha256": "bcc82f181e2977746988be202c359b1719062013a757a4094cae5e9830467d64"
+  },
+  {
+   "path": "previews/recon-motion.mp4",
+   "bytes": 161194,
+   "sha256": "a15cf7c738fb7474f950b4ee564c5cb43a56deee1ff407b26cad042135bf21d3"
+  },
+  {
+   "path": "previews/recon-side.png",
+   "bytes": 250242,
+   "sha256": "77e32cdc734f52d1b5adff5c7d8af7a92517cf829906c8b9c8c475ad5b3bb37c"
+  },
+  {
+   "path": "previews/station-beauty.png",
+   "bytes": 1423660,
+   "sha256": "7486f0dfcc6b4133e48af95c1c95ad4d91afdac3e982284eb496167449f19c67"
+  },
+  {
+   "path": "previews/viewmodel-motion.mp4",
+   "bytes": 188187,
+   "sha256": "0611705ce170771df01fee247a09d51beeabcae320a054d48c98a3ce463957d5"
+  }
+ ]
+}

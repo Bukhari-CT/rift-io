@@ -1,0 +1,23 @@
+# Test report
+
+Date: 2026-12-09. Branch `fix/v0.5.3-game-recovery`. Machine: Linux, Node 24.19, Google Chrome (system), **software WebGL (SwiftShader)** — no GPU run exists. Command: `npm run verify`.
+
+## Results (executed)
+| Suite | Result |
+|---|---|
+| `npm run typecheck` | pass |
+| `npm run build` | pass (4.2 s; main chunk 4.7 MB) |
+| `npm test` (35 simulation tests) | 35 pass / 0 fail. Includes 6 full Dust matches (FFA+TDM × easy/intermediate/hard) and 6 full Metro matches, profile/persistence, input-interrupt, cosmetic-vs-authority tests |
+| `npm run test:e2e` (14 browser tests) | 14 pass / 0 fail |
+| `npm run assets:check` | pass (134 files) |
+| `tools/phase053/check-browser.mjs` with `RIFT_BROWSER_COMPLETE=1`, Metro FFA and TDM | Both reached the results screen (FFA: "Flint [AI] · Score limit reached"; TDM: "BLUE 3 / RED 1 · Score limit reached"). 0 page errors, 0 failed same-origin requests, 0 external requests. Deploy→first frame 6.9–7.4 s on SwiftShader |
+
+## Browser e2e coverage (tests/e2e)
+Menu boots with zero console errors/failed requests · `file://` shows explanation (and baseline `file://` was observed dead before the fix) · failed game script is reported · match starts on Metro with RIFT AR-01 · crosshair visible and centered (±1.5 px) · W/S/A/D move in correct, opposite directions · sprint faster than walk and reports `Sprint` · mouse look while moving (yaw and position both change) · firing while moving (ammo drops, movement continues) · reload refills · Q switches item and back · pause freezes sim ticks, resume restarts · window blur stops held movement · whole session error-free.
+
+## Not covered (do not read as passed)
+Jump, crouch, slide in browser (sim only) · pointer-lock look · respawn and rematch in browser · username/skin/settings persistence across reload in browser (sim covers storage logic) · equipment/character attachment and texture correctness (no visual assertion) · crosshair contrast on bright/dark backgrounds · scoreboard (Tab) · Easy/Intermediate/Hard bots in browser (sim only) · Station and Dust in e2e (manually started once each in the repro, not asserted) · Firefox/WebKit/mobile · real-GPU behavior and performance · human feel · CI on GitHub.
+
+## Caveats
+- Under SwiftShader a frame takes ~1 s, so the simulation advances slowly in wall time; assertions use sim ticks. The bot can kill the player mid-measure; helpers retry (and the blur test skips its assertion if the sample is invalid — that case would be a silent skip, not a pass of the behavior).
+- The e2e tests were run once as a final pass; earlier iterations failed on two test-design errors (retry sweep netting zero yaw; per-tick sprint comparison hitting geometry), both fixed in the tests after confirming movement itself was correct. No game code was changed to satisfy tests.

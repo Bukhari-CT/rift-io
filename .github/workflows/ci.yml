@@ -1,0 +1,29 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main, develop]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+      - run: npm run typecheck
+      - run: npm run assets:check
+      - run: npm run build
+      - run: npm test
+      # Real-browser tests run on software WebGL (SwiftShader). They prove behavior, not GPU performance.
+      - name: Install Chrome
+        uses: browser-actions/setup-chrome@v1
+        id: chrome
+      - run: npm run test:e2e
+        env:
+          CHROMIUM: ${{ steps.chrome.outputs.chrome-path }}
